@@ -225,19 +225,3 @@ temas:
       - https://agenciabrasil.ebc.com.br/rss/saude/feed.xml
       - url: https://www.brasilparalelo.com.br/noticias/feed.xml
         somente_com: [saúde, médico, vacina, alimentação, treino, exercício, doença]
-
-  - nome: Esportes
-    peso: 2
-    max_materias: 6
-    instrucoes: >
-      Resumo esportivo em tom animado: resultados e destaques do dia, jogos importantes que vêm
-      por aí (com data e horário quando a fonte informar), e principais notícias do futebol
-      brasileiro e dos clubes do Rio de Janeiro, além de grandes eventos de outros esportes.
-      Informe placares e fatos; evite polêmica de arbitragem e opinião.
-    palavras_chave: [flamengo, fluminense, vasco, botafogo, brasileirão, copa do brasil, libertadores, seleção, fórmula 1, nba, olimpíadas]
-    fontes:
-      - https://ge.globo.com/rss/ge/
-      - https://ge.globo.com/rss/ge/futebol/
-      - https://www.espn.com.br/espn/rss/news
-      - url: https://www.brasilparalelo.com.br/noticias/feed.xml
-        somente_com: [esporte, futebol, olimpíadas, atleta, copa, campeonato]
