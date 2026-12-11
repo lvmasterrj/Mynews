@@ -9,6 +9,10 @@ on:
       perfil:
         description: "Perfil (nome do arquivo em config/, sem .yaml) ou 'todos'"
         default: "todos"
+      refazer:
+        description: "Refazer o episódio de hoje, mesmo que já exista (usa as notícias de novo)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -25,6 +29,7 @@ jobs:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       BASE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
       PERFIL: ${{ github.event.inputs.perfil || 'todos' }}
+      REFAZER: ${{ github.event.inputs.refazer || 'false' }}
     steps:
       - uses: actions/checkout@v4
 
@@ -65,10 +70,12 @@ jobs:
         id: gerar
         continue-on-error: true
         run: |
+          EXTRA=""
+          if [ "$REFAZER" = "true" ]; then EXTRA="--refazer"; fi
           if [ "$PERFIL" = "todos" ]; then
-            python gerar_podcast.py --todos --saida site
+            python gerar_podcast.py --todos --saida site $EXTRA
           else
-            python gerar_podcast.py --perfil "$PERFIL" --saida site
+            python gerar_podcast.py --perfil "$PERFIL" --saida site $EXTRA
           fi
 
       - name: Publicar no GitHub Pages (branch gh-pages)
