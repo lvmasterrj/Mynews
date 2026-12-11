@@ -173,7 +173,9 @@ def _materia(i: dict, destaque: bool) -> str:
     trad = (f'<a class="trad" href="{esc(url_traducao(href))}" target="_blank" rel="noopener noreferrer" '
             f'title="Abrir a matéria traduzida para o português (Google Tradutor)">🌐 traduzir</a>'
             if i.get("trad") and href else "")
-    meta = " · ".join(x for x in (esc(i.get("fonte", "")), fmt_dt(i.get("dt")), trad) if x)
+    tambem = i.get("tambem") or []
+    tambem_txt = ("também em " + esc(", ".join(str(x) for x in tambem[:3]))) if tambem else ""
+    meta = " · ".join(x for x in (esc(i.get("fonte", "")), fmt_dt(i.get("dt")), tambem_txt, trad) if x)
     texto = f'<div class="tx">{a}<span class="meta">{meta}</span></div>'
     img = img_segura(i.get("img"))
     foto = _imagem(img, href) if img and href else ""

@@ -29,6 +29,7 @@ import hashlib
 import html
 import json
 import logging
+import math
 import os
 import re
 import shutil
@@ -103,8 +104,19 @@ def data_por_extenso(d: datetime) -> str:
 
 def sem_html(texto: str) -> str:
     texto = re.sub(r"<[^>]+>", " ", texto or "")
-    texto = html.unescape(texto)
+    for _ in range(3):                      # alguns feeds escapam duas vezes: "&amp;gt;"
+        novo = html.unescape(texto)
+        if novo == texto:
+            break
+        texto = novo
     return re.sub(r"\s+", " ", texto).strip()
+
+
+def link_direto(link: str) -> str:
+    """Alguns feeds passam por um redirecionador: .../rss091/*https://site/materia. Fica o destino."""
+    link = (link or "").strip()
+    i = link.find("*http")
+    return link[i + 1:] if i > 0 else link
 
 
 def normalizar_url(url: str) -> str:
@@ -353,7 +365,51 @@ def idioma_da_fonte(entrada, feed) -> str:
     return str(feed.feed.get("language") or "").lower()[:2]
 
 
-def coletar_tema(tema: dict, cfg: dict, vistos: dict, relatorio: list | None = None) -> tuple[list[dict], int]:
+_STOP = {"a", "o", "as", "os", "um", "uma", "de", "da", "do", "das", "dos", "e", "em", "no", "na", "nos", "nas",
+         "para", "por", "com", "que", "se", "ao", "aos", "ou", "como", "sobre", "apos", "ate", "mais", "the",
+         "of", "and", "to", "in", "for", "on", "is", "at", "by", "with", "s"}
+_ROMANOS = {"ii": "2", "iii": "3", "iv": "4", "vi": "6", "vii": "7", "viii": "8", "ix": "9"}
+
+
+def tokens_titulo(titulo: str) -> set[str]:
+    """Palavras que importam de um título, sem acento nem maiúscula; 'GTA VI' e 'GTA 6' viram o mesmo."""
+    txt = unicodedata.normalize("NFKD", titulo.lower())
+    txt = "".join(c for c in txt if not unicodedata.combining(c))
+    txt = re.sub(r"([a-z])(\d)", r"\1 \2", txt)
+    saida = set()
+    for tok in re.findall(r"[a-z0-9]+", txt):
+        tok = _ROMANOS.get(tok, tok)
+        if tok in _STOP or (len(tok) < 2 and not tok.isdigit()):
+            continue
+        saida.add(tok)
+    return saida
+
+
+def pesos_idf(pool: list[set[str]]) -> dict[str, float]:
+    """Palavra rara vale mais que palavra comum ('trailer', 'game awards' aparecem em muitos títulos)."""
+    df: dict[str, int] = {}
+    for toks in pool:
+        for tok in toks:
+            df[tok] = df.get(tok, 0) + 1
+    return {tok: math.log((len(pool) + 10) / n) for tok, n in df.items()}
+
+
+def titulos_parecidos(a: set[str], b: set[str], pesos: dict[str, float], limite: float = 0.5) -> bool:
+    """Mesma notícia contada por fontes diferentes: as palavras raras do título menor aparecem no outro."""
+    comuns = a & b
+    if len(comuns) < 2:
+        return False
+    def soma(conj):
+        return sum(pesos.get(tok, 1.0) for tok in conj)
+    return soma(comuns) / min(soma(a), soma(b)) >= limite
+
+
+def nome_curto_fonte(fonte: str) -> str:
+    return re.split(r"\s[-–>|]\s", fonte)[0].strip() or fonte
+
+
+def coletar_tema(tema: dict, cfg: dict, vistos: dict, relatorio: list | None = None,
+                 anteriores: list[str] | None = None) -> tuple[list[dict], int]:
     """Devolve (matérias escolhidas, quantidade de feeds que responderam).
     Se 'relatorio' for passada, recebe uma linha por feed (ok, vazio ou falha)."""
     limite = datetime.now(timezone.utc) - timedelta(hours=cfg["horas_retroativas"])
@@ -383,7 +439,8 @@ def coletar_tema(tema: dict, cfg: dict, vistos: dict, relatorio: list | None = N
         candidatas = []
         for e in feed.entries:
             titulo = sem_html(e.get("title", ""))
-            link = e.get("link", "")
+            link_original = e.get("link", "")
+            link = link_direto(link_original)
             if not titulo or not link:
                 continue
             dt = data_item(e)
@@ -392,7 +449,7 @@ def coletar_tema(tema: dict, cfg: dict, vistos: dict, relatorio: list | None = N
             conteudo = (e.get("content") or [{}])[0].get("value", "")
             resumo = sem_html(e.get("summary", "") or conteudo)
             chave = chave_item(link, titulo)
-            if chave in vistos:
+            if chave in vistos or (link != link_original and chave_item(link_original, titulo) in vistos):
                 continue
             alvo = f"{titulo} {resumo}".lower()
             if filtro_pat and not any(p.search(alvo) for p in filtro_pat):
@@ -414,16 +471,35 @@ def coletar_tema(tema: dict, cfg: dict, vistos: dict, relatorio: list | None = N
     # intercala as fontes para nenhuma dominar o tema
     escolhidas: list[dict] = []
     titulos_vistos: set[str] = set()
+    tokens_ant = [tokens_titulo(x) for x in (anteriores or [])]
+    pesos = pesos_idf([tokens_titulo(i["titulo"]) for lista in por_fonte for i in lista] + tokens_ant)
+    agrupadas = 0
     rodada = 0
     while len(escolhidas) < maximo and any(rodada < len(l) for l in por_fonte):
         for lista in por_fonte:
             if rodada < len(lista) and len(escolhidas) < maximo:
                 item = lista[rodada]
                 tn = titulo_normalizado(item["titulo"])
-                if tn not in titulos_vistos:
-                    titulos_vistos.add(tn)
-                    escolhidas.append(item)
+                if tn in titulos_vistos:
+                    continue
+                titulos_vistos.add(tn)
+                item["_tk"] = tokens_titulo(item["titulo"])
+                igual = next((e for e in escolhidas if titulos_parecidos(item["_tk"], e["_tk"], pesos)), None)
+                if igual is not None:                      # a mesma notícia de outra fonte: agrupa
+                    outra = nome_curto_fonte(item["fonte"])
+                    if outra != nome_curto_fonte(igual["fonte"]) and outra not in igual.setdefault("tambem", []):
+                        igual["tambem"].append(outra)
+                    agrupadas += 1
+                    continue
+                if any(titulos_parecidos(item["_tk"], a, pesos) for a in tokens_ant):   # já saiu em outro tema
+                    agrupadas += 1
+                    continue
+                escolhidas.append(item)
         rodada += 1
+    for item in escolhidas:
+        item.pop("_tk", None)
+    if agrupadas:
+        log.info("  %d matéria(s) repetida(s) de outras fontes ou temas foram agrupadas", agrupadas)
     for item in escolhidas:
         for info in infos:
             if info["url"] == item["url"] and info["estado"] != "falha":
@@ -920,6 +996,7 @@ def _so_pagina(cfg: dict, caminho: Path, args) -> None:
         ja_usadas: dict = {}      # ignora o que já foi falado: mostra tudo o que as fontes têm agora
         temas_pagina: list[dict] = []
         itens_por_tema: list[tuple[dict, list[dict]]] = []
+        titulos_dia: list[str] = []
         todos_itens: list[dict] = []
         previsao_dados: dict | None = None
         for tema in temas_hoje:
@@ -932,7 +1009,8 @@ def _so_pagina(cfg: dict, caminho: Path, args) -> None:
                 continue
             log.info("Coletando: %s", tema["nome"])
             feeds_rel: list[dict] = []
-            itens, _ok = coletar_tema(tema, cfg, ja_usadas, feeds_rel)
+            itens, _ok = coletar_tema(tema, cfg, ja_usadas, feeds_rel, titulos_dia)
+            titulos_dia += [i["titulo"] for i in itens]
             rel["temas"].append({"nome": nome_falado(tema), "feeds": feeds_rel, "materias": len(itens),
                                  "estado": "ok" if itens else "sem_materias"})
             ja_usadas.update({i["chave"]: "hoje" for i in itens})
@@ -943,7 +1021,8 @@ def _so_pagina(cfg: dict, caminho: Path, args) -> None:
                                      "itens": [{"titulo": i["titulo"], "fonte": i["fonte"], "link": i["link"],
                                                 "dt": i["dt"].isoformat() if i["dt"] else None,
                                                 "img": i.get("imagem") or None,
-                                                "trad": bool(i.get("estrangeira"))} for i in itens]})
+                                                "trad": bool(i.get("estrangeira")),
+                                                "tambem": i.get("tambem") or []} for i in itens]})
         rel["temas"] += [{"nome": n, "estado": "fora", "feeds": []} for n in fora]
         try:
             completar_imagens(todos_itens)
@@ -953,6 +1032,7 @@ def _so_pagina(cfg: dict, caminho: Path, args) -> None:
             for ref, i in zip(tp["itens"], itens_t):
                 ref["img"] = i.get("imagem") or None
                 ref["trad"] = bool(i.get("estrangeira"))
+                ref["tambem"] = i.get("tambem") or []
     finally:
         log.removeHandler(captura)
 
@@ -1039,10 +1119,12 @@ def _processar_perfil(cfg: dict, caminho: Path, args, chave: str, modelos: list[
     coletas: list[tuple[dict, list[dict]]] = []
     feeds_ok = 0
     ja_usadas = dict({} if refazer else vistos)   # cópia: só vira 'visto' de verdade ao publicar
+    titulos_dia: list[str] = []
     for tema in temas_noticia:
         log.info("Coletando: %s", tema["nome"])
         feeds_rel: list[dict] = []
-        itens, ok = coletar_tema(tema, cfg, ja_usadas, feeds_rel)
+        itens, ok = coletar_tema(tema, cfg, ja_usadas, feeds_rel, titulos_dia)
+        titulos_dia += [i["titulo"] for i in itens]
         rel["temas"].append({"nome": nome_falado(tema), "feeds": feeds_rel, "materias": len(itens),
                              "estado": "ok" if itens else "sem_materias"})
         feeds_ok += ok
@@ -1139,7 +1221,8 @@ def _processar_perfil(cfg: dict, caminho: Path, args, chave: str, modelos: list[
                    "itens": [{"titulo": i["titulo"], "fonte": i["fonte"], "link": i["link"],
                               "dt": i["dt"].isoformat() if i["dt"] else None,
                               "img": i.get("imagem") or None,
-                              "trad": bool(i.get("estrangeira"))} for i in itens]}
+                              "trad": bool(i.get("estrangeira")),
+                              "tambem": i.get("tambem") or []} for i in itens]}
                   for t, itens in usados],
         "previsao": previsao_dados,
     }
