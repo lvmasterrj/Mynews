@@ -61,7 +61,7 @@ temas:
       - https://css-tricks.com/feed/
       - https://www.smashingmagazine.com/feed/
       - https://web.dev/feed.xml
-      - url: https://www.brasilparalelo.com.br/noticias
+      - url: https://www.brasilparalelo.com.br/noticias/feed.xml
         somente_com: [tecnologia, programação, software, internet, aplicativo]
 
   - nome: Tecnologia e inteligência artificial
@@ -91,7 +91,7 @@ temas:
       - https://venturebeat.com/category/ai/feed/
       - https://blog.prusa3d.com/feed/
       - https://hackaday.com/tag/3d-printing/feed/
-      - url: https://www.brasilparalelo.com.br/noticias
+      - url: https://www.brasilparalelo.com.br/noticias/feed.xml
         somente_com: [inteligência artificial, ia, tecnologia, internet, redes sociais, algoritmo, big tech, 3d]
 
   - nome: Economia e investimentos
@@ -107,7 +107,7 @@ temas:
       - https://www.moneytimes.com.br/feed/
       - https://www.gazetadopovo.com.br/feed/rss/economia.xml
       - https://revistaoeste.com/economia/feed/
-      - url: https://www.brasilparalelo.com.br/noticias
+      - url: https://www.brasilparalelo.com.br/noticias/feed.xml
         somente_com: [economia, inflação, juros, dólar, imposto, impostos, orçamento, banco central, mercado, investimento, pib]
 
   - nome: Política e poderes da República
@@ -134,7 +134,7 @@ temas:
       - https://www.gazetadopovo.com.br/feed/rss/republica.xml
       - https://www.cartacapital.com.br/feed/
       - https://revistaoeste.com/politica/feed/
-      - https://www.brasilparalelo.com.br/noticias
+      - https://www.brasilparalelo.com.br/noticias/feed.xml
       - https://www.brasildefato.com.br/
       - https://www.camara.leg.br/noticias/rss/ultimas-noticias
       - https://www12.senado.leg.br/noticias/rss
@@ -158,7 +158,7 @@ temas:
       - https://www.gazetadopovo.com.br/feed/rss/mundo.xml
       - https://revistaoeste.com/mundo/feed/
       - https://feeds.bbci.co.uk/portuguese/rss.xml
-      - url: https://www.brasilparalelo.com.br/noticias
+      - url: https://www.brasilparalelo.com.br/noticias/feed.xml
         somente_com: [eua, estados unidos, china, rússia, ucrânia, europa, israel, guerra, onu, internacional, oriente médio, trump]
 
   - nome: Rio de Janeiro e Brasil
@@ -170,7 +170,7 @@ temas:
       - https://g1.globo.com/rss/g1/rio-de-janeiro/
       - https://g1.globo.com/rss/g1/
       - https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml
-      - url: https://www.brasilparalelo.com.br/noticias
+      - url: https://www.brasilparalelo.com.br/noticias/feed.xml
         somente_com: [rio de janeiro, brasil, brasileiro, governo, segurança, violência, cidade, estado]
 
   - nome: Entretenimento (filmes, séries, games, streamings e fofocas)
@@ -193,7 +193,7 @@ temas:
       - https://www.adorocinema.com/rss/noticias.xml
       - https://br.ign.com/feed.xml
       - https://jovemnerd.com.br/feed/
-      - url: https://www.brasilparalelo.com.br/noticias
+      - url: https://www.brasilparalelo.com.br/noticias/feed.xml
         somente_com: [filme, série, cinema, documentário, cultura, streaming, música, livro]
 
   - nome: Viagens
@@ -212,7 +212,7 @@ temas:
       - https://passageirodeprimeira.com/feed/
       - https://www.melhoresdestinos.com.br/feed
       - https://g1.globo.com/rss/g1/turismo-e-viagem/
-      - url: https://www.brasilparalelo.com.br/noticias
+      - url: https://www.brasilparalelo.com.br/noticias/feed.xml
         somente_com: [viagem, turismo, destino, aeroporto, passagem]
 
   - nome: Ciência e curiosidades
@@ -230,7 +230,7 @@ temas:
       - https://super.abril.com.br/feed/
       - https://olhardigital.com.br/feed/
       - https://agencia.fapesp.br/rss/
-      - url: https://www.brasilparalelo.com.br/noticias
+      - url: https://www.brasilparalelo.com.br/noticias/feed.xml
         somente_com: [ciência, pesquisa, estudo, descoberta, espaço, história, arqueologia]
 
   - nome: Saúde e fitness
@@ -247,7 +247,7 @@ temas:
       - https://g1.globo.com/rss/g1/ciencia-e-saude/
       - https://drauziovarella.uol.com.br/feed/
       - https://agenciabrasil.ebc.com.br/rss/saude/feed.xml
-      - url: https://www.brasilparalelo.com.br/noticias
+      - url: https://www.brasilparalelo.com.br/noticias/feed.xml
         somente_com: [saúde, médico, vacina, alimentação, treino, exercício, doença]
 
   - nome: Esportes
@@ -263,7 +263,7 @@ temas:
       - https://ge.globo.com/rss/ge/
       - https://ge.globo.com/rss/ge/futebol/
       - https://www.espn.com.br/espn/rss/news
-      - url: https://www.brasilparalelo.com.br/noticias
+      - url: https://www.brasilparalelo.com.br/noticias/feed.xml
         somente_com: [esporte, futebol, olimpíadas, atleta, copa, campeonato]
 
   # Exemplo de tema extra: tire o # do começo das linhas para ativar
