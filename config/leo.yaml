@@ -59,9 +59,12 @@ temas:
       (2) o que está em alta em IA: modelos e IAs novas, lançamentos e mudanças em produtos;
       (3) novas ferramentas e apps de IA, principalmente as úteis para desenvolvedores;
       (4) drops sobre como as pessoas estão usando IA na vida pessoal e no trabalho
-      (casos de uso reais, fluxos de trabalho, dicas práticas de prompts e automação).
+      (casos de uso reais, fluxos de trabalho, dicas práticas de prompts e automação);
+      (5) impressão 3D, SOMENTE dicas práticas (ajustes de impressão, filamentos,
+      configurações de fatiador, calibração, solução de problemas, acabamento). Não dê
+      notícias nem lançamentos de impressoras: se o item não for uma dica útil, ignore.
       Evite rumores, fofocas e polêmicas entre empresas.
-    palavras_chave: [ia, inteligência artificial, ai, openai, anthropic, google, gemini, claude, chatgpt, llm, agente, agentes, copilot, cursor, open source, android, lançamento, ferramenta]
+    palavras_chave: [ia, inteligência artificial, ai, openai, anthropic, google, gemini, claude, chatgpt, llm, agente, agentes, copilot, cursor, open source, android, lançamento, ferramenta, impressão 3d, impressora 3d, filamento, slicer, fatiador, prusa, 3d printing]
     fontes:
       - https://hnrss.org/frontpage
       - https://tecnoblog.net/feed/
@@ -72,17 +75,8 @@ temas:
       - https://openai.com/news/rss.xml
       - https://simonwillison.net/atom/everything/
       - https://venturebeat.com/category/ai/feed/
-
-  - nome: Impressão 3D e Blender
-    peso: 3
-    instrucoes: >
-      Foque em novas impressoras, filamentos, slicers, técnicas e dicas de produção.
-      Em Blender, destaque versões novas e recursos úteis para modelar peças imprimíveis.
-    fontes:
       - https://blog.prusa3d.com/feed/
-      - https://3dprint.com/feed/
       - https://hackaday.com/tag/3d-printing/feed/
-      - https://www.blender.org/feed/
 
   - nome: Economia e investimentos
     peso: 3
