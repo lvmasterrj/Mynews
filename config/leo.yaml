@@ -32,11 +32,15 @@ sobre_o_ouvinte: >
 temas:
   - nome: Desenvolvimento web (Next.js, React, CSS)
     nome_falado: Desenvolvimento web
-    peso: 4
+    peso: 1
+    max_materias: 4
     instrucoes: >
-      Foque em novidades de Next.js, React, Vercel, CSS moderno e performance web.
-      Explique o que muda na prática para quem desenvolve. Muitas fontes estão em
-      inglês: traduza e adapte para o português falado.
+      Quadro curto, no formato de "drops" de conhecimento. Cubra apenas novos avanços
+      (versões e recursos novos de Next.js, React, Vercel e CSS) e pequenas dicas
+      práticas de desenvolvimento, cada uma em poucas frases, indo direto ao ponto:
+      o que é e como usar. Sem aprofundamento nem contexto longo. Se uma matéria
+      for só opinião, tutorial longo ou repetir algo conhecido, ignore. Muitas
+      fontes estão em inglês: traduza e adapte para o português falado.
     palavras_chave: [next.js, nextjs, react, css, tailwind, vercel, typescript, turbopack]
     fontes:
       - https://nextjs.org/feed.xml
