@@ -17,8 +17,7 @@ minimo_minutos: 10                # abaixo disso o episódio não é publicado (
 pagina: true                      # gera a página de notícias (index.html) e a de status (status.html)                # episódios mais antigos são apagados
 
 sobre_o_ouvinte: >
-  Desenvolvedor brasileiro, trabalha principalmente com Next.js e CSS e também
-  toca um pequeno negócio de impressão 3D. Prefere explicações práticas e diretas.
+  Desenvolvedor brasileiro, morador do Rio de Janeiro - Tijuca. Conservador de direita. Prefere explicações práticas e diretas.
 
 # ---------------------------------------------------------------------
 #  TEMAS
