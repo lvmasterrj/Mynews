@@ -148,6 +148,65 @@ temas:
       - https://br.ign.com/feed.xml
       - https://jovemnerd.com.br/feed/
 
+  - nome: Viagens
+    peso: 1
+    max_materias: 3
+    instrucoes: >
+      Quadro curto de "drops" de viagem: passagens e pacotes em promoção (com origem, destino e
+      período quando a fonte informar), destinos em alta e dicas práticas para economizar
+      (bagagem, milhas, hospedagem, documentos e vistos, mudanças de regras de aeroportos e
+      companhias). Cada item em poucas frases. Dê preferência ao que saia do Rio de Janeiro e
+      a ofertas realmente vantajosas. Informe que preços e disponibilidade mudam rápido e
+      devem ser conferidos no site da companhia.
+    palavras_chave: [promoção, passagem, passagens, voo, voos, milhas, destino, viagem, aeroporto, companhia aérea, visto, hospedagem, rio de janeiro, galeão]
+    fontes:
+      - https://passageirodeprimeira.com/feed/
+      - https://www.melhoresdestinos.com.br/feed
+      - https://g1.globo.com/rss/g1/turismo-e-viagem/
+
+  - nome: Ciência e curiosidades
+    peso: 1
+    max_materias: 3
+    instrucoes: >
+      Quadro curto de "drops" de ciência: descobertas recentes, avanços em espaço, saúde,
+      natureza e tecnologia, e curiosidades do tipo "você sabia?". Cada item em poucas frases,
+      em linguagem simples, dizendo o que foi descoberto e por que é interessante. Seja
+      cuidadoso: diferencie resultado confirmado de hipótese ou estudo preliminar, e ignore
+      manchetes sensacionalistas.
+    fontes:
+      - https://revistagalileu.globo.com/rss/revistagalileu/
+      - https://super.abril.com.br/feed/
+      - https://olhardigital.com.br/feed/
+      - https://agencia.fapesp.br/rss/
+
+  - nome: Saúde e fitness
+    peso: 1
+    max_materias: 3
+    instrucoes: >
+      Quadro curto de "drops" de saúde e fitness: pesquisas recentes e dicas práticas de treino,
+      sono, alimentação e bem-estar, explicadas de forma simples e em poucas frases. Não dê
+      diagnóstico nem recomendação médica individual; quando for relevante, lembre que dúvidas
+      de saúde devem ser levadas a um profissional. Desconfie de promessas milagrosas e de
+      suplementos "revolucionários": só relate se houver base em estudo ou fonte confiável.
+    fontes:
+      - https://g1.globo.com/rss/g1/ciencia-e-saude/
+      - https://drauziovarella.uol.com.br/feed/
+      - https://agenciabrasil.ebc.com.br/rss/saude/feed.xml
+
+  - nome: Esportes
+    peso: 2
+    max_materias: 6
+    instrucoes: >
+      Resumo esportivo em tom animado: resultados e destaques do dia, jogos importantes que vêm
+      por aí (com data e horário quando a fonte informar), e principais notícias do futebol
+      brasileiro e dos clubes do Rio de Janeiro, além de grandes eventos de outros esportes.
+      Informe placares e fatos; evite polêmica de arbitragem e opinião.
+    palavras_chave: [flamengo, fluminense, vasco, botafogo, brasileirão, copa do brasil, libertadores, seleção, fórmula 1, nba, olimpíadas]
+    fontes:
+      - https://ge.globo.com/rss/ge/
+      - https://ge.globo.com/rss/ge/futebol/
+      - https://www.espn.com.br/espn/rss/news
+
   # Exemplo de tema extra: tire o # do começo das linhas para ativar
   # - nome: Energia solar
   #   peso: 2
