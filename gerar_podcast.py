@@ -334,6 +334,25 @@ def completar_imagens(itens: list[dict], maximo: int = 80) -> int:
     return n
 
 
+_EN = {"the", "and", "of", "to", "in", "for", "with", "is", "are", "on", "how", "new", "why", "what",
+       "your", "from", "this", "that", "you", "its", "has", "have", "will", "can", "after", "about"}
+_PT = {"de", "da", "do", "dos", "das", "que", "para", "com", "em", "uma", "um", "os", "as", "no", "na",
+       "não", "é", "por", "mais", "se", "ao", "como", "sobre", "pelo", "pela"}
+
+
+def parece_ingles(titulo: str) -> bool:
+    """Último recurso, quando o feed não informa o idioma: olha as palavras comuns do título."""
+    palavras = re.findall(r"[a-zà-ú']+", titulo.lower())
+    return len(palavras) >= 4 and sum(p in _EN for p in palavras) >= 2 and not any(p in _PT for p in palavras)
+
+
+def idioma_da_fonte(entrada, feed) -> str:
+    """'pt', 'en'... Vem de 'idioma:' na fonte, ou do campo language do feed; '' se ninguém informa."""
+    if isinstance(entrada, dict) and entrada.get("idioma"):
+        return str(entrada["idioma"]).lower()[:2]
+    return str(feed.feed.get("language") or "").lower()[:2]
+
+
 def coletar_tema(tema: dict, cfg: dict, vistos: dict, relatorio: list | None = None) -> tuple[list[dict], int]:
     """Devolve (matérias escolhidas, quantidade de feeds que responderam).
     Se 'relatorio' for passada, recebe uma linha por feed (ok, vazio ou falha)."""
@@ -360,6 +379,7 @@ def coletar_tema(tema: dict, cfg: dict, vistos: dict, relatorio: list | None = N
             continue
         feeds_ok += 1
         fonte = sem_html(feed.feed.get("title", "")) or urlsplit(url).netloc
+        idioma = idioma_da_fonte(entrada, feed)
         candidatas = []
         for e in feed.entries:
             titulo = sem_html(e.get("title", ""))
@@ -384,7 +404,8 @@ def coletar_tema(tema: dict, cfg: dict, vistos: dict, relatorio: list | None = N
                 continue
             candidatas.append({"titulo": titulo, "link": link, "fonte": fonte, "url": url,
                                "resumo": resumo, "dt": dt, "chave": chave, "pontos": pontos,
-                               "imagem": imagem_da_entrada(e, link)})
+                               "imagem": imagem_da_entrada(e, link),
+                               "estrangeira": (idioma != "pt") if idioma else parece_ingles(titulo)})
         candidatas.sort(key=lambda i: (i["pontos"], i["dt"] or limite), reverse=True)
         por_fonte.append(candidatas[: por_fonte_max])
         infos.append({"url": url, "fonte": fonte, "estado": "ok" if feed.entries else "vazio",
@@ -921,7 +942,8 @@ def _so_pagina(cfg: dict, caminho: Path, args) -> None:
                 temas_pagina.append({"nome": nome_falado(tema),
                                      "itens": [{"titulo": i["titulo"], "fonte": i["fonte"], "link": i["link"],
                                                 "dt": i["dt"].isoformat() if i["dt"] else None,
-                                                "img": i.get("imagem") or None} for i in itens]})
+                                                "img": i.get("imagem") or None,
+                                                "trad": bool(i.get("estrangeira"))} for i in itens]})
         rel["temas"] += [{"nome": n, "estado": "fora", "feeds": []} for n in fora]
         try:
             completar_imagens(todos_itens)
@@ -930,6 +952,7 @@ def _so_pagina(cfg: dict, caminho: Path, args) -> None:
         for tp, (_, itens_t) in zip(temas_pagina, itens_por_tema):
             for ref, i in zip(tp["itens"], itens_t):
                 ref["img"] = i.get("imagem") or None
+                ref["trad"] = bool(i.get("estrangeira"))
     finally:
         log.removeHandler(captura)
 
@@ -1115,7 +1138,8 @@ def _processar_perfil(cfg: dict, caminho: Path, args, chave: str, modelos: list[
         "temas": [{"nome": nome_falado(t),
                    "itens": [{"titulo": i["titulo"], "fonte": i["fonte"], "link": i["link"],
                               "dt": i["dt"].isoformat() if i["dt"] else None,
-                              "img": i.get("imagem") or None} for i in itens]}
+                              "img": i.get("imagem") or None,
+                              "trad": bool(i.get("estrangeira"))} for i in itens]}
                   for t, itens in usados],
         "previsao": previsao_dados,
     }

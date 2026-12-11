@@ -53,6 +53,7 @@ Tudo está em `config/<pessoa>.yaml`. Não precisa mexer no código.
 - **Mais ou menos tempo para um tema**: mude o `peso` (é proporcional).
 - **Filtrar assunto**: `palavras_chave` (sobem na fila), `somente_com_palavra_chave: true`
   (descarta o resto) e `excluir` (ignora matérias com esses termos).
+- **Matérias em outro idioma**: a página mostra um link "🌐 traduzir" (Google Tradutor) ao lado de cada matéria que não está em português. O idioma vem do próprio feed; se um feed não informar, o script tenta adivinhar pelo título. Para forçar, escreva `- {url: https://site.com/feed/, idioma: en}` na fonte.
 - **Fonte só com certos assuntos**: em vez da URL pura, use
   `- url: https://site.com/feed` + `somente_com: [palavra, outra]`. Dessa fonte só entram matérias
   que citem uma dessas palavras (útil para sites generalistas em temas específicos).

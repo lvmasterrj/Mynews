@@ -11,7 +11,7 @@ from __future__ import annotations
 import html
 from datetime import datetime
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import quote, urlsplit
 from zoneinfo import ZoneInfo
 
 TZ = ZoneInfo("America/Sao_Paulo")
@@ -54,6 +54,8 @@ ul.mat li{padding:10px 0;border-top:1px solid var(--bd)}
 ul.mat li:first-child{border-top:0;padding-top:2px}
 ul.mat a.tt{color:var(--ac);text-decoration:none;font-weight:600;overflow-wrap:anywhere}
 ul.mat a.tt:hover{text-decoration:underline}
+.trad{color:var(--ac);text-decoration:none;font-weight:600;white-space:nowrap}
+.trad:hover{text-decoration:underline}
 li.row{display:flex;gap:12px;align-items:flex-start;justify-content:space-between}
 li.row .tx{min-width:0;flex:1}
 .thumb{display:block;flex:none;overflow:hidden;border-radius:8px;background:var(--bd)}
@@ -159,12 +161,19 @@ def _imagem(url: str, href: str) -> str:
             f'<img src="{esc(url)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a>')
 
 
+def url_traducao(href: str) -> str:
+    return "https://translate.google.com/translate?sl=auto&tl=pt&u=" + quote(href, safe="")
+
+
 def _materia(i: dict, destaque: bool) -> str:
     href = link_seguro(i.get("link"))
     titulo = esc(i.get("titulo", ""))
     a = (f'<a class="tt" href="{esc(href)}" target="_blank" rel="noopener noreferrer">{titulo}</a>'
          if href else f"<b>{titulo}</b>")
-    meta = " · ".join(x for x in (esc(i.get("fonte", "")), fmt_dt(i.get("dt"))) if x)
+    trad = (f'<a class="trad" href="{esc(url_traducao(href))}" target="_blank" rel="noopener noreferrer" '
+            f'title="Abrir a matéria traduzida para o português (Google Tradutor)">🌐 traduzir</a>'
+            if i.get("trad") and href else "")
+    meta = " · ".join(x for x in (esc(i.get("fonte", "")), fmt_dt(i.get("dt")), trad) if x)
     texto = f'<div class="tx">{a}<span class="meta">{meta}</span></div>'
     img = img_segura(i.get("img"))
     foto = _imagem(img, href) if img and href else ""
