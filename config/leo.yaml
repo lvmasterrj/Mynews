@@ -127,6 +127,27 @@ temas:
       - https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml
       - https://feeds.bbci.co.uk/portuguese/rss.xml
 
+  - nome: Entretenimento (filmes, séries, games, streamings e fofocas)
+    nome_falado: Entretenimento
+    peso: 2
+    instrucoes: >
+      Quadro leve e descontraído, em tom de conversa. Cubra novidades de filmes, séries e jogos
+      (estreias, trailers, renovações e cancelamentos, lançamentos e atualizações de games),
+      novidades dos streamings (Netflix, Max, Disney+, Prime Video e outros, com o que chegou
+      ou vai sair do catálogo) e fofocas leves do mundo dos famosos. Dê preferência às
+      novidades mais comentadas. Não conte spoilers de filmes e séries. Nas fofocas, use só o
+      que as fontes publicaram, atribua a informação ("segundo o site X") e trate boato como
+      boato, nunca como fato. Não explore a vida privada de pessoas que não sejam figuras
+      públicas e não fale de tragédias, doenças, crianças ou assuntos de dor pessoal de famosos.
+    palavras_chave: [filme, série, streaming, netflix, max, disney, prime video, apple tv, estreia, trailer, temporada, game, games, jogo, playstation, xbox, nintendo, steam, cinema, oscar, famoso, celebridade]
+    fontes:
+      - https://g1.globo.com/rss/g1/pop-arte/
+      - https://feeds.folha.uol.com.br/ilustrada/rss091.xml
+      - https://www.omelete.com.br/rss
+      - https://www.adorocinema.com/rss/noticias.xml
+      - https://br.ign.com/feed.xml
+      - https://jovemnerd.com.br/feed/
+
   # Exemplo de tema extra: tire o # do começo das linhas para ativar
   # - nome: Energia solar
   #   peso: 2
