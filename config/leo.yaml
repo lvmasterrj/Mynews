@@ -28,6 +28,7 @@ sobre_o_ouvinte: >
 #   excluir ..................... matérias com esses termos são ignoradas
 #   nome_falado ................. (opcional) como o nome do tema é lido em voz alta
 #   fontes ...................... feeds RSS (teste com: --checar-feeds)
+#                                 uma fonte pode ser '- url: ...' + 'somente_com: [termos]' para aceitar dela só esses assuntos
 #   dias ........................ (opcional) dias da semana em que o tema entra; sem isso, entra todo dia
 #                                 ex.: dias: [segunda, quinta]. O tempo vai para os temas do dia.
 # ---------------------------------------------------------------------
@@ -60,6 +61,8 @@ temas:
       - https://css-tricks.com/feed/
       - https://www.smashingmagazine.com/feed/
       - https://web.dev/feed.xml
+      - url: https://www.brasilparalelo.com.br/noticias
+        somente_com: [tecnologia, programação, software, internet, aplicativo]
 
   - nome: Tecnologia e inteligência artificial
     peso: 2
@@ -88,6 +91,8 @@ temas:
       - https://venturebeat.com/category/ai/feed/
       - https://blog.prusa3d.com/feed/
       - https://hackaday.com/tag/3d-printing/feed/
+      - url: https://www.brasilparalelo.com.br/noticias
+        somente_com: [inteligência artificial, ia, tecnologia, internet, redes sociais, algoritmo, big tech, 3d]
 
   - nome: Economia e investimentos
     peso: 3
@@ -102,6 +107,8 @@ temas:
       - https://www.moneytimes.com.br/feed/
       - https://www.gazetadopovo.com.br/feed/rss/economia.xml
       - https://revistaoeste.com/economia/feed/
+      - url: https://www.brasilparalelo.com.br/noticias
+        somente_com: [economia, inflação, juros, dólar, imposto, impostos, orçamento, banco central, mercado, investimento, pib]
 
   - nome: Política e poderes da República
     nome_falado: Política
@@ -151,6 +158,8 @@ temas:
       - https://www.gazetadopovo.com.br/feed/rss/mundo.xml
       - https://revistaoeste.com/mundo/feed/
       - https://feeds.bbci.co.uk/portuguese/rss.xml
+      - url: https://www.brasilparalelo.com.br/noticias
+        somente_com: [eua, estados unidos, china, rússia, ucrânia, europa, israel, guerra, onu, internacional, oriente médio, trump]
 
   - nome: Rio de Janeiro e Brasil
     peso: 4
@@ -161,6 +170,8 @@ temas:
       - https://g1.globo.com/rss/g1/rio-de-janeiro/
       - https://g1.globo.com/rss/g1/
       - https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml
+      - url: https://www.brasilparalelo.com.br/noticias
+        somente_com: [rio de janeiro, brasil, brasileiro, governo, segurança, violência, cidade, estado]
 
   - nome: Entretenimento (filmes, séries, games, streamings e fofocas)
     nome_falado: Entretenimento
@@ -182,6 +193,8 @@ temas:
       - https://www.adorocinema.com/rss/noticias.xml
       - https://br.ign.com/feed.xml
       - https://jovemnerd.com.br/feed/
+      - url: https://www.brasilparalelo.com.br/noticias
+        somente_com: [filme, série, cinema, documentário, cultura, streaming, música, livro]
 
   - nome: Viagens
     peso: 1
@@ -199,6 +212,8 @@ temas:
       - https://passageirodeprimeira.com/feed/
       - https://www.melhoresdestinos.com.br/feed
       - https://g1.globo.com/rss/g1/turismo-e-viagem/
+      - url: https://www.brasilparalelo.com.br/noticias
+        somente_com: [viagem, turismo, destino, aeroporto, passagem]
 
   - nome: Ciência e curiosidades
     peso: 1
@@ -215,6 +230,8 @@ temas:
       - https://super.abril.com.br/feed/
       - https://olhardigital.com.br/feed/
       - https://agencia.fapesp.br/rss/
+      - url: https://www.brasilparalelo.com.br/noticias
+        somente_com: [ciência, pesquisa, estudo, descoberta, espaço, história, arqueologia]
 
   - nome: Saúde e fitness
     peso: 1
@@ -230,6 +247,8 @@ temas:
       - https://g1.globo.com/rss/g1/ciencia-e-saude/
       - https://drauziovarella.uol.com.br/feed/
       - https://agenciabrasil.ebc.com.br/rss/saude/feed.xml
+      - url: https://www.brasilparalelo.com.br/noticias
+        somente_com: [saúde, médico, vacina, alimentação, treino, exercício, doença]
 
   - nome: Esportes
     peso: 2
@@ -244,6 +263,8 @@ temas:
       - https://ge.globo.com/rss/ge/
       - https://ge.globo.com/rss/ge/futebol/
       - https://www.espn.com.br/espn/rss/news
+      - url: https://www.brasilparalelo.com.br/noticias
+        somente_com: [esporte, futebol, olimpíadas, atleta, copa, campeonato]
 
   # Exemplo de tema extra: tire o # do começo das linhas para ativar
   # - nome: Energia solar

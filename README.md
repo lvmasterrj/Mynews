@@ -53,6 +53,11 @@ Tudo está em `config/<pessoa>.yaml`. Não precisa mexer no código.
 - **Mais ou menos tempo para um tema**: mude o `peso` (é proporcional).
 - **Filtrar assunto**: `palavras_chave` (sobem na fila), `somente_com_palavra_chave: true`
   (descarta o resto) e `excluir` (ignora matérias com esses termos).
+- **Fonte só com certos assuntos**: em vez da URL pura, use
+  `- url: https://site.com/feed` + `somente_com: [palavra, outra]`. Dessa fonte só entram matérias
+  que citem uma dessas palavras (útil para sites generalistas em temas específicos).
+- **Página em vez de feed**: se a URL for uma página comum, o script procura sozinho o feed RSS
+  anunciado nela.
 - **Quantidade de matérias**: `max_materias_por_tema` e `max_por_fonte` no topo do perfil; para um
   tema específico, escreva `max_materias: 20` dentro dele. Só entra o que foi publicado nas últimas
   `horas_retroativas`, então mais matérias também dependem de ter mais fontes ou de aumentar esse prazo.

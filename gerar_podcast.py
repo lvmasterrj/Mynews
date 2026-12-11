@@ -255,7 +255,11 @@ def coletar_tema(tema: dict, cfg: dict, vistos: dict) -> tuple[list[dict], int]:
 
     por_fonte: list[list[dict]] = []
     feeds_ok = 0
-    for url in tema["fontes"]:
+    for entrada in tema["fontes"]:
+        # fonte pode ser só a URL, ou {url: ..., somente_com: [termos]} para aceitar dela só o que combina
+        url, filtro = ((entrada["url"], entrada.get("somente_com") or []) if isinstance(entrada, dict)
+                       else (entrada, []))
+        filtro_pat = [padrao_termo(k) for k in filtro]
         try:
             feed = ler_feed(url)
         except Exception as e:  # feed fora do ar não derruba o episódio
@@ -278,6 +282,8 @@ def coletar_tema(tema: dict, cfg: dict, vistos: dict) -> tuple[list[dict], int]:
             if chave in vistos:
                 continue
             alvo = f"{titulo} {resumo}".lower()
+            if filtro_pat and not any(p.search(alvo) for p in filtro_pat):
+                continue
             if any(p.search(alvo) for p in excluir):
                 continue
             pontos = sum(1 for p in padroes if p.search(alvo))
@@ -679,7 +685,8 @@ def bloco_previsao(tema: dict) -> str | None:
 def checar_feeds(cfg: dict) -> None:
     for tema in cfg["temas"]:
         print(f"\n{tema['nome']}")
-        for url in tema.get("fontes", []):
+        for entrada in tema.get("fontes", []):
+            url = entrada["url"] if isinstance(entrada, dict) else entrada
             try:
                 feed = ler_feed(url)
                 datas = [d for d in (data_item(e) for e in feed.entries) if d]
