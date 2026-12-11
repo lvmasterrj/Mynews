@@ -759,8 +759,71 @@ def registrar_execucao(estado: dict, resultado: str, mensagem: str, rel: dict) -
     estado["execucoes"] = estado["execucoes"][-15:]
 
 
+def _so_pagina(cfg: dict, caminho: Path, args) -> None:
+    """Teste rápido da página: coleta as fontes e a previsão de verdade, mas não usa Gemini nem voz.
+
+    Monta index.html e status.html com o último episódio já publicado (o áudio é o dele) e as
+    notícias que existem agora. NÃO grava estado.json: nada do episódio real é alterado.
+    """
+    if not cfg.get("pagina"):
+        log.info("%s: a página não está ativada neste perfil (pagina: true); nada a fazer.", caminho.stem)
+        return
+    pasta = Path(args.saida) / cfg["slug"]
+    estado = ler_estado(pasta)
+    if not estado["episodios"]:
+        raise RuntimeError("ainda não há nenhum episódio publicado; rode o workflow normal primeiro")
+    t0 = time.monotonic()
+    _zerar_estat()
+    rel = novo_relatorio()
+    captura = _Captura(rel["ocorrencias"])
+    log.addHandler(captura)
+    try:
+        hoje = datetime.now(TZ)
+        rel["inicio"] = hoje.isoformat()
+        temas_hoje = [t for t in cfg["temas"] if tema_ativo(t, hoje)]
+        fora = [nome_falado(t) for t in cfg["temas"] if t not in temas_hoje]
+        ja_usadas: dict = {}      # ignora o que já foi falado: mostra tudo o que as fontes têm agora
+        temas_pagina: list[dict] = []
+        previsao_dados: dict | None = None
+        for tema in temas_hoje:
+            if tema.get("tipo") == "previsao":
+                log.info("Previsão do tempo: %s", tema.get("cidade") or tema["nome"])
+                texto, daily, erro = bloco_previsao(tema)
+                rel["previsao"] = {"estado": "ok" if texto else "falhou", "erro": erro}
+                if texto:
+                    previsao_dados = {"cidade": tema.get("cidade") or tema["nome"], "daily": daily}
+                continue
+            log.info("Coletando: %s", tema["nome"])
+            feeds_rel: list[dict] = []
+            itens, _ok = coletar_tema(tema, cfg, ja_usadas, feeds_rel)
+            rel["temas"].append({"nome": nome_falado(tema), "feeds": feeds_rel, "materias": len(itens),
+                                 "estado": "ok" if itens else "sem_materias"})
+            ja_usadas.update({i["chave"]: "hoje" for i in itens})
+            if itens:
+                temas_pagina.append({"nome": nome_falado(tema),
+                                     "itens": [{"titulo": i["titulo"], "fonte": i["fonte"], "link": i["link"],
+                                                "dt": i["dt"].isoformat() if i["dt"] else None} for i in itens]})
+        rel["temas"] += [{"nome": n, "estado": "fora", "feeds": []} for n in fora]
+    finally:
+        log.removeHandler(captura)
+
+    ultimo = max(estado["episodios"], key=lambda e: e["data_iso"])
+    teste = dict(ultimo, titulo=f"{ultimo['titulo']} · teste da página",
+                 temas=temas_pagina, previsao=previsao_dados)
+    copia = dict(estado, episodios=[e for e in estado["episodios"] if e is not ultimo] + [teste])
+    fechar_relatorio(rel, t0)
+    registrar_execucao(copia, "teste_pagina",
+                       "Teste da página: só as fontes e a previsão foram consultadas de verdade. "
+                       "Não houve roteiro nem voz, e o áudio do player é o do último episódio publicado.", rel)
+    pagina.gerar(cfg, copia, pasta)      # o estado.json NÃO é gravado
+    log.info("Página de teste gerada em %s (matérias: %d temas com notícia)", pasta, len(temas_pagina))
+
+
 def processar_perfil(caminho: Path, args, chave: str, modelos: list[str], base_url: str) -> None:
     cfg = carregar_config(caminho)
+    if args.so_pagina:
+        _so_pagina(cfg, caminho, args)
+        return
     rel = novo_relatorio()
     t0 = time.monotonic()
     _zerar_estat()
@@ -954,6 +1017,8 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--saida", default="site", help="pasta de saída (padrão: site)")
     ap.add_argument("--checar-feeds", action="store_true", help="só testa as fontes RSS")
     ap.add_argument("--so-roteiro", action="store_true", help="gera só o texto, sem áudio")
+    ap.add_argument("--so-pagina", action="store_true",
+                    help="testa só a página: coleta fontes e previsão, sem Gemini nem voz, sem tocar no estado")
     ap.add_argument("--refazer", action="store_true",
                     help="ignora as notícias já usadas e substitui o episódio de hoje")
     ap.add_argument("-v", "--verbose", action="store_true")
@@ -976,7 +1041,7 @@ def main(argv: list[str] | None = None) -> int:
         return 2
 
     chave = os.environ.get("GEMINI_API_KEY", "").strip()
-    if not args.checar_feeds and not chave:
+    if not args.checar_feeds and not args.so_pagina and not chave:
         print("Defina a variável de ambiente GEMINI_API_KEY.", file=sys.stderr)
         return 2
     escolhido = os.environ.get("GEMINI_MODEL", "").strip()

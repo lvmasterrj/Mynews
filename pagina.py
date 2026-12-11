@@ -230,7 +230,8 @@ def _cor_execucao(ex: dict) -> str:
 def _execucao(ex: dict, aberto: bool) -> str:
     rel = ex.get("relatorio", {})
     cor = _cor_execucao(ex)
-    resultado = {"publicado": "episódio publicado", "falhou": "FALHOU"}.get(ex.get("resultado"), ex.get("resultado", ""))
+    resultado = {"publicado": "episódio publicado", "falhou": "FALHOU",
+                 "teste_pagina": "TESTE da página (sem Gemini e sem voz)"}.get(ex.get("resultado"), ex.get("resultado", ""))
     kv = [("Início", fmt_dt(rel.get("inicio"))), ("Duração da geração", fmt_dur(rel.get("duracao_execucao_s")))]
     if ex.get("resultado") == "publicado":
         kv += [("Áudio", fmt_dur(rel.get("segundos_audio"))),
@@ -238,14 +239,17 @@ def _execucao(ex: dict, aberto: bool) -> str:
     modelos = rel.get("modelos") or {}
     if modelos:
         kv.append(("Modelos do Gemini", ", ".join(f"{m} ({n}x)" for m, n in modelos.items())))
-    kv.append(("Chamadas ao Gemini", f"{rel.get('chamadas_gemini', 0)} com sucesso · "
-                                     f"{rel.get('congestionado', 0)} recusas por congestionamento ou limite"))
+    if ex.get("resultado") != "teste_pagina":
+        kv.append(("Chamadas ao Gemini", f"{rel.get('chamadas_gemini', 0)} com sucesso · "
+                                         f"{rel.get('congestionado', 0)} recusas por congestionamento ou limite"))
     prev = rel.get("previsao")
     if prev:
         kv.append(("Previsão do tempo", "ok" if prev.get("estado") == "ok" else f"indisponível ({prev.get('erro', '')})"))
     kv_html = "".join(f"<dt>{esc(k)}</dt><dd>{esc(v)}</dd>" for k, v in kv)
     msg = ""
-    if ex.get("mensagem"):
+    if ex.get("mensagem") and ex.get("resultado") == "teste_pagina":
+        msg = f'<div class="ocor"><b>Teste:</b> {esc(ex["mensagem"])}</div>'
+    elif ex.get("mensagem"):
         msg = f'<div class="ocor ruim"><b>Erro:</b> {esc(ex["mensagem"])}</div>'
     temas = []
     for t in rel.get("temas", []):

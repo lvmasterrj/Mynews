@@ -85,6 +85,7 @@ $env:GEMINI_API_KEY="sua-chave"
 ```bash
 python gerar_podcast.py --perfil leo --checar-feeds             # testa as fontes
 python gerar_podcast.py --perfil leo --so-roteiro               # só texto (salvo em rascunhos/)
+python gerar_podcast.py --perfil leo --so-pagina                # testa só a página e o status (sem Gemini nem voz; no GitHub: Run workflow > "Só testar a página")
 python gerar_podcast.py --perfil leo --saida site_teste         # episódio completo
 python gerar_podcast.py --perfil leo --saida site_teste --refazer   # refaz o de hoje
 ```
