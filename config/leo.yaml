@@ -90,6 +90,32 @@ temas:
       - https://feeds.folha.uol.com.br/mercado/rss091.xml
       - https://www.moneytimes.com.br/feed/
 
+  - nome: Política e poderes da República
+    nome_falado: Política
+    peso: 3
+    instrucoes: >
+      Cubra as atualidades da Presidência, do Congresso (Câmara e Senado) e do Judiciário
+      (STF e tribunais superiores), além de corrupção, investigações da Polícia Federal e do
+      Ministério Público, e julgamentos importantes. Priorize o que mudou nas últimas horas:
+      decisões, votações, medidas do governo, operações e julgamentos, explicando em linguagem
+      simples o que aconteceu e o que isso significa na prática.
+      Mantenha tom estritamente neutro e factual, sem adjetivos de juízo e sem tomar partido
+      de governo, oposição ou de qualquer político. Quando um assunto for controverso, apresente
+      o que cada lado diz, atribuindo a fala a quem a disse. Em casos de investigação e processo,
+      use "segundo a acusação" e "a defesa afirma", lembre que ninguém é culpado antes de
+      condenação definitiva, e não trate suspeita como fato. Não faça previsão de resultado de
+      eleição nem recomendação de voto.
+    palavras_chave: [presidente, planalto, governo federal, congresso, câmara, senado, deputado, senador, stf, supremo, tse, pgr, ministro, judiciário, corrupção, julgamento, polícia federal, operação, cpi, eleição, medida provisória, votação]
+    fontes:
+      - https://g1.globo.com/rss/g1/politica/
+      - https://agenciabrasil.ebc.com.br/rss/politica/feed.xml
+      - https://feeds.folha.uol.com.br/poder/rss091.xml
+      - https://www.poder360.com.br/feed/
+      - https://www.gazetadopovo.com.br/feed/rss/republica.xml
+      - https://www.cartacapital.com.br/feed/
+      - https://www.camara.leg.br/noticias/rss/ultimas-noticias
+      - https://www12.senado.leg.br/noticias/rss
+
   - nome: Rio de Janeiro e Brasil
     peso: 4
     instrucoes: >
