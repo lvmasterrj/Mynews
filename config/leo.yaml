@@ -192,10 +192,8 @@ temas:
     fontes:
       - https://g1.globo.com/rss/g1/pop-arte/
       - https://feeds.folha.uol.com.br/ilustrada/rss091.xml
-      - https://www.omelete.com.br/rss
-      - https://www.adorocinema.com/rss/noticias.xml
       - https://br.ign.com/feed.xml
-      - https://jovemnerd.com.br/feed/
+      - https://www.cnnbrasil.com.br/entretenimento/feed/
       - url: https://www.brasilparalelo.com.br/noticias/feed.xml
         somente_com: [filme, série, cinema, documentário, cultura, streaming, música, livro]
 
@@ -265,7 +263,8 @@ temas:
     fontes:
       - https://ge.globo.com/rss/ge/
       - https://ge.globo.com/rss/ge/futebol/
-      - https://www.espn.com.br/espn/rss/news
+      - https://www.gazetaesportiva.com/feed/
+      - https://trivela.com.br/feed/
       - url: https://www.brasilparalelo.com.br/noticias/feed.xml
         somente_com: [esporte, futebol, olimpíadas, atleta, copa, campeonato]
 
