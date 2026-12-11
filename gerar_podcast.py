@@ -48,6 +48,8 @@ from zoneinfo import ZoneInfo
 import requests
 import yaml
 
+import pagina
+
 log = logging.getLogger("podcast")
 
 TZ = ZoneInfo("America/Sao_Paulo")
@@ -77,6 +79,7 @@ PADROES = {
     "pausa_entre_chamadas_s": 12,
     "materias_por_chamada": 4,
     "minimo_minutos": 10,
+    "pagina": False,
     "sobre_o_ouvinte": "",
 }
 
@@ -244,8 +247,9 @@ def data_item(entrada) -> datetime | None:
     return None
 
 
-def coletar_tema(tema: dict, cfg: dict, vistos: dict) -> tuple[list[dict], int]:
-    """Devolve (matérias escolhidas, quantidade de feeds que responderam)."""
+def coletar_tema(tema: dict, cfg: dict, vistos: dict, relatorio: list | None = None) -> tuple[list[dict], int]:
+    """Devolve (matérias escolhidas, quantidade de feeds que responderam).
+    Se 'relatorio' for passada, recebe uma linha por feed (ok, vazio ou falha)."""
     limite = datetime.now(timezone.utc) - timedelta(hours=cfg["horas_retroativas"])
     padroes = [padrao_termo(k) for k in tema.get("palavras_chave", [])]
     excluir = [padrao_termo(k) for k in tema.get("excluir", [])]
@@ -255,6 +259,7 @@ def coletar_tema(tema: dict, cfg: dict, vistos: dict) -> tuple[list[dict], int]:
 
     por_fonte: list[list[dict]] = []
     feeds_ok = 0
+    infos: list[dict] = []
     for entrada in tema["fontes"]:
         # fonte pode ser só a URL, ou {url: ..., somente_com: [termos]} para aceitar dela só o que combina
         url, filtro = ((entrada["url"], entrada.get("somente_com") or []) if isinstance(entrada, dict)
@@ -264,6 +269,7 @@ def coletar_tema(tema: dict, cfg: dict, vistos: dict) -> tuple[list[dict], int]:
             feed = ler_feed(url)
         except Exception as e:  # feed fora do ar não derruba o episódio
             log.warning("  feed falhou (%s): %s", url, e)
+            infos.append({"url": url, "fonte": urlsplit(url).netloc, "estado": "falha", "erro": str(e)[:160]})
             continue
         feeds_ok += 1
         fonte = sem_html(feed.feed.get("title", "")) or urlsplit(url).netloc
@@ -289,10 +295,12 @@ def coletar_tema(tema: dict, cfg: dict, vistos: dict) -> tuple[list[dict], int]:
             pontos = sum(1 for p in padroes if p.search(alvo))
             if exigir and pontos == 0:
                 continue
-            candidatas.append({"titulo": titulo, "link": link, "fonte": fonte,
+            candidatas.append({"titulo": titulo, "link": link, "fonte": fonte, "url": url,
                                "resumo": resumo, "dt": dt, "chave": chave, "pontos": pontos})
         candidatas.sort(key=lambda i: (i["pontos"], i["dt"] or limite), reverse=True)
         por_fonte.append(candidatas[: por_fonte_max])
+        infos.append({"url": url, "fonte": fonte, "estado": "ok" if feed.entries else "vazio",
+                      "entradas": len(feed.entries), "novas": len(candidatas), "usadas": 0})
 
     # intercala as fontes para nenhuma dominar o tema
     escolhidas: list[dict] = []
@@ -307,6 +315,12 @@ def coletar_tema(tema: dict, cfg: dict, vistos: dict) -> tuple[list[dict], int]:
                     titulos_vistos.add(tn)
                     escolhidas.append(item)
         rodada += 1
+    for item in escolhidas:
+        for info in infos:
+            if info["url"] == item["url"] and info["estado"] != "falha":
+                info["usadas"] += 1
+    if relatorio is not None:
+        relatorio.extend(infos)
     return escolhidas, feeds_ok
 
 
@@ -331,6 +345,14 @@ def enriquecer(itens: list[dict]) -> None:
 
 
 # ------------------------------------------------------------------- Gemini
+
+ESTAT: dict = {"chamadas": 0, "congestionado": 0, "modelos": {}}
+
+
+def _zerar_estat() -> None:
+    ESTAT.clear()
+    ESTAT.update({"chamadas": 0, "congestionado": 0, "modelos": {}})
+
 
 class ModeloIndisponivel(RuntimeError):
     """O modelo não existe, foi aposentado ou não tem cota gratuita para esta chave (permanente)."""
@@ -398,8 +420,11 @@ def gemini_com_fallback(prompt: str, sis: str, modelos: list[str], chave: str, r
                 modelos.remove(modelo)
                 continue
             except ModeloSobrecarregado:
+                ESTAT["congestionado"] += 1
                 log.warning("  %s congestionado; tentando o próximo modelo", modelo)
                 continue
+            ESTAT["chamadas"] += 1
+            ESTAT["modelos"][modelo] = ESTAT["modelos"].get(modelo, 0) + 1
             if modelos[0] != modelo:
                 modelos.remove(modelo)
                 modelos.insert(0, modelo)
@@ -672,14 +697,15 @@ def texto_previsao(cidade: str, daily: dict) -> str:
     return " ".join(frases)
 
 
-def bloco_previsao(tema: dict) -> str | None:
+def bloco_previsao(tema: dict) -> tuple[str | None, dict | None, str]:
+    """Devolve (texto, dados, erro). Sem previsão o episódio sai do mesmo jeito."""
     try:
         dias = int(tema.get("dias_previsao", 4))
         daily = buscar_previsao(float(tema["latitude"]), float(tema["longitude"]), dias)
-        return texto_previsao(tema.get("cidade") or tema["nome"], daily)
-    except Exception as e:  # sem previsão o episódio sai do mesmo jeito
+        return texto_previsao(tema.get("cidade") or tema["nome"], daily), daily, ""
+    except Exception as e:
         log.warning("  previsão do tempo indisponível: %s", e)
-        return None
+        return None, None, str(e)[:160]
 
 
 def checar_feeds(cfg: dict) -> None:
@@ -697,8 +723,73 @@ def checar_feeds(cfg: dict) -> None:
                 print(f"  FALHA {url} -> {e}")
 
 
+class _Captura(logging.Handler):
+    """Guarda os avisos e erros da execução para o relatório (status.html)."""
+
+    def __init__(self, destino: list):
+        super().__init__(level=logging.WARNING)
+        self.destino = destino
+
+    def emit(self, record: logging.LogRecord) -> None:
+        msg = f"{record.levelname.lower()}: {record.getMessage().strip()}"[:300]
+        if msg not in self.destino and len(self.destino) < 60:
+            self.destino.append(msg)
+
+
+def relatorio_tema(rel: dict, tema: dict) -> dict:
+    nome = nome_falado(tema)
+    return next(x for x in rel["temas"] if x["nome"] == nome and x.get("estado") != "fora")
+
+
+def novo_relatorio() -> dict:
+    return {"inicio": datetime.now(TZ).isoformat(), "temas": [], "ocorrencias": []}
+
+
+def fechar_relatorio(rel: dict, t0: float) -> None:
+    rel["fim"] = datetime.now(TZ).isoformat()
+    rel["duracao_execucao_s"] = int(time.monotonic() - t0)
+    rel["modelos"] = dict(ESTAT["modelos"])
+    rel["chamadas_gemini"] = ESTAT["chamadas"]
+    rel["congestionado"] = ESTAT["congestionado"]
+
+
+def registrar_execucao(estado: dict, resultado: str, mensagem: str, rel: dict) -> None:
+    estado.setdefault("execucoes", []).append(
+        {"quando": rel["inicio"], "resultado": resultado, "mensagem": mensagem, "relatorio": rel})
+    estado["execucoes"] = estado["execucoes"][-15:]
+
+
 def processar_perfil(caminho: Path, args, chave: str, modelos: list[str], base_url: str) -> None:
     cfg = carregar_config(caminho)
+    rel = novo_relatorio()
+    t0 = time.monotonic()
+    _zerar_estat()
+    captura = _Captura(rel["ocorrencias"])
+    log.addHandler(captura)
+    try:
+        _processar_perfil(cfg, caminho, args, chave, modelos, base_url, rel, t0)
+    except Exception as e:
+        # a falha também entra no relatório, para aparecer em status.html
+        if not (args.checar_feeds or args.so_roteiro):
+            try:
+                fechar_relatorio(rel, t0)
+                pasta = Path(args.saida) / cfg["slug"]
+                estado = ler_estado(pasta)
+                registrar_execucao(estado, "falhou", str(e)[:300], rel)
+                pasta.mkdir(parents=True, exist_ok=True)
+                (pasta / "estado.json").write_text(
+                    json.dumps(estado, ensure_ascii=False, indent=1), encoding="utf-8")
+                if cfg.get("pagina"):
+                    pagina.gerar(cfg, estado, pasta)
+            except Exception:
+                log.exception("não consegui gravar o relatório da falha")
+        raise
+    finally:
+        log.removeHandler(captura)
+
+
+def _processar_perfil(cfg: dict, caminho: Path, args, chave: str, modelos: list[str], base_url: str,
+                      rel: dict, t0: float) -> None:
     log.info("=== %s ===", caminho.stem)
     if "troque" in cfg["slug"]:
         log.warning("O 'slug' de %s ainda é o padrão. Troque por algo aleatório antes de usar de verdade.",
@@ -726,6 +817,7 @@ def processar_perfil(caminho: Path, args, chave: str, modelos: list[str], base_u
     fora = [nome_falado(t) for t in cfg["temas"] if t not in temas_hoje]
     if fora:
         log.info("Fora do ar hoje (%s): %s", DIAS[hoje.weekday()], ", ".join(fora))
+    rel["inicio"] = hoje.isoformat()
     temas_noticia = [t for t in temas_hoje if t.get("tipo") != "previsao"]
     temas_previsao = [t for t in temas_hoje if t.get("tipo") == "previsao"]
 
@@ -735,7 +827,10 @@ def processar_perfil(caminho: Path, args, chave: str, modelos: list[str], base_u
     ja_usadas = dict({} if refazer else vistos)   # cópia: só vira 'visto' de verdade ao publicar
     for tema in temas_noticia:
         log.info("Coletando: %s", tema["nome"])
-        itens, ok = coletar_tema(tema, cfg, ja_usadas)
+        feeds_rel: list[dict] = []
+        itens, ok = coletar_tema(tema, cfg, ja_usadas, feeds_rel)
+        rel["temas"].append({"nome": nome_falado(tema), "feeds": feeds_rel, "materias": len(itens),
+                             "estado": "ok" if itens else "sem_materias"})
         feeds_ok += ok
         ja_usadas.update({i["chave"]: "hoje" for i in itens})
         log.info("  %d matéria(s) nova(s)", len(itens))
@@ -749,17 +844,22 @@ def processar_perfil(caminho: Path, args, chave: str, modelos: list[str], base_u
                     "(use --refazer para gerar de novo com as mesmas notícias).")
         return
 
+    rel["temas"] += [{"nome": n, "estado": "fora", "feeds": []} for n in fora]
+
     # 2) roteiro (o tempo dos temas sem notícia é redistribuído entre os demais)
     util = max(cfg["duracao_minutos"] - MINUTOS_INTRO_OUTRO, 5)
     soma_pesos = sum(float(t.get("peso", 1)) for t, _ in coletas)
+    previsao_dados: dict | None = None
     blocos_previsao: list[str] = []
     nomes_previsao: list[str] = []
     for tema in temas_previsao:
         log.info("Previsão do tempo: %s", tema.get("cidade") or tema["nome"])
-        texto = bloco_previsao(tema)
+        texto, daily, erro = bloco_previsao(tema)
+        rel["previsao"] = {"estado": "ok" if texto else "falhou", "erro": erro}
         if texto:
             blocos_previsao.append(texto)
             nomes_previsao.append(nome_falado(tema))
+            previsao_dados = {"cidade": tema.get("cidade") or tema["nome"], "daily": daily}
     blocos: list[str] = list(blocos_previsao)
     usados: list[tuple[dict, list[dict]]] = []
     for tema, itens in coletas:
@@ -770,7 +870,9 @@ def processar_perfil(caminho: Path, args, chave: str, modelos: list[str], base_u
         try:
             blocos.append(escrever_bloco(cfg, tema, itens, palavras, chave, modelos))
             usados.append((tema, itens))
+            relatorio_tema(rel, tema)["palavras"] = contar_palavras(blocos[-1])
         except Exception as e:
+            relatorio_tema(rel, tema)["estado"] = "falhou"
             log.error("  tema ignorado (%s)", e)
     if len(blocos) == len(blocos_previsao):
         raise RuntimeError("o Gemini não gerou nenhum bloco")
@@ -784,6 +886,7 @@ def processar_perfil(caminho: Path, args, chave: str, modelos: list[str], base_u
     total = contar_palavras(roteiro)
     log.info("Roteiro pronto: %d palavras (~%.0f min)", total, total / cfg["palavras_por_minuto"])
     minimo = cfg["minimo_minutos"] * cfg["palavras_por_minuto"]
+    rel["palavras"], rel["palavras_minimo"] = total, int(minimo)
     if total < minimo and not args.so_roteiro:
         raise RuntimeError(f"roteiro curto demais ({total} palavras; mínimo {int(minimo)}): "
                            "episódio não publicado. Provavelmente o Gemini está congestionado; tente mais tarde.")
@@ -814,6 +917,11 @@ def processar_perfil(caminho: Path, args, chave: str, modelos: list[str], base_u
         "bytes": final.stat().st_size,
         "segundos": segundos,
         "data_iso": hoje.isoformat(),
+        "temas": [{"nome": nome_falado(t),
+                   "itens": [{"titulo": i["titulo"], "fonte": i["fonte"], "link": i["link"],
+                              "dt": i["dt"].isoformat() if i["dt"] else None} for i in itens]}
+                  for t, itens in usados],
+        "previsao": previsao_dados,
     }
     episodios = [e for e in estado["episodios"] if e["guid"] != episodio["guid"]] + [episodio]
     estado["episodios"] = podar(episodios, int(cfg["manter_episodios"]), pasta)
@@ -825,9 +933,14 @@ def processar_perfil(caminho: Path, args, chave: str, modelos: list[str], base_u
     corte = (hoje - timedelta(days=10)).date().isoformat()
     estado["vistos"] = {k: v for k, v in vistos.items() if v >= corte}
 
+    rel["segundos_audio"] = segundos
+    fechar_relatorio(rel, t0)
+    registrar_execucao(estado, "publicado", "", rel)
     (pasta / "estado.json").write_text(
         json.dumps(estado, ensure_ascii=False, indent=1), encoding="utf-8")
     escrever_feed(cfg, base_url, estado["episodios"], pasta / "feed.xml")
+    if cfg.get("pagina"):
+        pagina.gerar(cfg, estado, pasta)
     (saida / ".nojekyll").touch()
     log.info("Episódio de %d min publicado em %s/%s/feed.xml", segundos // 60, base_url, cfg["slug"])
 
