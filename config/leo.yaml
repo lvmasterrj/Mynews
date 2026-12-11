@@ -53,15 +53,25 @@ temas:
   - nome: Tecnologia e inteligência artificial
     peso: 4
     instrucoes: >
-      Priorize lançamentos, mudanças em produtos de IA e ferramentas para
-      desenvolvedores. Evite rumores e fofocas.
-    palavras_chave: [ia, inteligência artificial, openai, anthropic, google, gemini, claude, llm, android]
+      Formato de "drops" de conhecimento: vários itens curtos, cada um em poucas frases,
+      diretos ao ponto (o que é, por que importa, como experimentar). Cubra:
+      (1) novas tecnologias e avanços tecnológicos;
+      (2) o que está em alta em IA: modelos e IAs novas, lançamentos e mudanças em produtos;
+      (3) novas ferramentas e apps de IA, principalmente as úteis para desenvolvedores;
+      (4) drops sobre como as pessoas estão usando IA na vida pessoal e no trabalho
+      (casos de uso reais, fluxos de trabalho, dicas práticas de prompts e automação).
+      Evite rumores, fofocas e polêmicas entre empresas.
+    palavras_chave: [ia, inteligência artificial, ai, openai, anthropic, google, gemini, claude, chatgpt, llm, agente, agentes, copilot, cursor, open source, android, lançamento, ferramenta]
     fontes:
       - https://hnrss.org/frontpage
       - https://tecnoblog.net/feed/
       - https://canaltech.com.br/rss/
       - https://www.theverge.com/rss/index.xml
       - https://techcrunch.com/feed/
+      - https://huggingface.co/blog/feed.xml
+      - https://openai.com/news/rss.xml
+      - https://simonwillison.net/atom/everything/
+      - https://venturebeat.com/category/ai/feed/
 
   - nome: Impressão 3D e Blender
     peso: 3
