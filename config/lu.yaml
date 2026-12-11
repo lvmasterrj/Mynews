@@ -96,19 +96,19 @@ temas:
       casos de irregularidade, use "segundo a investigação" sem tratar suspeita como fato. Não
       dê aconselhamento jurídico: quando a regra for complexa, diga que vale consultar a norma
       ou um especialista.
-    palavras_chave: [licitação, licitações, compras públicas, pregão, 14.133, contratação, contratos administrativos, tcu, dispensa de licitação, ata de registro de preços, pncp, compras.gov, fornecedor, edital]
+    palavras_chave: [licitação, licitações, compras públicas, pregão, "14.133", contratação, contratos administrativos, tcu, dispensa de licitação, ata de registro de preços, pncp, compras.gov, fornecedor, edital]
     fontes:
       - https://zenite.blog.br/feed/
       - https://www.gov.br/compras/pt-br/assuntos/noticias
       - https://portal.tcu.gov.br/imprensa/noticias
       - url: https://www.conjur.com.br/rss.xml
-        somente_com: [licitação, licitações, compras públicas, pregão, contratação pública, contratos administrativos, tcu, 14.133]
+        somente_com: [licitação, licitações, compras públicas, pregão, contratação pública, contratos administrativos, tcu, "14.133"]
       - url: https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml
         somente_com: [licitação, licitações, compras públicas, pregão, tcu, contratação pública, contratos administrativos]
       - url: https://www12.senado.leg.br/noticias/rss
-        somente_com: [licitação, licitações, compras públicas, pregão, tcu, contratação pública, 14.133]
+        somente_com: [licitação, licitações, compras públicas, pregão, tcu, contratação pública, "14.133"]
       - url: https://www.camara.leg.br/noticias/rss/ultimas-noticias
-        somente_com: [licitação, licitações, compras públicas, pregão, tcu, contratação pública, 14.133]
+        somente_com: [licitação, licitações, compras públicas, pregão, tcu, contratação pública, "14.133"]
       - url: https://g1.globo.com/rss/g1/politica/
         somente_com: [licitação, licitações, compras públicas, pregão, tcu, contratos administrativos]
 

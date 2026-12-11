@@ -136,7 +136,7 @@ def contar_palavras(texto: str) -> int:
 
 
 def padrao_termo(termo: str) -> re.Pattern:
-    return re.compile(rf"(?<!\w){re.escape(termo.lower())}(?!\w)")
+    return re.compile(rf"(?<!\w){re.escape(str(termo).lower())}(?!\w)")   # str(): o YAML lê 14.133 como número
 
 
 def limpar_para_fala(texto: str) -> str:
