@@ -106,7 +106,8 @@ temas:
       - https://feeds.folha.uol.com.br/mercado/rss091.xml
       - https://www.moneytimes.com.br/feed/
       - https://www.gazetadopovo.com.br/feed/rss/economia.xml
-      - https://revistaoeste.com/economia/feed/
+      - url: https://revistaoeste.com/feed/
+        somente_com: [economia, inflação, juros, dólar, imposto, impostos, orçamento, banco central, mercado, investimento, pib]
       - url: https://www.brasilparalelo.com.br/noticias/feed.xml
         somente_com: [economia, inflação, juros, dólar, imposto, impostos, orçamento, banco central, mercado, investimento, pib]
 
@@ -133,7 +134,8 @@ temas:
       - https://www.poder360.com.br/feed/
       - https://www.gazetadopovo.com.br/feed/rss/republica.xml
       - https://www.cartacapital.com.br/feed/
-      - https://revistaoeste.com/politica/feed/
+      - url: https://revistaoeste.com/feed/
+        somente_com: [governo, presidente, congresso, câmara, senado, stf, supremo, ministro, lula, bolsonaro, polícia federal, eleição, partido, deputado, senador, política, judiciário, tse, corrupção]
       - https://www.brasilparalelo.com.br/noticias/feed.xml
       - https://www.brasildefato.com.br/
       - https://www.camara.leg.br/noticias/rss/ultimas-noticias
@@ -156,7 +158,8 @@ temas:
       - https://agenciabrasil.ebc.com.br/rss/internacional/feed.xml
       - https://rss.dw.com/rdf/rss-br-all
       - https://www.gazetadopovo.com.br/feed/rss/mundo.xml
-      - https://revistaoeste.com/mundo/feed/
+      - url: https://revistaoeste.com/feed/
+        somente_com: [eua, estados unidos, china, rússia, ucrânia, europa, israel, guerra, onu, internacional, oriente médio, trump]
       - https://feeds.bbci.co.uk/portuguese/rss.xml
       - url: https://www.brasilparalelo.com.br/noticias/feed.xml
         somente_com: [eua, estados unidos, china, rússia, ucrânia, europa, israel, guerra, onu, internacional, oriente médio, trump]
