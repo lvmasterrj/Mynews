@@ -23,8 +23,8 @@ feeds RSS -> texto das matérias -> Gemini escreve o roteiro -> edge-tts gera a 
 2. **Pegue uma chave do Gemini**: https://aistudio.google.com/apikey (grátis).
 3. **Guarde a chave como segredo**: no repositório, *Settings > Secrets and variables > Actions >
    New repository secret*. Nome: `GEMINI_API_KEY`. Valor: a chave.
-4. **O `slug`** de `config/leo.yaml` e `config/lu.yaml` já é um código aleatório. Ele vira parte
-   do endereço do feed, que fica "não listado"; só troque se quiser outro.
+4. **O `slug`** de `config/leo.yaml` e `config/lu.yaml` é o nome da pasta de cada pessoa e vira parte
+   do endereço (`.../leo/feed.xml`). Ele não protege nada: o repositório é público e mostra o slug.
    Ajuste os temas da Lu em `config/lu.yaml`.
 5. **Rode a primeira vez na mão**: aba *Actions > Podcast diário > Run workflow*.
    Leva uns 10 a 15 minutos. Ao final, o branch `gh-pages` é criado.

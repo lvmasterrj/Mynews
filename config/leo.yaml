@@ -2,7 +2,8 @@
 #  PERFIL DO LEO  -  edite à vontade; o próximo episódio já usa as mudanças
 # =====================================================================
 nome: Leo                          # como o apresentador te chama
-slug: leo-2xk0na98                  # vira parte da URL do feed; mantenha aleatório
+slug: leo                       # nome da pasta e parte da URL (ex.: .../leo/feed.xml)
+slug_anterior: leo-2xk0na98   # pasta antiga: o script a move para a nova e depois ignora (pode apagar esta linha)
 titulo_podcast: Resumo da Manhã do Leo
 voz: pt-BR-AntonioNeural           # outra opção: pt-BR-FranciscaNeural (lista: edge-tts --list-voices)
 genero_voz: masculino              # masculino | feminino (ajusta como o apresentador fala de si)

@@ -177,13 +177,16 @@ def dividir_texto(texto: str, limite: int = 2500) -> list[str]:
 
 # --------------------------------------------------------------- configuração
 
+SLUG_RE = r"[a-z0-9][a-z0-9-]{0,60}"
+
+
 def carregar_config(caminho: Path) -> dict:
     cfg = yaml.safe_load(caminho.read_text(encoding="utf-8")) or {}
     faltando = [c for c in ("nome", "slug", "voz", "temas") if not cfg.get(c)]
     if faltando:
         raise ValueError(f"{caminho.name}: faltam campos obrigatórios: {', '.join(faltando)}")
     cfg["slug"] = str(cfg["slug"])
-    if not re.fullmatch(r"[a-z0-9][a-z0-9-]{3,60}", cfg["slug"]):
+    if not re.fullmatch(SLUG_RE, cfg["slug"]):
         raise ValueError(f"{caminho.name}: 'slug' deve ter só letras minúsculas, números e hífen (mín. 4)")
     for tema in cfg["temas"]:
         if not tema.get("nome"):
@@ -844,6 +847,32 @@ def registrar_execucao(estado: dict, resultado: str, mensagem: str, rel: dict) -
     estado["execucoes"] = estado["execucoes"][-15:]
 
 
+def migrar_slug_anterior(cfg: dict, saida: Path, base_url: str) -> None:
+    """Se o perfil tem 'slug_anterior' e a pasta antiga ainda existe, move tudo para a pasta nova
+    (episódios, estado, páginas), ajusta os guids e reescreve o feed com os endereços novos."""
+    antigo = str(cfg.get("slug_anterior") or "")
+    if not antigo or antigo == cfg["slug"] or not re.fullmatch(SLUG_RE, antigo):
+        return
+    de, para = saida / antigo, saida / cfg["slug"]
+    if not de.is_dir():
+        return
+    if para.exists() and any(para.iterdir()):
+        log.warning("Pasta nova %s já tem conteúdo; não vou migrar a antiga (%s).", para.name, de.name)
+        return
+    if para.exists():
+        para.rmdir()
+    de.rename(para)
+    estado = ler_estado(para)
+    for ep in estado["episodios"]:
+        if ep.get("guid", "").startswith(antigo + "-"):
+            ep["guid"] = cfg["slug"] + ep["guid"][len(antigo):]
+    if (para / "estado.json").exists():
+        (para / "estado.json").write_text(json.dumps(estado, ensure_ascii=False, indent=1), encoding="utf-8")
+    if estado["episodios"]:
+        escrever_feed(cfg, base_url, estado["episodios"], para / "feed.xml")
+    log.info("Pasta %s migrada para %s (%d episódios)", antigo, cfg["slug"], len(estado["episodios"]))
+
+
 def _so_pagina(cfg: dict, caminho: Path, args) -> None:
     """Teste rápido da página: coleta as fontes e a previsão de verdade, mas não usa Gemini nem voz.
 
@@ -918,6 +947,8 @@ def _so_pagina(cfg: dict, caminho: Path, args) -> None:
 
 def processar_perfil(caminho: Path, args, chave: str, modelos: list[str], base_url: str) -> None:
     cfg = carregar_config(caminho)
+    if not args.checar_feeds:
+        migrar_slug_anterior(cfg, Path(args.saida), base_url)
     if args.so_pagina:
         _so_pagina(cfg, caminho, args)
         return
