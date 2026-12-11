@@ -1,6 +1,6 @@
 # =====================================================================
-#  PERFIL DA LU  -  os temas abaixo são só um ponto de partida.
-#  Troque pelos interesses dela (veja os comentários em leo.yaml).
+#  PERFIL DA LU  -  mesmos temas do Leo, sem Desenvolvimento web, Tecnologia e IA e Economia,
+#  e com Licitações e compras públicas e Mercado farmacêutico (veja os comentários em leo.yaml).
 # =====================================================================
 nome: Lu                           # como o apresentador chama ela
 slug: lu-kjm8kok1                   # vira parte da URL do feed; mantenha aleatório
@@ -18,39 +18,226 @@ minimo_minutos: 10                # abaixo disso o episódio não é publicado (
 
 sobre_o_ouvinte: >
   Brasileira, moradora do Rio de Janeiro. Gosta de um resumo leve e bem explicado,
-  sem sensacionalismo.
+  sem sensacionalismo. Acompanha licitações e compras públicas e o mercado farmacêutico.
 
 temas:
-  - nome: Brasil e mundo
+  # Previsão do tempo: não usa IA nem fontes RSS. Dados do Open-Meteo (gratuito).
+  # dias_previsao: 4 = hoje + 3 dias à frente.
+
+  - nome: Previsão do tempo
+    tipo: previsao
+    cidade: Rio de Janeiro
+    latitude: -22.9068
+    longitude: -43.1729
+    dias_previsao: 4
+
+  - nome: Política e poderes da República
+    nome_falado: Política
+    peso: 3
+    instrucoes: >
+      Cubra as atualidades da Presidência, do Congresso (Câmara e Senado) e do Judiciário
+      (STF e tribunais superiores), além de corrupção, investigações da Polícia Federal e do
+      Ministério Público, e julgamentos importantes. Priorize o que mudou nas últimas horas:
+      decisões, votações, medidas do governo, operações e julgamentos, explicando em linguagem
+      simples o que aconteceu e o que isso significa na prática.
+      Mantenha tom estritamente neutro e factual, sem adjetivos de juízo e sem tomar partido
+      de governo, oposição ou de qualquer político. Quando um assunto for controverso, apresente
+      o que cada lado diz, atribuindo a fala a quem a disse. Em casos de investigação e processo,
+      use "segundo a acusação" e "a defesa afirma", lembre que ninguém é culpado antes de
+      condenação definitiva, e não trate suspeita como fato. Não faça previsão de resultado de
+      eleição nem recomendação de voto.
+    palavras_chave: [presidente, planalto, governo federal, congresso, câmara, senado, deputado, senador, stf, supremo, tse, pgr, ministro, judiciário, corrupção, julgamento, polícia federal, operação, cpi, eleição, medida provisória, votação]
+    fontes:
+      - https://g1.globo.com/rss/g1/politica/
+      - https://agenciabrasil.ebc.com.br/rss/politica/feed.xml
+      - https://feeds.folha.uol.com.br/poder/rss091.xml
+      - https://www.poder360.com.br/feed/
+      - https://www.gazetadopovo.com.br/feed/rss/republica.xml
+      - https://www.cartacapital.com.br/feed/
+      - https://revistaoeste.com/politica/feed/
+      - https://www.brasilparalelo.com.br/noticias/feed.xml
+      - https://www.brasildefato.com.br/
+      - https://www.camara.leg.br/noticias/rss/ultimas-noticias
+      - https://www12.senado.leg.br/noticias/rss
+
+  - nome: Notícias do mundo
+    nome_falado: Mundo
+    peso: 3
+    instrucoes: >
+      Principais acontecimentos internacionais do dia: política e diplomacia entre países,
+      conflitos e crises, economia global, eventos climáticos e grandes fatos de outros
+      continentes. Contextualize em linguagem simples (onde fica, quem são os envolvidos e por
+      que isso importa, inclusive para o Brasil quando houver ligação). Tom neutro e factual,
+      sem tomar partido em conflitos nem em disputas políticas; atribua afirmações a quem as
+      fez e deixe claro quando algo é alegação ainda não confirmada.
+    palavras_chave: [eua, estados unidos, china, rússia, ucrânia, europa, união europeia, oriente médio, israel, onu, otan, trump, guerra, acordo, eleição, cúpula, g20, brics]
+    fontes:
+      - https://g1.globo.com/rss/g1/mundo/
+      - https://feeds.folha.uol.com.br/mundo/rss091.xml
+      - https://agenciabrasil.ebc.com.br/rss/internacional/feed.xml
+      - https://rss.dw.com/rdf/rss-br-all
+      - https://www.gazetadopovo.com.br/feed/rss/mundo.xml
+      - https://revistaoeste.com/mundo/feed/
+      - https://feeds.bbci.co.uk/portuguese/rss.xml
+      - url: https://www.brasilparalelo.com.br/noticias/feed.xml
+        somente_com: [eua, estados unidos, china, rússia, ucrânia, europa, israel, guerra, onu, internacional, oriente médio, trump]
+
+  - nome: Licitações e compras públicas
+    nome_falado: Licitações e compras públicas
+    peso: 3
+    instrucoes: >
+      Traga as novidades importantes sobre licitações e compras públicas no Brasil: mudanças na
+      legislação (Lei 14.133/2021 e suas regulamentações, decretos e instruções normativas),
+      decisões relevantes do TCU e de tribunais de contas, novas regras e funcionalidades dos
+      portais (Compras.gov.br, PNCP), grandes licitações e contratações, pregões, atas de registro
+      de preços, dispensas e inexigibilidades de destaque, fraudes e irregularidades apuradas.
+      Explique em linguagem simples o que mudou e quem é afetado (órgãos, fornecedores, empresas
+      que vendem ao governo). Mantenha tom neutro e factual, atribua informações à fonte e, em
+      casos de irregularidade, use "segundo a investigação" sem tratar suspeita como fato. Não
+      dê aconselhamento jurídico: quando a regra for complexa, diga que vale consultar a norma
+      ou um especialista.
+    palavras_chave: [licitação, licitações, compras públicas, pregão, 14.133, contratação, contratos administrativos, tcu, dispensa de licitação, ata de registro de preços, pncp, compras.gov, fornecedor, edital]
+    fontes:
+      - https://zenite.blog.br/feed/
+      - https://www.gov.br/compras/pt-br/assuntos/noticias
+      - https://portal.tcu.gov.br/imprensa/noticias
+      - url: https://www.conjur.com.br/rss.xml
+        somente_com: [licitação, licitações, compras públicas, pregão, contratação pública, contratos administrativos, tcu, 14.133]
+      - url: https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml
+        somente_com: [licitação, licitações, compras públicas, pregão, tcu, contratação pública, contratos administrativos]
+      - url: https://www12.senado.leg.br/noticias/rss
+        somente_com: [licitação, licitações, compras públicas, pregão, tcu, contratação pública, 14.133]
+      - url: https://www.camara.leg.br/noticias/rss/ultimas-noticias
+        somente_com: [licitação, licitações, compras públicas, pregão, tcu, contratação pública, 14.133]
+      - url: https://g1.globo.com/rss/g1/politica/
+        somente_com: [licitação, licitações, compras públicas, pregão, tcu, contratos administrativos]
+
+  - nome: Mercado farmacêutico
+    nome_falado: Mercado farmacêutico
+    peso: 3
+    instrucoes: >
+      Cubra as novidades importantes do mercado farmacêutico: decisões e normas da Anvisa
+      (registros e aprovações de medicamentos, recolhimentos de lotes, novas regras), reajuste e
+      preços de medicamentos (CMED), lançamentos, genéricos e biossimilares, movimentos da
+      indústria e do varejo farmacêutico (fusões, aquisições, investimentos, redes de farmácias),
+      falta de medicamentos e questões de abastecimento, patentes e pesquisa clínica relevante.
+      Explique de forma simples o que muda para o consumidor e para quem atua no setor. Tom
+      informativo e neutro; atribua cada informação à fonte. Não dê recomendação médica nem de
+      investimento. Muitas fontes estão em inglês: traduza e adapte para o português falado.
+    palavras_chave: [anvisa, medicamento, medicamentos, farmacêutica, farmacêutico, indústria farmacêutica, farmácia, farmácias, genérico, genéricos, cmed, laboratório, vacina, registro, recolhimento, biossimilar, fda]
+    fontes:
+      - https://panoramafarmaceutico.com.br/feed/
+      - https://guiadafarmacia.com.br/feed/
+      - https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa
+      - https://www.fiercepharma.com/rss/xml
+      - url: https://g1.globo.com/rss/g1/ciencia-e-saude/
+        somente_com: [anvisa, medicamento, medicamentos, farmacêutica, farmácia, farmácias, genérico, cmed, laboratório, indústria farmacêutica]
+      - url: https://agenciabrasil.ebc.com.br/rss/saude/feed.xml
+        somente_com: [anvisa, medicamento, medicamentos, farmacêutica, farmácia, farmácias, genérico, cmed, indústria farmacêutica]
+      - url: https://feeds.folha.uol.com.br/equilibrioesaude/rss091.xml
+        somente_com: [anvisa, medicamento, medicamentos, farmacêutica, farmácia, genérico, cmed, indústria farmacêutica]
+
+  - nome: Rio de Janeiro e Brasil
     peso: 4
     instrucoes: >
-      Principais fatos do dia, com contexto. Tom neutro e factual.
-    fontes:
-      - https://g1.globo.com/rss/g1/
-      - https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml
-      - https://feeds.bbci.co.uk/portuguese/rss.xml
-      - https://feeds.folha.uol.com.br/emcimadahora/rss091.xml
-
-  - nome: Rio de Janeiro
-    peso: 3
-    instrucoes: >
-      Trânsito, tempo, segurança, serviços e eventos que afetam o dia a dia na cidade.
+      Comece pelo que mais afeta o dia no Rio de Janeiro (trânsito, segurança,
+      tempo, serviços) e depois os principais fatos do Brasil. Tom neutro e factual.
     fontes:
       - https://g1.globo.com/rss/g1/rio-de-janeiro/
+      - https://g1.globo.com/rss/g1/
+      - https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml
+      - url: https://www.brasilparalelo.com.br/noticias/feed.xml
+        somente_com: [rio de janeiro, brasil, brasileiro, governo, segurança, violência, cidade, estado]
 
-  - nome: Saúde e bem-estar
-    peso: 3
+  - nome: Entretenimento (filmes, séries, games, streamings e fofocas)
+    nome_falado: Entretenimento
+    peso: 2
     instrucoes: >
-      Pesquisas e dicas de saúde explicadas de forma simples. Não dê diagnóstico
-      nem recomendação médica; lembre que dúvidas devem ir ao médico.
-    fontes:
-      - https://g1.globo.com/rss/g1/ciencia-e-saude/
-      - https://drauziovarella.uol.com.br/feed/
-
-  - nome: Cultura, cinema e séries
-    peso: 3
-    instrucoes: >
-      Estreias, lançamentos e novidades do mundo do entretenimento. Evite spoilers.
+      Quadro leve e descontraído, em tom de conversa. Cubra novidades de filmes, séries e jogos
+      (estreias, trailers, renovações e cancelamentos, lançamentos e atualizações de games),
+      novidades dos streamings (Netflix, Max, Disney+, Prime Video e outros, com o que chegou
+      ou vai sair do catálogo) e fofocas leves do mundo dos famosos. Dê preferência às
+      novidades mais comentadas. Não conte spoilers de filmes e séries. Nas fofocas, use só o
+      que as fontes publicaram, atribua a informação ("segundo o site X") e trate boato como
+      boato, nunca como fato. Não explore a vida privada de pessoas que não sejam figuras
+      públicas e não fale de tragédias, doenças, crianças ou assuntos de dor pessoal de famosos.
+    palavras_chave: [filme, série, streaming, netflix, max, disney, prime video, apple tv, estreia, trailer, temporada, game, games, jogo, playstation, xbox, nintendo, steam, cinema, oscar, famoso, celebridade]
     fontes:
       - https://g1.globo.com/rss/g1/pop-arte/
       - https://feeds.folha.uol.com.br/ilustrada/rss091.xml
+      - https://www.omelete.com.br/rss
+      - https://www.adorocinema.com/rss/noticias.xml
+      - https://br.ign.com/feed.xml
+      - https://jovemnerd.com.br/feed/
+      - url: https://www.brasilparalelo.com.br/noticias/feed.xml
+        somente_com: [filme, série, cinema, documentário, cultura, streaming, música, livro]
+
+  - nome: Viagens
+    peso: 1
+    dias: [segunda, quinta, domingo]
+    max_materias: 3
+    instrucoes: >
+      Quadro curto de "drops" de viagem: passagens e pacotes em promoção (com origem, destino e
+      período quando a fonte informar), destinos em alta e dicas práticas para economizar
+      (bagagem, milhas, hospedagem, documentos e vistos, mudanças de regras de aeroportos e
+      companhias). Cada item em poucas frases. Dê preferência ao que saia do Rio de Janeiro e
+      a ofertas realmente vantajosas. Informe que preços e disponibilidade mudam rápido e
+      devem ser conferidos no site da companhia.
+    palavras_chave: [promoção, passagem, passagens, voo, voos, milhas, destino, viagem, aeroporto, companhia aérea, visto, hospedagem, rio de janeiro, galeão]
+    fontes:
+      - https://passageirodeprimeira.com/feed/
+      - https://www.melhoresdestinos.com.br/feed
+      - https://g1.globo.com/rss/g1/turismo-e-viagem/
+      - url: https://www.brasilparalelo.com.br/noticias/feed.xml
+        somente_com: [viagem, turismo, destino, aeroporto, passagem]
+
+  - nome: Ciência e curiosidades
+    peso: 1
+    dias: [terça, sexta]
+    max_materias: 3
+    instrucoes: >
+      Quadro curto de "drops" de ciência: descobertas recentes, avanços em espaço, saúde,
+      natureza e tecnologia, e curiosidades do tipo "você sabia?". Cada item em poucas frases,
+      em linguagem simples, dizendo o que foi descoberto e por que é interessante. Seja
+      cuidadoso: diferencie resultado confirmado de hipótese ou estudo preliminar, e ignore
+      manchetes sensacionalistas.
+    fontes:
+      - https://revistagalileu.globo.com/rss/revistagalileu/
+      - https://super.abril.com.br/feed/
+      - https://olhardigital.com.br/feed/
+      - https://agencia.fapesp.br/rss/
+      - url: https://www.brasilparalelo.com.br/noticias/feed.xml
+        somente_com: [ciência, pesquisa, estudo, descoberta, espaço, história, arqueologia]
+
+  - nome: Saúde e fitness
+    peso: 1
+    dias: [quarta, sábado]
+    max_materias: 3
+    instrucoes: >
+      Quadro curto de "drops" de saúde e fitness: pesquisas recentes e dicas práticas de treino,
+      sono, alimentação e bem-estar, explicadas de forma simples e em poucas frases. Não dê
+      diagnóstico nem recomendação médica individual; quando for relevante, lembre que dúvidas
+      de saúde devem ser levadas a um profissional. Desconfie de promessas milagrosas e de
+      suplementos "revolucionários": só relate se houver base em estudo ou fonte confiável.
+    fontes:
+      - https://g1.globo.com/rss/g1/ciencia-e-saude/
+      - https://drauziovarella.uol.com.br/feed/
+      - https://agenciabrasil.ebc.com.br/rss/saude/feed.xml
+      - url: https://www.brasilparalelo.com.br/noticias/feed.xml
+        somente_com: [saúde, médico, vacina, alimentação, treino, exercício, doença]
+
+  - nome: Esportes
+    peso: 2
+    max_materias: 6
+    instrucoes: >
+      Resumo esportivo em tom animado: resultados e destaques do dia, jogos importantes que vêm
+      por aí (com data e horário quando a fonte informar), e principais notícias do futebol
+      brasileiro e dos clubes do Rio de Janeiro, além de grandes eventos de outros esportes.
+      Informe placares e fatos; evite polêmica de arbitragem e opinião.
+    palavras_chave: [flamengo, fluminense, vasco, botafogo, brasileirão, copa do brasil, libertadores, seleção, fórmula 1, nba, olimpíadas]
+    fontes:
+      - https://ge.globo.com/rss/ge/
+      - https://ge.globo.com/rss/ge/futebol/
+      - https://www.espn.com.br/espn/rss/news
+      - url: https://www.brasilparalelo.com.br/noticias/feed.xml
+        somente_com: [esporte, futebol, olimpíadas, atleta, copa, campeonato]
