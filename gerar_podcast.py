@@ -36,6 +36,7 @@ import subprocess
 import sys
 import tempfile
 import time
+import unicodedata
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
@@ -182,8 +183,16 @@ def carregar_config(caminho: Path) -> dict:
     if not re.fullmatch(r"[a-z0-9][a-z0-9-]{3,60}", cfg["slug"]):
         raise ValueError(f"{caminho.name}: 'slug' deve ter só letras minúsculas, números e hífen (mín. 4)")
     for tema in cfg["temas"]:
-        if not tema.get("nome") or not tema.get("fontes"):
-            raise ValueError(f"{caminho.name}: todo tema precisa de 'nome' e 'fontes'")
+        if not tema.get("nome"):
+            raise ValueError(f"{caminho.name}: todo tema precisa de 'nome'")
+        if tema.get("tipo") == "previsao":
+            if tema.get("latitude") is None or tema.get("longitude") is None:
+                raise ValueError(f"{caminho.name}: tema de previsão precisa de 'latitude' e 'longitude'")
+        elif not tema.get("fontes"):
+            raise ValueError(f"{caminho.name}: o tema '{tema['nome']}' precisa de 'fontes'")
+        for d in tema.get("dias") or []:
+            if dia_abrev(d) not in DIAS_ABREV:
+                raise ValueError(f"{caminho.name}: dia da semana inválido em '{tema['nome']}': {d!r}")
     for chave, valor in PADROES.items():
         cfg.setdefault(chave, valor)
     cfg.setdefault("titulo_podcast", f"Resumo da manhã de {cfg['nome']}")
@@ -559,10 +568,99 @@ def escrever_feed(cfg: dict, base_url: str, episodios: list[dict], destino: Path
 
 # ------------------------------------------------------------- orquestração
 
+DIAS_ABREV = ["seg", "ter", "qua", "qui", "sex", "sab", "dom"]
+
+
+def dia_abrev(nome) -> str:
+    """'Terça-feira' -> 'ter'; 'sábado' -> 'sab'."""
+    sem = unicodedata.normalize("NFD", str(nome)).encode("ascii", "ignore").decode()
+    return sem.lower().strip()[:3]
+
+
+def tema_ativo(tema: dict, hoje: datetime) -> bool:
+    """Sem 'dias', o tema entra todo dia; com 'dias', só nos dias listados."""
+    dias = tema.get("dias")
+    if not dias:
+        return True
+    return DIAS_ABREV[hoje.weekday()] in {dia_abrev(d) for d in dias}
+
+
+CODIGOS_TEMPO = {
+    0: "céu limpo", 1: "céu quase limpo", 2: "parcialmente nublado", 3: "nublado",
+    45: "neblina", 48: "neblina", 51: "garoa fraca", 53: "garoa", 55: "garoa forte",
+    56: "garoa congelante", 57: "garoa congelante", 61: "chuva fraca", 63: "chuva moderada",
+    65: "chuva forte", 66: "chuva congelante", 67: "chuva congelante", 71: "neve fraca",
+    73: "neve", 75: "neve forte", 77: "grãos de neve", 80: "pancadas de chuva fracas",
+    81: "pancadas de chuva", 82: "pancadas de chuva fortes", 85: "pancadas de neve",
+    86: "pancadas de neve fortes", 95: "trovoadas", 96: "trovoadas com granizo",
+    99: "trovoadas com granizo",
+}
+
+
+def buscar_previsao(latitude: float, longitude: float, dias: int) -> dict:
+    """Previsão diária pelo Open-Meteo (gratuito, sem chave)."""
+    r = requests.get(
+        "https://api.open-meteo.com/v1/forecast",
+        params={"latitude": latitude, "longitude": longitude, "timezone": "America/Sao_Paulo",
+                "forecast_days": dias,
+                "daily": "weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max"},
+        headers={"User-Agent": UA}, timeout=20)
+    r.raise_for_status()
+    return r.json()["daily"]
+
+
+def _graus(n: int) -> str:
+    return f"{n} grau" if abs(n) == 1 else f"{n} graus"
+
+
+def _frase_chuva(prob) -> str:
+    if prob is None:
+        return ""
+    prob = round(prob)
+    if prob >= 70:
+        return f"com chuva provável, {prob} por cento de chance"
+    if prob >= 40:
+        return f"com {prob} por cento de chance de chuva"
+    if prob >= 15:
+        return f"com baixa chance de chuva, de {prob} por cento"
+    return "sem previsão de chuva"
+
+
+def texto_previsao(cidade: str, daily: dict) -> str:
+    """Transforma os dados em texto falado, sem usar IA (não gasta cota e não inventa nada)."""
+    frases = [f"Agora, a previsão do tempo para {cidade}."]
+    datas = daily["time"]
+    for i, dia in enumerate(datas):
+        d = datetime.strptime(dia, "%Y-%m-%d")
+        rotulo = ("Hoje" if i == 0 else "Amanhã" if i == 1
+                  else f"{'No' if d.weekday() >= 5 else 'Na'} {DIAS[d.weekday()]}")
+        desc = CODIGOS_TEMPO.get(int(daily["weather_code"][i]), "tempo variável")
+        mn, mx = round(daily["temperature_2m_min"][i]), round(daily["temperature_2m_max"][i])
+        chuva = _frase_chuva(daily["precipitation_probability_max"][i])
+        frases.append(f"{rotulo}, {desc}, com mínima de {_graus(mn)} e máxima de {_graus(mx)}"
+                      + (f", {chuva}." if chuva else "."))
+    prob0 = daily["precipitation_probability_max"][0]
+    if prob0 is not None and prob0 >= 60:
+        frases.append("Se for sair hoje, leve o guarda-chuva.")
+    elif round(daily["temperature_2m_max"][0]) >= 33:
+        frases.append("O dia promete calor forte: capriche na água e evite o sol do meio-dia.")
+    return " ".join(frases)
+
+
+def bloco_previsao(tema: dict) -> str | None:
+    try:
+        dias = int(tema.get("dias_previsao", 4))
+        daily = buscar_previsao(float(tema["latitude"]), float(tema["longitude"]), dias)
+        return texto_previsao(tema.get("cidade") or tema["nome"], daily)
+    except Exception as e:  # sem previsão o episódio sai do mesmo jeito
+        log.warning("  previsão do tempo indisponível: %s", e)
+        return None
+
+
 def checar_feeds(cfg: dict) -> None:
     for tema in cfg["temas"]:
         print(f"\n{tema['nome']}")
-        for url in tema["fontes"]:
+        for url in tema.get("fontes", []):
             try:
                 feed = ler_feed(url)
                 datas = [d for d in (data_item(e) for e in feed.entries) if d]
@@ -598,19 +696,27 @@ def processar_perfil(caminho: Path, args, chave: str, modelos: list[str], base_u
         log.info("O episódio de hoje já existe; nada a fazer (use --refazer para substituí-lo).")
         return
 
+    temas_hoje = [t for t in cfg["temas"] if tema_ativo(t, hoje)]
+    fora = [nome_falado(t) for t in cfg["temas"] if t not in temas_hoje]
+    if fora:
+        log.info("Fora do ar hoje (%s): %s", DIAS[hoje.weekday()], ", ".join(fora))
+    temas_noticia = [t for t in temas_hoje if t.get("tipo") != "previsao"]
+    temas_previsao = [t for t in temas_hoje if t.get("tipo") == "previsao"]
+
     # 1) coleta
     coletas: list[tuple[dict, list[dict]]] = []
     feeds_ok = 0
-    ja_usadas = {} if refazer else vistos
-    for tema in cfg["temas"]:
+    ja_usadas = dict({} if refazer else vistos)   # cópia: só vira 'visto' de verdade ao publicar
+    for tema in temas_noticia:
         log.info("Coletando: %s", tema["nome"])
         itens, ok = coletar_tema(tema, cfg, ja_usadas)
         feeds_ok += ok
+        ja_usadas.update({i["chave"]: "hoje" for i in itens})
         log.info("  %d matéria(s) nova(s)", len(itens))
         if itens:
             enriquecer(itens)
             coletas.append((tema, itens))
-    if feeds_ok == 0:
+    if temas_noticia and feeds_ok == 0:
         raise RuntimeError("nenhum feed respondeu (internet ou fontes fora do ar)")
     if not coletas:
         log.warning("Nada de novo desde o último episódio; nada a gerar agora "
@@ -620,7 +726,15 @@ def processar_perfil(caminho: Path, args, chave: str, modelos: list[str], base_u
     # 2) roteiro (o tempo dos temas sem notícia é redistribuído entre os demais)
     util = max(cfg["duracao_minutos"] - MINUTOS_INTRO_OUTRO, 5)
     soma_pesos = sum(float(t.get("peso", 1)) for t, _ in coletas)
-    blocos: list[str] = []
+    blocos_previsao: list[str] = []
+    nomes_previsao: list[str] = []
+    for tema in temas_previsao:
+        log.info("Previsão do tempo: %s", tema.get("cidade") or tema["nome"])
+        texto = bloco_previsao(tema)
+        if texto:
+            blocos_previsao.append(texto)
+            nomes_previsao.append(nome_falado(tema))
+    blocos: list[str] = list(blocos_previsao)
     usados: list[tuple[dict, list[dict]]] = []
     for tema, itens in coletas:
         minutos = util * float(tema.get("peso", 1)) / soma_pesos
@@ -632,10 +746,10 @@ def processar_perfil(caminho: Path, args, chave: str, modelos: list[str], base_u
             usados.append((tema, itens))
         except Exception as e:
             log.error("  tema ignorado (%s)", e)
-    if not blocos:
+    if len(blocos) == len(blocos_previsao):
         raise RuntimeError("o Gemini não gerou nenhum bloco")
 
-    temas_falados = lista_em_portugues([nome_falado(t) for t, _ in usados])
+    temas_falados = lista_em_portugues([*nomes_previsao, *(nome_falado(t) for t, _ in usados)])
     intro = (f"Bom dia, {cfg['nome']}! Hoje é {data_por_extenso(hoje)}. "
              f"Este é o seu resumo de notícias da manhã. No programa de hoje: {temas_falados}.")
     outro = (f"E assim chegamos ao fim do resumo de hoje. "

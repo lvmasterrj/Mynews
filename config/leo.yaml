@@ -28,8 +28,19 @@ sobre_o_ouvinte: >
 #   excluir ..................... matérias com esses termos são ignoradas
 #   nome_falado ................. (opcional) como o nome do tema é lido em voz alta
 #   fontes ...................... feeds RSS (teste com: --checar-feeds)
+#   dias ........................ (opcional) dias da semana em que o tema entra; sem isso, entra todo dia
+#                                 ex.: dias: [segunda, quinta]. O tempo vai para os temas do dia.
 # ---------------------------------------------------------------------
 temas:
+  # Previsão do tempo: não usa IA nem fontes RSS. Dados do Open-Meteo (gratuito).
+  # dias_previsao: 4 = hoje + 3 dias à frente.
+  - nome: Previsão do tempo
+    tipo: previsao
+    cidade: Rio de Janeiro
+    latitude: -22.9068
+    longitude: -43.1729
+    dias_previsao: 4
+
   - nome: Desenvolvimento web (Next.js, React, CSS)
     nome_falado: Desenvolvimento web
     peso: 1
@@ -51,7 +62,7 @@ temas:
       - https://web.dev/feed.xml
 
   - nome: Tecnologia e inteligência artificial
-    peso: 4
+    peso: 2
     instrucoes: >
       Formato de "drops" de conhecimento: vários itens curtos, cada um em poucas frases,
       diretos ao ponto (o que é, por que importa, como experimentar). Cubra:
@@ -116,6 +127,24 @@ temas:
       - https://www.camara.leg.br/noticias/rss/ultimas-noticias
       - https://www12.senado.leg.br/noticias/rss
 
+  - nome: Notícias do mundo
+    nome_falado: Mundo
+    peso: 3
+    instrucoes: >
+      Principais acontecimentos internacionais do dia: política e diplomacia entre países,
+      conflitos e crises, economia global, eventos climáticos e grandes fatos de outros
+      continentes. Contextualize em linguagem simples (onde fica, quem são os envolvidos e por
+      que isso importa, inclusive para o Brasil quando houver ligação). Tom neutro e factual,
+      sem tomar partido em conflitos nem em disputas políticas; atribua afirmações a quem as
+      fez e deixe claro quando algo é alegação ainda não confirmada.
+    palavras_chave: [eua, estados unidos, china, rússia, ucrânia, europa, união europeia, oriente médio, israel, onu, otan, trump, guerra, acordo, eleição, cúpula, g20, brics]
+    fontes:
+      - https://g1.globo.com/rss/g1/mundo/
+      - https://feeds.folha.uol.com.br/mundo/rss091.xml
+      - https://agenciabrasil.ebc.com.br/rss/internacional/feed.xml
+      - https://rss.dw.com/rdf/rss-br-all
+      - https://feeds.bbci.co.uk/portuguese/rss.xml
+
   - nome: Rio de Janeiro e Brasil
     peso: 4
     instrucoes: >
@@ -125,7 +154,6 @@ temas:
       - https://g1.globo.com/rss/g1/rio-de-janeiro/
       - https://g1.globo.com/rss/g1/
       - https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml
-      - https://feeds.bbci.co.uk/portuguese/rss.xml
 
   - nome: Entretenimento (filmes, séries, games, streamings e fofocas)
     nome_falado: Entretenimento
@@ -150,6 +178,7 @@ temas:
 
   - nome: Viagens
     peso: 1
+    dias: [segunda, quinta, domingo]
     max_materias: 3
     instrucoes: >
       Quadro curto de "drops" de viagem: passagens e pacotes em promoção (com origem, destino e
@@ -166,6 +195,7 @@ temas:
 
   - nome: Ciência e curiosidades
     peso: 1
+    dias: [terça, sexta]
     max_materias: 3
     instrucoes: >
       Quadro curto de "drops" de ciência: descobertas recentes, avanços em espaço, saúde,
@@ -181,6 +211,7 @@ temas:
 
   - nome: Saúde e fitness
     peso: 1
+    dias: [quarta, sábado]
     max_materias: 3
     instrucoes: >
       Quadro curto de "drops" de saúde e fitness: pesquisas recentes e dicas práticas de treino,
