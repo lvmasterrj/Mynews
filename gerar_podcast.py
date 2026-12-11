@@ -42,7 +42,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from email.utils import format_datetime
 from pathlib import Path
-from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
+from urllib.parse import parse_qsl, urlencode, urljoin, urlsplit, urlunsplit
 from zoneinfo import ZoneInfo
 
 import requests
@@ -247,6 +247,90 @@ def data_item(entrada) -> datetime | None:
     return None
 
 
+EXT_IMAGEM = (".jpg", ".jpeg", ".png", ".webp", ".gif", ".avif")
+
+
+def _https(url, base: str = "") -> str:
+    """Só devolve endereços https (a página é https; imagens http seriam bloqueadas)."""
+    u = str(url or "").strip().replace("&amp;", "&")
+    if not u:
+        return ""
+    if u.startswith("//"):
+        u = "https:" + u
+    elif base and not u.lower().startswith(("http://", "https://")):
+        u = urljoin(base, u)
+    return u if u.lower().startswith("https://") and len(u) <= 600 else ""
+
+
+def _eh_imagem(d: dict) -> bool:
+    tipo = str(d.get("type") or d.get("medium") or "").lower()
+    url = str(d.get("url") or d.get("href") or "").lower().split("?")[0]
+    return tipo.startswith("image") or tipo == "image" or url.endswith(EXT_IMAGEM)
+
+
+def imagem_da_entrada(e, base: str = "") -> str:
+    """Endereço (https) da imagem que o próprio feed informa para a matéria, ou ''."""
+    candidatos: list[str] = []
+    for chave in ("media_content", "enclosures", "links", "media_thumbnail"):
+        for d in e.get(chave) or []:
+            if not isinstance(d, dict):
+                continue
+            if chave == "links" and d.get("rel") != "enclosure":
+                continue
+            if chave == "media_thumbnail" or _eh_imagem(d):
+                candidatos.append(d.get("url") or d.get("href") or "")
+    img = e.get("image")
+    if isinstance(img, dict):
+        candidatos.append(img.get("href") or img.get("url") or "")
+    html_txt = e.get("summary", "") or ((e.get("content") or [{}])[0].get("value", ""))
+    for m in re.finditer(r'<img\b[^>]*?\bsrc=["\']([^"\']+)["\']', html_txt or "", re.I):
+        candidatos.append(m.group(1))
+    for c in candidatos:
+        u = _https(c, base)
+        if u and not re.search(r"(pixel|tracker|1x1|spacer|blank\.)", u, re.I):
+            return u
+    return ""
+
+
+_OG = re.compile(r'<meta\b[^>]*?(?:property|name)=["\'](?:og:image(?::secure_url)?|twitter:image)["\'][^>]*?>', re.I)
+_CONTEUDO = re.compile(r'content=["\']([^"\']+)["\']', re.I)
+_OG_INV = re.compile(r'<meta\b[^>]*?content=["\']([^"\']+)["\'][^>]*?(?:property|name)=["\'](?:og:image(?::secure_url)?|twitter:image)["\']', re.I)
+
+
+def _og_image(link: str) -> str:
+    try:
+        with requests.get(link, headers={"User-Agent": UA}, timeout=8, stream=True) as r:
+            if not r.ok or "html" not in r.headers.get("content-type", "").lower():
+                return ""
+            corpo = r.raw.read(200_000, decode_content=True).decode("utf-8", "ignore")
+    except Exception as ex:
+        log.debug("sem og:image de %s: %s", link, ex)
+        return ""
+    for m in _OG.finditer(corpo):
+        c = _CONTEUDO.search(m.group(0))
+        if c and _https(c.group(1), link):
+            return _https(c.group(1), link)
+    m = _OG_INV.search(corpo)
+    return _https(m.group(1), link) if m else ""
+
+
+def completar_imagens(itens: list[dict], maximo: int = 80) -> int:
+    """Para matérias sem imagem no feed, tenta a imagem de capa (og:image) da própria página.
+    Melhor esforço: erros e demora não derrubam nada. Devolve quantas foram achadas."""
+    faltam = [i for i in itens if not i.get("imagem")][:maximo]
+    if not faltam:
+        return 0
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        achadas = list(ex.map(lambda i: _og_image(i["link"]), faltam))
+    n = 0
+    for item, img in zip(faltam, achadas):
+        if img:
+            item["imagem"] = img
+            n += 1
+    log.info("Imagens de capa: %d de %d matérias sem imagem no feed", n, len(faltam))
+    return n
+
+
 def coletar_tema(tema: dict, cfg: dict, vistos: dict, relatorio: list | None = None) -> tuple[list[dict], int]:
     """Devolve (matérias escolhidas, quantidade de feeds que responderam).
     Se 'relatorio' for passada, recebe uma linha por feed (ok, vazio ou falha)."""
@@ -296,7 +380,8 @@ def coletar_tema(tema: dict, cfg: dict, vistos: dict, relatorio: list | None = N
             if exigir and pontos == 0:
                 continue
             candidatas.append({"titulo": titulo, "link": link, "fonte": fonte, "url": url,
-                               "resumo": resumo, "dt": dt, "chave": chave, "pontos": pontos})
+                               "resumo": resumo, "dt": dt, "chave": chave, "pontos": pontos,
+                               "imagem": imagem_da_entrada(e, link)})
         candidatas.sort(key=lambda i: (i["pontos"], i["dt"] or limite), reverse=True)
         por_fonte.append(candidatas[: por_fonte_max])
         infos.append({"url": url, "fonte": fonte, "estado": "ok" if feed.entries else "vazio",
@@ -784,6 +869,8 @@ def _so_pagina(cfg: dict, caminho: Path, args) -> None:
         fora = [nome_falado(t) for t in cfg["temas"] if t not in temas_hoje]
         ja_usadas: dict = {}      # ignora o que já foi falado: mostra tudo o que as fontes têm agora
         temas_pagina: list[dict] = []
+        itens_por_tema: list[tuple[dict, list[dict]]] = []
+        todos_itens: list[dict] = []
         previsao_dados: dict | None = None
         for tema in temas_hoje:
             if tema.get("tipo") == "previsao":
@@ -800,10 +887,20 @@ def _so_pagina(cfg: dict, caminho: Path, args) -> None:
                                  "estado": "ok" if itens else "sem_materias"})
             ja_usadas.update({i["chave"]: "hoje" for i in itens})
             if itens:
+                itens_por_tema.append((tema, itens))
+                todos_itens += itens
                 temas_pagina.append({"nome": nome_falado(tema),
                                      "itens": [{"titulo": i["titulo"], "fonte": i["fonte"], "link": i["link"],
-                                                "dt": i["dt"].isoformat() if i["dt"] else None} for i in itens]})
+                                                "dt": i["dt"].isoformat() if i["dt"] else None,
+                                                "img": i.get("imagem") or None} for i in itens]})
         rel["temas"] += [{"nome": n, "estado": "fora", "feeds": []} for n in fora]
+        try:
+            completar_imagens(todos_itens)
+        except Exception as ex:
+            log.warning("não consegui completar as imagens das matérias: %s", ex)
+        for tp, (_, itens_t) in zip(temas_pagina, itens_por_tema):
+            for ref, i in zip(tp["itens"], itens_t):
+                ref["img"] = i.get("imagem") or None
     finally:
         log.removeHandler(captura)
 
@@ -972,6 +1069,10 @@ def _processar_perfil(cfg: dict, caminho: Path, args, chave: str, modelos: list[
     segundos = duracao_segundos(final)
 
     # 4) estado + feed
+    try:
+        completar_imagens([i for _, itens in usados for i in itens])
+    except Exception as ex:
+        log.warning("não consegui completar as imagens das matérias: %s", ex)
     episodio = {
         "guid": guid_hoje,
         "titulo": f"{DIAS[hoje.weekday()].capitalize()}, {hoje:%d/%m/%Y}",
@@ -982,7 +1083,8 @@ def _processar_perfil(cfg: dict, caminho: Path, args, chave: str, modelos: list[
         "data_iso": hoje.isoformat(),
         "temas": [{"nome": nome_falado(t),
                    "itens": [{"titulo": i["titulo"], "fonte": i["fonte"], "link": i["link"],
-                              "dt": i["dt"].isoformat() if i["dt"] else None} for i in itens]}
+                              "dt": i["dt"].isoformat() if i["dt"] else None,
+                              "img": i.get("imagem") or None} for i in itens]}
                   for t, itens in usados],
         "previsao": previsao_dados,
     }

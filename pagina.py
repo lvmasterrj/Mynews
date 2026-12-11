@@ -29,6 +29,7 @@ CSS = """
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 .wrap{max-width:760px;margin:0 auto;padding:16px}
+.wrap.largo{max-width:1240px}
 h1{font-size:1.45rem;margin:.2rem 0 .1rem}
 h2{font-size:1.05rem;margin:0}
 .sub{color:var(--mut);margin:0 0 14px;font-size:.92rem}
@@ -44,11 +45,25 @@ details.tema>summary{cursor:pointer;padding:12px 14px;list-style:none;display:fl
 details.tema>summary::-webkit-details-marker{display:none}
 details.tema>summary::after{content:"▾";margin-left:auto;color:var(--mut)}
 details.tema[open]>summary::after{content:"▴"}
-.n{color:var(--mut);font-weight:400;font-size:.85rem}
+.n{color:var(--mut);font-weight:400;font-size:.85rem;white-space:nowrap}
+details.tema>summary h2{min-width:0}
+.temas{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;align-items:start}
+.temas>.card{margin:0}
 ul.mat{list-style:none;margin:0;padding:0 14px 8px}
-ul.mat li{padding:9px 0;border-top:1px solid var(--bd)}
-ul.mat a{color:var(--ac);text-decoration:none;font-weight:600}
-ul.mat a:hover{text-decoration:underline}
+ul.mat li{padding:10px 0;border-top:1px solid var(--bd)}
+ul.mat li:first-child{border-top:0;padding-top:2px}
+ul.mat a.tt{color:var(--ac);text-decoration:none;font-weight:600;overflow-wrap:anywhere}
+ul.mat a.tt:hover{text-decoration:underline}
+li.row{display:flex;gap:12px;align-items:flex-start;justify-content:space-between}
+li.row .tx{min-width:0;flex:1}
+.thumb{display:block;flex:none;overflow:hidden;border-radius:8px;background:var(--bd)}
+.thumb img{display:block;width:100%;height:100%;object-fit:cover}
+li.row .thumb{width:96px;aspect-ratio:4/3}
+li.lead .thumb{width:100%;aspect-ratio:16/9;margin-bottom:8px}
+li.lead a.tt{font-size:1.1rem;line-height:1.3}
+@media (min-width:640px){li.row .thumb{width:112px}}
+@media (min-width:900px){.temas{grid-template-columns:repeat(2,minmax(0,1fr))}li.lead .thumb{aspect-ratio:21/9}}
+@media (min-width:1500px){.wrap.largo{max-width:1480px}.temas{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .meta{display:block;color:var(--mut);font-size:.83rem}
 footer{color:var(--mut);font-size:.85rem;margin:22px 0 8px}
 footer a{color:var(--ac)}
@@ -80,6 +95,12 @@ def link_seguro(url) -> str:
     return u if u.lower().startswith(("http://", "https://")) else ""
 
 
+def img_segura(url) -> str:
+    """Só imagens https entram na página (http seria bloqueado pelo navegador numa página https)."""
+    u = str(url or "").strip()
+    return u if u.lower().startswith("https://") and len(u) <= 600 else ""
+
+
 def fmt_dt(iso, so_hora: bool = False) -> str:
     try:
         d = datetime.fromisoformat(str(iso))
@@ -101,14 +122,14 @@ def dot(cor: str, texto: str = "") -> str:
     return f'<span class="dot {cor}" role="img" aria-label="{rotulo}"></span>{t}'
 
 
-def _cabeca(titulo: str, descricao: str = "") -> str:
+def _cabeca(titulo: str, descricao: str = "", largo: bool = False) -> str:
     return ('<!doctype html>\n<html lang="pt-BR">\n<head>\n<meta charset="utf-8">\n'
             '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
             '<meta name="robots" content="noindex, nofollow">\n'
             '<meta name="color-scheme" content="light dark">\n'
             f"<title>{esc(titulo)}</title>\n"
             f'<meta name="description" content="{esc(descricao)}">\n'
-            f"<style>{CSS}</style>\n</head>\n<body>\n<div class=\"wrap\">\n")
+            f"<style>{CSS}</style>\n</head>\n<body>\n<div class=\"wrap{' largo' if largo else ''}\">\n")
 
 
 RODAPE_FIM = "</div>\n</body>\n</html>\n"
@@ -133,21 +154,39 @@ def _clima(prev: dict | None) -> str:
             f'<div class="clima" style="margin-top:10px">{"".join(cards)}</div></div>')
 
 
+def _imagem(url: str, href: str) -> str:
+    return (f'<a class="thumb" href="{esc(href)}" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">'
+            f'<img src="{esc(url)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a>')
+
+
+def _materia(i: dict, destaque: bool) -> str:
+    href = link_seguro(i.get("link"))
+    titulo = esc(i.get("titulo", ""))
+    a = (f'<a class="tt" href="{esc(href)}" target="_blank" rel="noopener noreferrer">{titulo}</a>'
+         if href else f"<b>{titulo}</b>")
+    meta = " · ".join(x for x in (esc(i.get("fonte", "")), fmt_dt(i.get("dt"))) if x)
+    texto = f'<div class="tx">{a}<span class="meta">{meta}</span></div>'
+    img = img_segura(i.get("img"))
+    foto = _imagem(img, href) if img and href else ""
+    if destaque and foto:
+        return f'<li class="lead">{foto}{texto}</li>'
+    return f'<li class="row">{texto}{foto}</li>'
+
+
 def _temas(temas: list[dict]) -> str:
     saida = []
     for t in temas:
-        itens = []
-        for i in t.get("itens", []):
-            href = link_seguro(i.get("link"))
-            titulo = esc(i.get("titulo", ""))
-            a = (f'<a href="{esc(href)}" target="_blank" rel="noopener noreferrer">{titulo}</a>'
-                 if href else f"<b>{titulo}</b>")
-            meta = " · ".join(x for x in (esc(i.get("fonte", "")), fmt_dt(i.get("dt"))) if x)
-            itens.append(f'<li>{a}<span class="meta">{meta}</span></li>')
+        materias = list(t.get("itens", []))
+        # a primeira matéria que tem imagem vira a manchete do tema (aparece no topo, em tamanho maior)
+        for n, i in enumerate(materias):
+            if img_segura(i.get("img")) and link_seguro(i.get("link")):
+                materias.insert(0, materias.pop(n))
+                break
+        itens = [_materia(i, destaque=(n == 0)) for n, i in enumerate(materias)]
         saida.append(f'<details class="card tema" open><summary><h2>{esc(t["nome"])}</h2>'
-                     f'<span class="n">{len(itens)} matérias</span></summary>'
+                     f'<span class="n">{len(itens)} {"matéria" if len(itens) == 1 else "matérias"}</span></summary>'
                      f'<ul class="mat">{"".join(itens)}</ul></details>')
-    return "\n".join(saida)
+    return f'<div class="temas">{"".join(saida)}</div>' if saida else ""
 
 
 def gerar_index(cfg: dict, estado: dict, pasta: Path) -> bool:
@@ -165,7 +204,7 @@ def gerar_index(cfg: dict, estado: dict, pasta: Path) -> bool:
         dias.append(f'<section class="dia" id="{did}" data-mp3="{esc(ep["arquivo"])}"{oculto}>{corpo}</section>')
     ult = eps[0]
     titulo = cfg["titulo_podcast"]
-    saida = _cabeca(titulo, f"Resumo diário de notícias de {cfg['nome']}")
+    saida = _cabeca(titulo, f"Resumo diário de notícias de {cfg['nome']}", largo=True)
     saida += (f"<h1>{esc(titulo)}</h1>\n"
               f'<p class="sub">Atualizado em {esc(fmt_dt(ult["data_iso"]))} · episódio de {esc(fmt_dur(ult["segundos"]))}</p>\n'
               f'<div class="card"><h2>Ouvir o episódio</h2>'
@@ -181,7 +220,9 @@ def gerar_index(cfg: dict, estado: dict, pasta: Path) -> bool:
               "if(!s)return;s.addEventListener('change',function(){var id=s.value;"
               "document.querySelectorAll('.dia').forEach(function(d){d.hidden=d.id!==id});"
               "var m=document.getElementById(id).getAttribute('data-mp3');"
-              "if(a.getAttribute('src')!==m){a.pause();a.setAttribute('src',m);a.load();}});})();</script>\n")
+              "if(a.getAttribute('src')!==m){a.pause();a.setAttribute('src',m);a.load();}});})();"
+              "document.querySelectorAll('.thumb img').forEach(function(i){var f=function(){var b=i.closest('.thumb');if(b)b.remove()};"
+              "i.addEventListener('error',f);if(i.complete&&i.currentSrc&&i.naturalWidth===0)f();});</script>\n")
     saida += RODAPE_FIM
     (pasta / "index.html").write_text(saida, encoding="utf-8")
     return True
