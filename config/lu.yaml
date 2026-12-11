@@ -18,7 +18,11 @@ minimo_minutos: 10                # abaixo disso o episódio não é publicado (
 
 sobre_o_ouvinte: >
   Brasileira, moradora do Rio de Janeiro. Gosta de um resumo leve e bem explicado,
-  sem sensacionalismo. Acompanha licitações e compras públicas e o mercado farmacêutico.
+  sem sensacionalismo. Trabalha como gerente de licitações na empresa farmacêutica GSK e
+  acompanha licitações e compras públicas e o mercado farmacêutico. Também se interessa por
+  acesso a medicamentos (market access), pelo SUS e pelas operadoras de saúde. Use isso só
+  para escolher o que é mais relevante e explicar por que importa, sem citar o cargo nem a
+  empresa dela no texto falado.
 
 temas:
   # Previsão do tempo: não usa IA nem fontes RSS. Dados do Open-Meteo (gratuito).
