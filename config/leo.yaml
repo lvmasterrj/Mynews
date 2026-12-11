@@ -100,6 +100,8 @@ temas:
       - https://g1.globo.com/rss/g1/economia/
       - https://feeds.folha.uol.com.br/mercado/rss091.xml
       - https://www.moneytimes.com.br/feed/
+      - https://www.gazetadopovo.com.br/feed/rss/economia.xml
+      - https://revistaoeste.com/economia/feed/
 
   - nome: Política e poderes da República
     nome_falado: Política
@@ -124,6 +126,9 @@ temas:
       - https://www.poder360.com.br/feed/
       - https://www.gazetadopovo.com.br/feed/rss/republica.xml
       - https://www.cartacapital.com.br/feed/
+      - https://revistaoeste.com/politica/feed/
+      - https://www.brasilparalelo.com.br/noticias
+      - https://www.brasildefato.com.br/
       - https://www.camara.leg.br/noticias/rss/ultimas-noticias
       - https://www12.senado.leg.br/noticias/rss
 
@@ -143,6 +148,8 @@ temas:
       - https://feeds.folha.uol.com.br/mundo/rss091.xml
       - https://agenciabrasil.ebc.com.br/rss/internacional/feed.xml
       - https://rss.dw.com/rdf/rss-br-all
+      - https://www.gazetadopovo.com.br/feed/rss/mundo.xml
+      - https://revistaoeste.com/mundo/feed/
       - https://feeds.bbci.co.uk/portuguese/rss.xml
 
   - nome: Rio de Janeiro e Brasil

@@ -205,16 +205,35 @@ def listar_perfis(pasta: Path) -> list[Path]:
 
 # ------------------------------------------------------------------- coleta
 
+def descobrir_feed(html_texto: str, base: str) -> str | None:
+    """Se a URL for uma página comum, acha o feed RSS/Atom anunciado no <head> dela."""
+    from urllib.parse import urljoin
+    for tag in re.findall(r"<link\b[^>]*>", html_texto, flags=re.I):
+        if (re.search(r'rel=["\']?alternate', tag, re.I)
+                and re.search(r'type=["\']?application/(rss|atom)\+xml', tag, re.I)):
+            m = re.search(r'href=["\']([^"\']+)["\']', tag, re.I)
+            if m:
+                return urljoin(base, html.unescape(m.group(1)))
+    return None
+
+
 def ler_feed(url: str, timeout: int = 20):
     import feedparser
-    r = requests.get(
-        url,
-        headers={"User-Agent": UA,
-                 "Accept": "application/rss+xml, application/atom+xml, application/xml;q=0.9, */*;q=0.8"},
-        timeout=timeout,
-    )
+    cab = {"User-Agent": UA,
+           "Accept": "application/rss+xml, application/atom+xml, application/xml;q=0.9, text/html;q=0.8, */*;q=0.7"}
+    r = requests.get(url, headers=cab, timeout=timeout)
     r.raise_for_status()
-    return feedparser.parse(r.content)
+    feed = feedparser.parse(r.content)
+    if not feed.entries and "html" in r.headers.get("content-type", "").lower():
+        achado = descobrir_feed(r.text, r.url)
+        if achado and achado != url:
+            log.info("  %s é uma página; usando o feed %s", url, achado)
+            r = requests.get(achado, headers=cab, timeout=timeout)
+            r.raise_for_status()
+            feed = feedparser.parse(r.content)
+        elif not achado:
+            log.warning("  %s não é um feed RSS e a página não anuncia nenhum", url)
+    return feed
 
 
 def data_item(entrada) -> datetime | None:
