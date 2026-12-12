@@ -1,0 +1,551 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Resumo da Manhã do Leo</title>
+    <link>https://lvmasterrj.github.io/Mynews/leo/</link>
+    <description>Resumo diário de notícias feito por IA para Leo.</description>
+    <language>pt-br</language>
+    <atom:link href="https://lvmasterrj.github.io/Mynews/leo/feed.xml" rel="self" type="application/rss+xml" />
+    <itunes:author>Podcast diário</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:category text="News" />
+    <item>
+      <title>Sexta-feira, 11/12/2026</title>
+      <description>Desenvolvimento web
+• How Next.js makes your apps safer, faster, and better with every release (Next.js Blog) https://nextjs.org/blog/how-nextjs-makes-your-apps-safer-faster-and-better-with-every-release
+• Vercel Passport Python SDK is now available (Vercel News) https://vercel.com/changelog/vercel-passport-python
+• ::highlight() (CSS-Tricks) https://css-tricks.com/almanac/pseudo-selectors/h/highlight/
+• GitHub SHA-256 repositories are now supported on Vercel (Vercel News) https://vercel.com/changelog/github-sha-256-repositories-are-now-supported-on-vercel
+
+Tecnologia e inteligência artificial
+• Gemini Transcribe 1 (Hacker News: Front Page) https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/
+• O que é um agente de IA? Conheça as opções prontas para uso pessoal (Tecnoblog) https://tecnoblog.net/responde/o-que-e-um-agente-de-ia-conheca-as-opcoes-prontas-para-uso-pessoal/
+• OpenAI testa função para agentes ChatGPT Dots fazerem ligações por você (Canaltech) https://canaltech.com.br/inteligencia-artificial/openai-testa-funcao-para-agentes-chatgpt-dots-fazerem-ligacoes-por-voce/
+• The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude (The Verge) https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants
+• Google engineer resigns over ‘reckless pace of AI development’ (TechCrunch) https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/
+• Training the next Olmo with Google Cloud TPUs (Hugging Face - Blog) https://huggingface.co/blog/allenai/google-cloud-neurips
+• Honoring human rights defenders (OpenAI News) https://openai.com/index/honoring-human-rights-defenders
+• Quoting Claude Model 4 (Simon Willison's Weblog) https://simonwillison.net/2026/Dec/10/claude-model-4/
+• Prusament PLA Ultraglow Orange LE 2026: A Glowing Birthday Edition to Celebrate Our 8th Anniversary (Original Prusa 3D Printers) https://blog.prusa3d.com/prusament-pla-ultraglow-orange-le-2026-a-glowing-birthday-edition-to-celebrate-our-8th-anniversary/
+• Is your son an open source AI hacker? (Hacker News: Front Page) https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html
+• Google entra na onda de agentes fofinhos e lança Gemini Minis (Tecnoblog) https://tecnoblog.net/noticias/google-entra-na-onda-de-agentes-fofinhos-e-lanca-gemini-minis/
+• Google lança Gemini minis, agentes de IA com e-mail próprio para trabalhar em equipe (Canaltech) https://canaltech.com.br/inteligencia-artificial/google-lanca-gemini-minis-agentes-de-ia-com-e-mail-proprio-para-trabalhar-em-equipe/
+• 2026 was a year for the film nerds (The Verge) https://www.theverge.com/entertainment/1048359/film-2026
+• Gemini in Chrome can now automatically apply saved AI skills (TechCrunch) https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/
+• Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations (Hugging Face - Blog) https://huggingface.co/blog/evaleval-eu-ai-office
+
+Economia e investimentos
+• Ibovespa Futuro sobe após tombo da véspera com pacote fiscal e dados no radar (InfoMoney) https://www.infomoney.com.br/mercados/ibovespa-futuro-sobe-apos-tombo-da-vespera-com-pacote-fiscal-e-dados-no-radar/
+• IPCA: inflação acelera a 0,36% em novembro, pressionada pela alta dos alimentos (g1 &gt; Economia) https://g1.globo.com/economia/noticia/2026/12/11/ipca-inflacao-novembro.ghtml
+• Axia Energia aprova nova operação de resgate de R$ 4 bi em ações PNC (Folha de S.Paulo - Mercado - Principal) https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/axia-energia-aprova-nova-operacao-de-resgate-de-r-4-bi-em-acoes-pnc.shtml
+• Operação Compliance Zero: Fachin devolve a André Mendonça relatoria do Caso Master no STF (Money Times) https://www.moneytimes.com.br/operacao-compliance-zero-fachin-devolve-a-andre-mendonca-relatoria-do-caso-master-no-stf-mlem/
+• Nikkei cai 3,76% em Tóquio após queda da Nvidia e dúvidas sobre investimentos em IA (Economia) https://www.gazetadopovo.com.br/economia/nikkei-cai-376-em-toquio-apos-queda-da-nvidia-e-duvidas-sobre-investimentos-em-ia/
+• Taxa das big techs pode apertar seu bolso e bancar a “imprensa amiga” (Brasil Paralelo — Notícias) https://www.brasilparalelo.com.br/noticias/taxa-das-big-techs-pode-apertar-seu-bolso-e-bancar-a-imprensa-amiga
+• Presidente chinês participará da cúpula do G20 na Flórida, diz Pequim (InfoMoney) https://www.infomoney.com.br/mundo/presidente-chines-participara-da-cupula-do-g20-na-florida-diz-pequim/
+• Dólar abre em queda, com inflação e fiscal no foco (g1 &gt; Economia) https://g1.globo.com/economia/noticia/2026/12/11/dolar-ibovespa.ghtml
+• Oncoclínicas notifica Unimed para pagar R$ 91,7 milhões em cinco dias e ameaça rescisão (Folha de S.Paulo - Mercado - Principal) https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/oncoclinicas-notifica-unimed-para-pagar-r-917-milhoes-em-cinco-dias-e-ameaca-rescisao.shtml
+• IPCA acelera alta em novembro e fica acima do teto da meta da inflação nos 12 meses (Money Times) https://www.moneytimes.com.br/ipca-acelera-em-novembro-11-12-2026-jcav/
+• Kospi fecha em queda de 5,36% em Seul, e petróleo brent recua 3% com expectativa de fim da guerra no Irã (Economia) https://www.gazetadopovo.com.br/economia/kospi-fecha-em-queda-de-536-em-seul-e-petroleo-brent-recua-3-com-expectativa-de-fim-da-guerra-no-ira/
+• Milei arranca letreiro do Banco Central e corta o crédito ao governo (Brasil Paralelo — Notícias) https://www.brasilparalelo.com.br/noticias/milei-arranca-letreiro-de-kirchner-e-corta-o-credito-do-banco-central-ao-governo
+• Fachin marca para segunda-feira votação sobre norma que proíbe policiais no STF (InfoMoney) https://www.infomoney.com.br/brasil/fachin-marca-para-segunda-feira-votacao-sobre-norma-que-proibe-policiais-no-stf/
+• Departamento do Trabalho dos EUA suspende pedidos de green card da Kroger e abre investigação (g1 &gt; Economia) https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/11/departamento-do-trabalho-dos-eua-suspende-pedidos-de-green-card-da-kroger-e-abre-investigacao.ghtml
+• Inflação acelera a 0,36% em novembro, e alimentos têm maior alta desde 2022 (Folha de S.Paulo - Mercado - Principal) https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/inflacao-acelera-a-036-com-alta-de-alimentos-em-novembro.shtml
+
+Política
+• A poucos dias da diplomação, ao menos 7 eleitos têm candidaturas na Justiça e podem perder o mandato (g1 &gt; Política) https://g1.globo.com/politica/eleicoes/2026/noticia/2026/12/10/eleitos-candidaturas-justica-eleitoral-diplomacao-mandato.ghtml
+• Câmara começa a analisar PEC do ajuste fiscal (Feed Editoria) https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-comeca-analisar-pec-do-ajuste-fiscal
+• Fachin marca data de julgamento sobre veto a delegados da PF em gabinetes do STF (Folha de S.Paulo - Poder - Principal) https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/fachin-marca-data-de-julgamento-sobre-veto-a-delegados-da-pf-em-gabinetes-do-stf.shtml
+• Após derrota eleitoral, Ciro Nogueira assume secretaria em Teresina (Poder360) https://www.poder360.com.br/poder-congresso/apos-derrota-eleitoral-ciro-nogueira-assume-secretaria-em-teresina/
+• PGR pede investigação de instituto que Mendonça foi sócio por relação com Vorcaro (República) https://www.gazetadopovo.com.br/republica/pgr-investigacao-instituto-mendonca-socio-relacao-vorcaro/
+• Câmara aprova projeto do ajuste fiscal que taxa big techs e aumenta tributo de bancos (CartaCapital) https://www.cartacapital.com.br/politica/camara-aprova-projeto-do-ajuste-fiscal-que-taxa-big-techs-e-aumenta-tributo-de-bancos/
+• Relatórios do Caso Master: PF não vê indícios de crime contra André Mendonça (Brasil Paralelo — Notícias) https://www.brasilparalelo.com.br/noticias/pf-nao-ve-indicios-de-crime-contra-andre-mendonca
+• Câmara conclui votação de projeto do ajuste fiscal que taxa big techs; texto segue para sanção (Câmara notícias - Câmara dos Deputados) https://www.camara.leg.br/noticias/1328526-camara-conclui-votacao-de-projeto-do-ajuste-fiscal-que-taxa-big-techs-texto-segue-para-sancao
+• Davi participa da diplomação eleitoral de Lula e Alckmin no TSE (Senado Federal) https://www12.senado.leg.br/noticias/materias/2026/12/10/davi-participa-da-diplomacao-eleitoral-de-lula-e-alckmin-no-tse
+• Ajuste fiscal: Senado adia votação da PEC que prevê limite menor para crescimento das despesas (g1 &gt; Política) https://g1.globo.com/politica/noticia/2026/12/10/ajuste-fiscal-senado-adia-votacao-da-pec-que-preve-limite-menor-para-crescimento-das-despesas.ghtml
+• Lula diz que enviará projeto para regular supersalários de servidores (Feed Editoria) https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-enviara-projeto-para-regular-supersalarios-de-servidores
+• Servidor do STF é alvo de buscas em nova operação da PF sobre venda de decisões (Folha de S.Paulo - Poder - Principal) https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/servidor-do-stf-e-alvo-de-buscas-em-nova-operacao-da-pf-sobre-venda-de-decisoes.shtml
+• Lula vai a festa em Brasília depois da diplomação no TSE (Poder360) https://www.poder360.com.br/poder-governo/lula-vai-a-festa-na-casa-de-advogado-apos-diplomacao-no-tse/
+• Crise na PF: delegados desafiam direção e enviam relatórios sobre ministros do STF (República) https://www.gazetadopovo.com.br/republica/crise-na-pf-delegados-desafiam-direcao-e-enviam-relatorios-sobre-ministros-do-stf/
+• Câmara aprova texto-base da PEC do ajuste fiscal em 1º turno (CartaCapital) https://www.cartacapital.com.br/politica/camara-dos-deputados-aprova-pec-do-ajuste-fiscal/
+
+Mundo
+• Fim da 'Era Netanyahu': primeiro-ministro de Israel deixa o poder após quase 20 anos (g1 &gt; Mundo) https://g1.globo.com/mundo/noticia/2026/12/10/fim-da-era-netanyahu-primeiro-ministro-de-israel-deixa-o-poder-apos-quase-20-anos.ghtml
+• EUA planejam testar interceptador de mísseis no espaço após avanço militar da China (Folha de S.Paulo - Mundo - Principal) https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/eua-planejam-testar-interceptador-de-misseis-no-espaco-apos-avanco-militar-da-china.shtml
+• Irã proíbe navegação em Ormuz de navios com escala em Israel (Feed Editoria) https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/ira-proibe-navegacao-em-ormuz-de-navios-com-escala-em-israel
+• Inflação pressiona bancos centrais na Europa e nos EUA (Deutsche Welle: DW-WORLD.DE - Alemanha) https://www.dw.com/pt-br/inflação-pressiona-bancos-centrais-na-europa-e-nos-eua/a-80192488?maca=bra-rss-br-all-1030-rdf
+• China confirma que Xi Jinping vai à cúpula do G20 em Miami, de 13 a 16 de dezembro (Mundo) https://www.gazetadopovo.com.br/mundo/china-confirma-que-xi-jinping-vai-a-cupula-do-g20-em-miami-de-13-a-16-de-dezembro/
+• Como Israel pode mudar com novo primeiro-ministro (BBC Brasil) https://www.bbc.com/portuguese/articles/c699e273e2d8o?at_medium=RSS&amp;at_campaign=rss
+• Netanyahu perde o governo de Israel e promete liderar oposição (Brasil Paralelo — Notícias) https://www.brasilparalelo.com.br/noticias/netanyahu-perde-o-governo-de-israel-e-promete-liderar-oposicao
+• Navi Pillay recebe prêmio Nobel da Paz 2026 e diz que foi 'demonizada' por relatório de genocídio em Gaza (g1 &gt; Mundo) https://g1.globo.com/mundo/noticia/2026/12/10/navi-pillay-recebe-premio-nobel-da-paz-2026-oslo.ghtml
+• Putin só admite negociar após cumprir sua meta na Ucrânia (Folha de S.Paulo - Mundo - Principal) https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/putin-so-admite-negociar-apos-cumprir-sua-meta-na-ucrania.shtml
+• 2026 pode ser o ano mais quente já registrado, diz serviço climático (Feed Editoria) https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/2026-pode-ser-o-ano-mais-quente-ja-registrado-diz-servico-climatico
+• Trump recebe cúpula do G20 em meio a divisões e incertezas globais (Deutsche Welle: DW-WORLD.DE - Alemanha) https://www.dw.com/pt-br/trump-recebe-cúpula-do-g20-em-meio-a-divisões-e-incertezas-globais/a-80193009?maca=bra-rss-br-all-1030-rdf
+• Ucrânia, Europa e EUA negociam em Bruxelas garantias de segurança para o pós-guerra (Mundo) https://www.gazetadopovo.com.br/mundo/ucrania-europa-e-eua-negociam-em-bruxelas-garantias-de-seguranca-para-o-pos-guerra/
+• GTA 6 foi o grande vencedor do 'Oscar dos videogames' — e a aparição surpresa de Lady Gaga na premiação (BBC Brasil) https://www.bbc.com/portuguese/articles/cmwy90e2grp0o?at_medium=RSS&amp;at_campaign=rss
+• Eisenkot discursa no Parlamento de Israel antes de votação que pode torná-lo premiê e promete 'tempo de cura' (g1 &gt; Mundo) https://g1.globo.com/mundo/noticia/2026/12/10/eisenkot-apresenta-formacao-do-governo-antes-de-votacao-que-pode-tirar-netanyahu-do-poder.ghtml
+• Brasil ameaça rejeitar proposta dos EUA para declaração final do G20 (Folha de S.Paulo - Mundo - Principal) https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/brasil-ameaca-rejeitar-proposta-dos-eua-para-declaracao-final-do-g20.shtml
+
+Rio de Janeiro e Brasil
+• Ônibus em Juiz de Fora: consórcio cita dívida de R$ 136 milhões da Prefeitura, que contesta valor (g1) https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/11/onibus-em-juiz-de-fora-consorcio-cita-divida-de-r-136-milhoes-da-prefeitura-que-contesta-valor.ghtml
+• Inmet mantém aviso de grande perigo de onda de calor no Nordeste (Feed Últimas) https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-mantem-aviso-de-grande-perigo-de-onda-de-calor-no-nordeste
+• Brasil Paralelo recebe maior honraria da Câmara Municipal de Belo Horizonte (Brasil Paralelo — Notícias) https://www.brasilparalelo.com.br/noticias/brasil-paralelo-recebe-maior-honraria-da-camara-municipal-de-belo-horizonte
+• VÍDEO: pedra é arremessada e destrói vidro que protege imagem de Nossa Senhora de Guadalupe em Cuiabá (g1) https://g1.globo.com/mt/mato-grosso/noticia/2026/12/11/video-pedra-e-arremessada-e-destroi-vidro-que-protege-imagem-de-nossa-senhora-de-guadalupe-em-cuiaba.ghtml
+• Entidades veem oportunidade para ampliar regulação de plataformas (Feed Últimas) https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/entidades-veem-oportunidade-para-ampliar-regulacao-de-plataformas
+• Empresário leva ao MPF indícios de que dono de laboratório fez norma da Anvisa para emagrecedores: 'Fui vítima do esquema' (g1) https://g1.globo.com/politica/noticia/2026/12/11/empresario-leva-ao-mpf-indicios-de-que-dono-de-laboratorio-fez-norma-da-anvisa-para-emagrecedores-fui-vitima-do-esquema.ghtml
+• Sala de Concerto recebe o Sexteto FESO Pro Arte nesta sexta-feira (Feed Últimas) https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/sala-de-concerto-recebe-o-sexteto-feso-pro-arte-nesta-sexta-feira
+• Homem é morto com golpe de estilete no peito após briga com vizinho, em João Pessoa (g1) https://g1.globo.com/pb/paraiba/noticia/2026/12/11/homem-e-morto-com-golpe-de-estilete-no-peito-apos-briga-com-vizinho-em-joao-pessoa.ghtml
+• “A gente luta para que não precise mais lutar”, diz jovem ativista (Feed Últimas) https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/gente-luta-para-que-nao-precise-mais-lutar-diz-jovem-ativista
+• Litoral de SP tem 71 praias impróprias para banho neste fim de semana; veja a lista (g1) https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/11/litoral-de-sp-tem-71-praias-improprias-para-banho-neste-fim-de-semana-veja-a-lista.ghtml
+• Fachin devolve a André Mendonça relatoria do Caso Master no STF (Feed Últimas) https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-devolve-andre-mendonca-relatoria-do-caso-master-no-stf
+
+Entretenimento
+• Game Awards 2026: 'GTA VI' é grande destaque e vence Jogo do Ano; veja lista completa (g1 &gt; Pop &amp; Arte) https://g1.globo.com/pop-arte/games/noticia/2026/12/10/game-awards-2026-veja-lista-de-vencedores.ghtml
+• 'GTA 6' vence o prêmio de jogo do ano no Game Awards; veja ganhadores (Folha de S.Paulo - Ilustrada - Principal) https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/gta-6-vence-o-premio-de-jogo-do-ano-no-game-awards.shtml
+• Star Wars: Knights of the Old Republic Remake - Trailer Oficial | The Game Awards 2026 (IGN Brasil) https://br.ign.com/star-wars-knights-of-the-old-republic-remake/158445/star-wars-knights-of-the-old-republic-remake-trailer-oficial-the-game-awards-2026
+• 'Ainda não parece real': Robert Pattinson fala sobre James Bond — enquanto filma 'Batman' e lança 'Duna 3' (g1 &gt; Pop &amp; Arte) https://g1.globo.com/pop-arte/cinema/noticia/2026/12/10/ainda-nao-parece-real-robert-pattinson-fala-sobre-james-bond-enquanto-filma-batman-e-lanca-duna-3.ghtml
+• Folha estreia série O Livro pela Capa, com perfis de artistas do mercado editorial (Folha de S.Paulo - Ilustrada - Principal) https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/folha-estreia-serie-o-livro-pela-capa-com-perfis-de-artistas-do-mercado-editorial.shtml
+• Armored Core: Prisoner's Vigil - Trailer Revelação | The Game Awards 2026 (IGN Brasil) https://br.ign.com/armored-core-prisoners-vigil/158437/armored-core-prisoners-vigil-trailer-revelacao-the-game-awards-2026
+• Como o Justice fez a trilha de 'GTA 6' sem nunca ter jogado 'GTA' (g1 &gt; Pop &amp; Arte) https://g1.globo.com/pop-arte/musica/noticia/2026/12/11/como-o-justice-fez-a-trilha-de-gta-6-sem-nunca-ter-jogado-gta.ghtml
+• BBB 27 terá casa inspirada na natureza e mudanças na formação do Paredão (Folha de S.Paulo - Ilustrada - Principal) https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://f5.folha.uol.com.br/televisao/2026/12/bbb-27-tera-casa-inspirada-na-natureza-e-mudancas-na-formacao-do-paredao.shtml
+• Lost Order - Trailer de gameplay | The Game Awards 2026 (IGN Brasil) https://br.ign.com/lost-order/158436/lost-order-trailer-de-gameplay-the-game-awards-2026
+• Casa do 'BBB 27' terá decoração inspirada na natureza e nos quatro elementos (g1 &gt; Pop &amp; Arte) https://g1.globo.com/pop-arte/tv-e-series/noticia/2026/12/10/casa-do-bbb-27-tera-decoracao-inspirada-na-natureza-e-nos-quatro-elementos.ghtml
+• Por que Netflix, YouTube e redes sociais vão pagar mais impostos no Brasil, e o que isso muda pra você (Folha de S.Paulo - Ilustrada - Principal) https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/por-que-netflix-youtube-e-redes-sociais-vao-pagar-mais-impostos-no-brasil-e-o-que-isso-muda-pra-voce.shtml
+• Capcom anuncia Ace Attorney: Next Chapter no The Game Awards 2026 (IGN Brasil) https://br.ign.com/the-great-ace-attorney/158444/capcom-anuncia-ace-attorney-next-chapter-no-the-game-awards-2026
+• Brô MC’s faz história nos palcos do mundo, brilha ao lado de Anitta e chega à TV europeia (g1 &gt; Pop &amp; Arte) https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/10/bro-mcs-resiste-na-terra-do-agro-enquanto-faz-historia-nos-palcos-do-mundo-brilha-ao-lado-de-anitta-e-chega-a-tv-europeia.ghtml
+• Fusão de Warner e Paramount pode causar cancelamento da nova temporada de 'Beleza Fatal' (Folha de S.Paulo - Ilustrada - Principal) https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/fusao-entre-warner-e-paramount-pode-causar-cancelamento-de-nova-temporada-de-beleza-fatal.shtml
+• Until Dawn 2 - Trailer do Pesadelo de Yoona | The Game Awards 2026 (IGN Brasil) https://br.ign.com/until-dawn-2/158435/until-dawn-2-trailer-do-pesadelo-de-yoona-the-game-awards-2026
+
+Ciência e curiosidades
+• Por que não se pode cortar bigode de gato? (Super) https://super.abril.com.br/ciencia/por-que-nao-se-pode-cortar-bigode-de-gato/
+• Voyager 1 volta a enviar dados à Terra após falha desde novembro (Olhar Digital) https://olhardigital.com.br/2026/12/11/ciencia-e-espaco/voyager-1-volta-a-enviar-dados-a-terra-apos-falha-desde-novembro/
+• Na Amazônia pré-colonial, indígenas preparavam pães e usavam 'padaria subterrânea' para estocá-los (Agência FAPESP) https://agencia.fapesp.br/na-amazonia-pre-colonial-indigenas-preparavam-paes-e-usavam-padaria-subterranea-para-estoca-los/59803
+
+Esportes
+• Resumo da Central: Joia do Atlético na mira da Premier League e Botafogo põe preço por Danilo (ge) https://ge.globo.com/pe/futebol/noticia/2026/12/10/resumo-da-central-joia-do-atletico-na-mira-da-premier-league-e-botafogo-poe-preco-por-danilo.ghtml
+• Flamengo, Palmeiras e Athletico-PR formaram mais atletas da Série A 2026; veja rankings (ge &gt; futebol) https://ge.globo.com/gato-mestre/noticia/2026/12/10/flamengo-palmeiras-e-athletico-pr-formaram-mais-atletas-da-serie-a-2026-veja-rankings.ghtml
+• Teixeira admite erros na gestão, diz não ver conflito de interesses com Neymar pai e projeta SAF do Santos (ge) https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/11/teixeira-admite-erros-na-gestao-diz-nao-ver-conflito-de-interesses-com-neymar-pai-e-projeta-saf-do-santos.ghtml
+• Como a CBF planeja calendário para clubes não ficarem sem seus estádios antes da Copa feminina (ge &gt; futebol) https://ge.globo.com/sp/futebol/noticia/2026/12/11/como-a-cbf-planeja-calendario-para-clubes-nao-ficarem-sem-seus-estadios-antes-da-copa-feminina.ghtml
+• Fagner comenta rótulo de violento, expõe cicatrizes pessoais e desabafa sobre o Corinthians (ge &gt; futebol) https://ge.globo.com/abre-aspas/noticia/2026/12/11/fagner-se-abre-sobre-rotulo-de-violento-expoe-cicatrizes-pessoais-e-desabafa-sobre-o-corinthians.ghtml
+• Azedume: entenda por que Jardim não caiu nas graças da torcida do Flamengo (ge &gt; futebol) https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/11/azedume-entenda-por-que-jardim-nao-caiu-nas-gracas-da-torcida-do-flamengo.ghtml</description>
+      <pubDate>Fri, 11 Dec 2026 09:16:46 -0300</pubDate>
+      <guid isPermaLink="false">leo-20261211</guid>
+      <enclosure url="https://lvmasterrj.github.io/Mynews/leo/ep-2026-12-11.mp3" length="16983884" type="audio/mpeg" />
+      <itunes:duration>00:47:10</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Quinta-feira, 10/12/2026</title>
+      <description>Desenvolvimento web
+• How Next.js makes your apps safer, faster, and better with every release (Next.js Blog) https://nextjs.org/blog/how-nextjs-makes-your-apps-safer-faster-and-better-with-every-release
+• GitHub SHA-256 repositories are now supported on Vercel (Vercel News) https://vercel.com/changelog/github-sha-256-repositories-are-now-supported-on-vercel
+• ::highlight() (CSS-Tricks) https://css-tricks.com/almanac/pseudo-selectors/h/highlight/
+• Vercel Passport Python SDK is now available (Vercel News) https://vercel.com/changelog/vercel-passport-python
+• HappyWan and HappyWan Prime now available on AI Gateway (Vercel News) https://vercel.com/changelog/happywan-and-happywan-prime-now-available-on-ai-gateway
+
+Tecnologia e inteligência artificial
+• Gemini Transcribe 1 (Hacker News: Front Page) https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/
+• O que é um agente de IA? Conheça as opções prontas para uso pessoal (Tecnoblog) https://tecnoblog.net/responde/o-que-e-um-agente-de-ia-conheca-as-opcoes-prontas-para-uso-pessoal/
+• OpenAI testa função para agentes ChatGPT Dots fazerem ligações por você (Canaltech) https://canaltech.com.br/inteligencia-artificial/openai-testa-funcao-para-agentes-chatgpt-dots-fazerem-ligacoes-por-voce/
+• The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude (The Verge) https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants
+• Google engineer resigns over ‘reckless pace of AI development’ (TechCrunch) https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/
+• AlphaFold Kinome: Mapping the internal wiring of the cell (Hacker News: Front Page) https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/
+• Investidores processam Duolingo e dizem que IA piorou o app (Tecnoblog) https://tecnoblog.net/noticias/investidores-processam-duolingo-e-dizem-que-ia-piorou-o-app/
+• HP aposta em IA local com novos EliteBook, workstations AMD e Copilot na impressora (Canaltech) https://canaltech.com.br/hardware/hp-aposta-em-ia-local-com-novos-elitebook-workstations-amd-e-copilot-na-impressora/
+• Google’s new Gemini transcription models are built right into the app (The Verge) https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model
+• Gemini in Chrome can now automatically apply saved AI skills (TechCrunch) https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/
+• Breaking HDCP 2.x – Part 1: Keys in the Firmware (Hacker News: Front Page) https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html
+• Tela grande e acessível: TV LG QNED 75″ tem desconto de quase R$ 3 mil em até 12x (Tecnoblog) https://tecnoblog.net/achados/tela-grande-e-acessivel-tv-lg-qned-75-tem-desconto-de-quase-r-3-mil-em-ate-12x/
+• Gemini Notebook ganha Gemini 4 com 93% menos alucinações e respostas mais rápidas (Canaltech) https://canaltech.com.br/inteligencia-artificial/gemini-notebook-ganha-gemini-4-com-93-menos-alucinacoes-e-respostas-mais-rapidas/
+• The Game Awards 2026: All the biggest news and trailers (The Verge) https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements
+• Google updates its shopping protocol to let users buy directly from YouTube ads (TechCrunch) https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/
+
+Impressão 3D e Blender
+• Prusament PLA Ultraglow Orange LE 2026: A Glowing Birthday Edition to Celebrate Our 8th Anniversary (Original Prusa 3D Printers) https://blog.prusa3d.com/prusament-pla-ultraglow-orange-le-2026-a-glowing-birthday-edition-to-celebrate-our-8th-anniversary/
+• TCT Asia 2027: Connect Your AM Business with the Fast Growing Manufacturing Market (3DPrint.com | Additive Manufacturing Business) https://3dprint.com/338413/tct-asia-2027-connect-your-am-business-with-the-fast-growing-manufacturing-market/
+• Australia Boosts 3D Printing for Munitions With $10 Million Grant (3DPrint.com | Additive Manufacturing Business) https://3dprint.com/338092/australia-boosts-3d-printing-for-munitions-with-10-million-grant/
+• Where Does Additive Manufacturing Fit into the Physical AI Investment Cycle? (3DPrint.com | Additive Manufacturing Business) https://3dprint.com/338328/where-does-am-fit-into-the-physical-ai-investment-cycle/
+• Inside the 3D Printed Drones Built to Fly Into Tornadoes (3DPrint.com | Additive Manufacturing Business) https://3dprint.com/338450/inside-the-3d-printed-drones-built-to-fly-into-tornadoes/
+• 3D Printing News Briefs, December 9, 2026: Tungsten, Drone Parts, &amp; More (3DPrint.com | Additive Manufacturing Business) https://3dprint.com/338283/3d-printing-news-briefs-12-9-2026/
+
+Economia e investimentos
+• Dia de Sorte: confira o resultado do concurso 1369 sorteado nesta quinta-feira (10) (InfoMoney) https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1369-sorteado-nesta-quinta-feira-10/
+• Mega-Sena, concurso 3.097: veja os números sorteados (g1 &gt; Economia) https://g1.globo.com/loterias/mega-sena/noticia/2026/12/10/mega-sena-concurso-3097-veja-os-numeros-sorteados.ghtml
+• Câmara inicia votação da PEC do ajuste e excluirá trava a fundos dos estados e municípios (Folha de S.Paulo - Mercado - Principal) https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/camara-comeca-a-analisar-pec-do-ajuste-fiscal-apos-desidratacao-em-corte-de-emendas.shtml
+• O tamanho do ajuste: pacote fiscal de R$ 100 bilhões é desidratado, e economistas veem medidas como insuficientes (Money Times) https://www.moneytimes.com.br/o-tamanho-do-ajuste-pacote-fiscal-de-r-100-bilhoes-e-desidratado-e-economistas-veem-medidas-como-insuficientes/
+• Quina hoje, concurso 7183: confira o resultado sorteado nesta quinta-feira (10) (InfoMoney) https://www.infomoney.com.br/consumo/quina-hoje-concurso-7183-confira-o-resultado-sorteado-nesta-quinta-feira-10/
+• Transferência internacional: como enviar dinheiro para outros países pelo celular? (g1 &gt; Economia) https://g1.globo.com/economia/especial-publicitario/western-union/noticia/2026/12/10/transferencia-internacional-como-enviar-dinheiro-para-outros-paises-pelo-celular.ghtml
+• UE sancionará o Irã por ciberataque contra refrigeradores de supermercados (Folha de S.Paulo - Mercado - Principal) https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/tec/2026/12/ue-sancionara-o-ira-por-ciberataque-contra-refrigeradores-de-supermercados.shtml
+• Wall Street fecha sessão em queda de 3% com perspectivas de um Fed mais agressivo em 2027 (Money Times) https://www.moneytimes.com.br/wall-street-fecha-sessao-em-queda-de-cerca-de-3-com-perspectivas-de-um-fed-mais-agressivo-em-2027-davs/
+• Lotofácil hoje, concurso 3851: confira o resultado sorteado nesta quinta-feira (10) (InfoMoney) https://www.infomoney.com.br/consumo/lotofacil-hoje-concurso-3851-confira-o-resultado-sorteado-nesta-quinta-feira-10/
+• Câmara começa a discutir PEC do ajuste fiscal aprovada pelo Senado (g1 &gt; Economia) https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml
+• Rigorosa com parceiros, União Europeia terá década com doenças na pecuária (Folha de S.Paulo - Mercado - Principal) https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/vaivem/2026/12/rigorosa-com-parceiros-uniao-europeia-tera-decada-com-doencas-na-pecuaria.shtml
+• Lula escolhe Rafael Fonteles para MEC e abre disputa por sua sucessão no PT (Money Times) https://www.moneytimes.com.br/lula-escolhe-rafael-fonteles-para-mec-e-abre-disputa-por-sua-sucessao-no-pt/
+• Mega-Sena hoje, concurso 3097: Confira o resultado sorteado nesta quinta-feira (10) (InfoMoney) https://www.infomoney.com.br/consumo/mega-sena-hoje-concurso-3097-confira-o-resultado-sorteado-nesta-quinta-feira-10/
+• Itaú recebe aval nos EUA para abrir banco e aguarda última autorização para operar no país (g1 &gt; Economia) https://g1.globo.com/economia/noticia/2026/12/10/itau-recebe-aval-nos-eua-para-abrir-banco-e-aguarda-ultima-autorizacao-para-operar-no-pais.ghtml
+• Nscale interrompe obras de data center da Anthropic nos EUA e avalia vender empreendimento (Folha de S.Paulo - Mercado - Principal) https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/nscale-interrompe-obras-de-data-center-da-anthropic-nos-eua-e-avalia-vender-empreendimento.shtml
+
+Rio de Janeiro e Brasil
+• Homem morre após acidente entre carro e carreta na BR-393, em Três Rios (g1) https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/10/homem-morre-apos-acidente-entre-carro-e-carreta-na-br-393-em-tres-rios.ghtml
+• Câmara do Rio aprova taxa para turistas que se hospedarem na cidade (Feed Últimas) https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/camara-do-rio-aprova-taxa-para-turistas-que-se-hospedarem-na-cidade
+• Como Israel pode mudar com novo primeiro-ministro (BBC Brasil) https://www.bbc.com/portuguese/articles/c699e273e2d8o?at_medium=RSS&amp;at_campaign=rss
+• Veja momento em que contêiner atinge carros em avenida de Manaus; VIDEO (g1) https://g1.globo.com/am/amazonas/noticia/2026/12/10/veja-momento-em-que-conteiner-atinge-carros-em-avenida-de-manaus-video.ghtml
+• Lula tem fé inabalável na democracia, diz Nunes Marques em diplomação (Feed Últimas) https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/lula-tem-fe-inabalavel-na-democracia-diz-nunes-marques-em-diplomacao
+• Gadi Eisenkot substitui Netanyahu como primeiro-ministro de Israel após novo governo vencer votação no Parlamento (BBC Brasil) https://www.bbc.com/portuguese/articles/c60mdylx9nv8o?at_medium=RSS&amp;at_campaign=rss
+• Criança relembra resgate em rio após ser levada pela correnteza e se segurar em árvore: 'Estava ficando sem força' (g1) https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/crianca-relembra-resgate-rio-levada-correnteza-segurar-arvore.ghtml
+• Enade: 81% dos alunos de EAD e tecnológicos são 1º da família no curso (Feed Últimas) https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/enade-81-dos-alunos-de-ead-e-tecnologicos-sao-1o-da-familia-no-curso
+• Protagonista de 'Show de Truman da vida real' diz que farsa televisiva o deixou furioso e envergonhado (BBC Brasil) https://www.bbc.com/portuguese/articles/ck4gnyj83pv7o?at_medium=RSS&amp;at_campaign=rss
+• Queimada no Norte do país causou apagão em Roraima, Amazonas e Pará (g1) https://g1.globo.com/rr/roraima/noticia/2026/12/10/queimada-no-norte-do-pais-causou-apagao-em-roraima-amazonas-e-para.ghtml
+• Dólar sobe 1,71% e fecha próximo de R$ 5,80 em dia de aversão ao risco (Feed Últimas) https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-171-e-fecha-proximo-de-r-580-em-dia-de-aversao-ao-risco
+• O 'apocalipse hacker' da IA está a caminho — veja como se preparar (BBC Brasil) https://www.bbc.com/portuguese/articles/c3dx17q1zyxlo?at_medium=RSS&amp;at_campaign=rss
+• The Town 2027 anuncia Calvin Harris (g1) https://g1.globo.com/pop-arte/musica/the-town/noticia/2026/12/10/the-town-2027-anuncia-calvin-harris.ghtml
+• Desoneração de gasolina e etanol é prorrogada até fim do ano (Feed Últimas) https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-de-gasolina-e-etanol-e-prorrogada-ate-fim-do-ano
+• Matemáticos em choque: IA vai levá-los à extinção? (BBC Brasil) https://www.bbc.com/portuguese/articles/cq5y1lz8805ro?at_medium=RSS&amp;at_campaign=rss</description>
+      <pubDate>Thu, 10 Dec 2026 21:32:45 -0300</pubDate>
+      <guid isPermaLink="false">leo-20261210</guid>
+      <enclosure url="https://lvmasterrj.github.io/Mynews/leo/ep-2026-12-10.mp3" length="11026316" type="audio/mpeg" />
+      <itunes:duration>00:30:37</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Quarta-feira, 09/12/2026</title>
+      <description>Desenvolvimento web
+• Vercel Toolbar now supports custom commands (Vercel News) https://vercel.com/changelog/vercel-toolbar-now-supports-custom-commands
+• 7 CSS Features I Use For Writing Concise Code (CSS-Tricks) https://css-tricks.com/7-css-features-for-concise-code/
+• Meet Maturing Design Systems, A Brand-New Smashing Book (Articles on Smashing Magazine — For Web Designers And Developers) https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/
+• Vercel Board now supports MCP Events (Vercel News) https://vercel.com/changelog/vercel-board-now-supports-mcp-events
+• The State of Production AI in 2026 (Vercel News) https://vercel.com/blog/the-state-of-production-ai-in-2026
+• Create custom monitors for Speed Insights and Web Analytics (Vercel News) https://vercel.com/changelog/create-custom-monitors-for-speed-insights-and-web-analytics
+• Giving new grads tokens to build the future (Vercel News) https://vercel.com/blog/giving-new-grads-tokens-to-build-the-future
+
+Tecnologia e inteligência artificial
+• Last Boring Slide (Hacker News: Front Page) https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah
+• Google entra na onda de agentes fofinhos e lança Gemini Minis (Tecnoblog) https://tecnoblog.net/noticias/google-entra-na-onda-de-agentes-fofinhos-e-lanca-gemini-minis/
+• Gigantes de IA se unem para padronizar contexto e habilidades de agentes (Canaltech) https://canaltech.com.br/inteligencia-artificial/gigantes-de-ia-se-unem-para-padronizar-contexto-e-habilidades-de-agentes/
+• Dune: Part Three ends the trilogy in breathtaking form (The Verge) https://www.theverge.com/entertainment/1052942/dune-part-three-review
+• Claude’s new explore page will let you find artifacts created by your colleagues (TechCrunch) https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/
+• 13 Quantum Computers with 1450 Qubits Could Crack a Bitcoin Key in 21 Seconds (Hacker News: Front Page) https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds
+• Google revela os usos de IA mais buscados por brasileiros (Tecnoblog) https://tecnoblog.net/noticias/google-revela-os-usos-de-ia-mais-buscados-no-brasil-em-2026/
+• YouTube libera detector de deepfake facial no app para qualquer usuário (Canaltech) https://canaltech.com.br/software/youtube-libera-detector-de-deepfake-facial-no-app-para-qualquer-usuario/
+• Just how shady is Trump’s Nvidia stock? (The Verge) https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia
+• ChatGPT is once again Apple’s most downloaded free iPhone app in the US (TechCrunch) https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/
+• Anthropic CEO Approved Torrenting Pirated Books for AI Training (Hacker News: Front Page) https://twitter.com/i/trending/2130681329087906197
+• Anthropic decide barrar o Claude em pesquisas contra criptografia (Tecnoblog) https://tecnoblog.net/noticias/anthropic-decide-barrar-o-claude-em-pesquisas-contra-criptografia/
+• ChatGPT testa anúncios com chatbots de marcas no Brasil (Canaltech) https://canaltech.com.br/inteligencia-artificial/chatgpt-testa-anuncios-com-chatbots-de-marcas-no-brasil/
+• The Verge’s 2026 gift guide for dads (The Verge) https://www.theverge.com/gadgets/1024777/best-gifts-for-dad-2026
+• Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work (TechCrunch) https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/
+
+Economia e investimentos
+• Senado aprova alíquota de referência de 10,5% para a CBS em 2027 (InfoMoney) https://www.infomoney.com.br/politica/senado-aprova-aliquota-de-referencia-de-105-para-a-cbs-em-2027/
+• Senado aprova alíquota de 10,5% para novo tributo do governo sobre consumo em 2027 (g1 &gt; Economia) https://g1.globo.com/economia/noticia/2026/12/09/senado-federal-aprova-aliquota-de-105percent-para-novo-tributo-do-governo-sobre-consumo-em-2027.ghtml
+• Governo dos EUA inicia nova investigação antitruste sobre JBS e MBRF, diz jornal (Folha de S.Paulo - Mercado - Principal) https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/agro/2026/12/usda-inicia-nova-investigacao-antitruste-sobre-jbs-e-mbrf-diz-jornal.shtml
+• Como o Ibovespa vai reagir? EWZ tem reação tímida à manutenção da Selic (Money Times) https://www.moneytimes.com.br/como-o-ibovespa-vai-reagir-ewz-tem-reacao-timida-a-manutencao-da-selic/
+• Endividamento das famílias volta a subir após 2 meses e atinge 81,8% em novembro (InfoMoney) https://www.infomoney.com.br/economia/endividamento-das-familias-volta-a-subir-apos-2-meses-e-atinge-818-em-novembro/
+• Morre Bruno Quick, diretor técnico do Sebrae e referência na defesa dos pequenos negócios no Brasil (g1 &gt; Economia) https://g1.globo.com/empreendedorismo/noticia/2026/12/09/morre-bruno-quick-sebrae.ghtml
+• Senado aprova alíquota de 10,5% para a CBS da reforma tributária em 2027 (Folha de S.Paulo - Mercado - Principal) https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/senado-aprova-aliquota-de-105-para-a-cbs-da-reforma-tributaria-em-2027.shtml
+• Selic a 13,75%: 4 pontos para entender por que o Copom manteve a Selic pela segunda vez consecutiva (Money Times) https://www.moneytimes.com.br/selic-4-pontos-copom-dezembro-26-lils/
+• Selic parada e fiscal fraco: onde investir até o fim do ano em renda fixa e bolsa (InfoMoney) https://www.infomoney.com.br/onde-investir/pacote-fiscal-copom-o-que-fazer-renda-fixa-bolsa-dolar/
+• Jensen Huang, CEO da Nvidia terá salário de apenas US$ 1 por ano até 2028 (g1 &gt; Economia) https://g1.globo.com/economia/noticia/2026/12/09/jensen-huang-ceo-da-nvidia-tera-salario-de-apenas-us-1-por-ano-ate-2028.ghtml
+• Varejo, delivery e apps de transporte fazem ofensiva contra Cide das big techs (Folha de S.Paulo - Mercado - Principal) https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/varejo-delivery-e-apps-de-transporte-fazem-ofensiva-contra-cide-das-big-techs.shtml
+• O que mudou no comunicado do Copom que manteve a Selic em 13,75%? Veja a comparação (Money Times) https://www.moneytimes.com.br/copom-comunicado-comparado-dezembro-26-lils/
+• Nvidia alerta para multas “relevantes” ligadas a um cliente e a Taiwan (InfoMoney) https://www.infomoney.com.br/business/nvidia-alerta-para-multas-relevantes-ligadas-a-um-cliente-e-a-taiwan/
+• Brasil cai para 3º no ranking de maiores juros reais do mundo após Copom manter Selic; veja lista (g1 &gt; Economia) https://g1.globo.com/economia/noticia/2026/12/09/ranking-juro-real-dezembro.ghtml
+• Relator do ajuste fiscal propõe liberar cigarro eletrônico e sachês de nicotina para arrecadar imposto (Folha de S.Paulo - Mercado - Principal) https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/relator-do-ajuste-fiscal-propoe-liberar-cigarro-eletronico-e-saches-de-nicotina-para-arrecadar-imposto.shtml
+
+Rio de Janeiro e Brasil
+• Assista ao Boa Noite Espírito Santo (g1) https://g1.globo.com/es/espirito-santo/ao-vivo/ao-vivo-assista-ao-boa-noite-espirito-santo.ghtml
+• Copom mantém juros básicos em 13,75% ao ano pela segunda vez seguida (Feed Últimas) https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida
+• 'Em quase 5 anos de guerra, nunca me senti tão apavorada': o relato dramático de uma jornalista em meio aos combates na Ucrânia (BBC Brasil) https://www.bbc.com/portuguese/articles/c6n83p99v279o?at_medium=RSS&amp;at_campaign=rss
+• Microexplosão provoca queda de árvores, atinge veículos e causa transtornos no interior de SP (g1) https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/09/microexplosao-provoca-queda-de-arvores-atinge-veiculos-e-causa-transtornos-no-interior-de-sp.ghtml
+• TV digital pública chega a quase 20 milhões de brasileiros (Feed Últimas) https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-digital-publica-chega-quase-20-milhoes-de-brasileiros
+• O brutal assassinato de chef chinês no metrô de Nova York (BBC Brasil) https://www.bbc.com/portuguese/articles/cqj9mpxnvggro?at_medium=RSS&amp;at_campaign=rss
+• Assista aos telejornais da TV Bahia (g1) https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml
+• Organizações apresentam 14 propostas para economia menos desigual (Feed Últimas) https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/organizacoes-apresentam-14-propostas-para-economia-menos-desigual
+• 'Quando desmatamento cai, queimadas aumentam': por que o fogo avança na Amazônia sob Lula (BBC Brasil) https://www.bbc.com/portuguese/articles/crd61w62pp4eo?at_medium=RSS&amp;at_campaign=rss
+• Assista aos telejornais da TV Subaé (g1) https://g1.globo.com/ba/feira-de-santana-regiao/ao-vivo/assista-aos-telejornais-da-tv-subae.ghtml
+• Emprego na indústria cai 0,5% e atinge menor nível em dois anos (Feed Últimas) https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/emprego-na-industria-cai-05-e-atinge-menor-nivel-em-dois-anos
+• Como o auge da direita radical na Alemanha afeta os imigrantes latinos: 'Eles ficam irritados por respirarem o mesmo ar que eu' (BBC Brasil) https://www.bbc.com/portuguese/articles/c6zjr2nv7j9po?at_medium=RSS&amp;at_campaign=rss
+• Siga o EPTV 2 Ribeirão e Franca (g1) https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv-2-ribeirao-e-franca-ao-vivo.ghtml
+• México aposta em comunicação direta para ampliar participação popular (Feed Últimas) https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/mexico-aposta-em-comunicacao-direta-para-ampliar-participacao-popular
+• Por que lésbicas puxam o recorde de casamentos do mesmo sexo? Demógrafa explica o padrão que se repete do Brasil à Europa (BBC Brasil) https://www.bbc.com/portuguese/articles/c98r7853eldzo?at_medium=RSS&amp;at_campaign=rss</description>
+      <pubDate>Wed, 09 Dec 2026 19:42:50 -0300</pubDate>
+      <guid isPermaLink="false">leo-20261209</guid>
+      <enclosure url="https://lvmasterrj.github.io/Mynews/leo/ep-2026-12-09.mp3" length="9216956" type="audio/mpeg" />
+      <itunes:duration>00:25:36</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Terça-feira, 08/12/2026</title>
+      <description>Desenvolvimento web
+• Muse Ember 1.1 now available on AI Gateway for free (Vercel News) https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free
+• What’s !important Newsletter #23 (CSS-Tricks) https://css-tricks.com/newsletter/whats-important-23/
+• How To Make Your Design System Documentation AI-Ready (Articles on Smashing Magazine — For Web Designers And Developers) https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/
+
+Tecnologia e inteligência artificial
+• Show HN: Minimail – A Gmail client for multiple accounts and AI agents (Hacker News: Front Page) https://github.com/riseandignite/minimail
+• Google lança Nano Banana 3, que permite editar cada objeto de uma imagem (Tecnoblog) https://tecnoblog.net/noticias/google-lanca-nano-banana-3-que-agora-permite-editar-objetos-separadamente/
+• Google lança Nano Banana 3 com edição de imagens mais precisa e novos recursos (Canaltech) https://canaltech.com.br/inteligencia-artificial/google-lanca-nano-banana-3-com-edicao-de-imagens-mais-precisa-e-novos-recursos/
+• A data center trade group set new standards for companies (The Verge) https://www.theverge.com/news/1052007/data-center-coalition-standards
+• Google’s Nano Banana 3 adds layers to take on pro image editing (TechCrunch) https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/
+• Nano Banana 3 (Hacker News: Front Page) https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/
+• Na era da IA, profissionais de TI estão mais estressados e com mais trabalho (Tecnoblog) https://tecnoblog.net/noticias/na-era-da-ia-profissionais-de-ti-estao-mais-estressados-e-com-mais-trabalho/
+• Canva lança IA para criar posts e apresentações editáveis de graça (Canaltech) https://canaltech.com.br/internet-e-redes-sociais/canva-lanca-ia-para-criar-posts-e-apresentacoes-editaveis-de-graca/
+• Google’s Nano Banana 3 AI image generator can match your custom style (The Verge) https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator
+• The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work (TechCrunch) https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/
+• Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations (Hacker News: Front Page) https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations
+• Micron abandona chips NAND de celulares para focar em data centers (Tecnoblog) https://tecnoblog.net/noticias/micron-abandona-chips-nand-de-celulares-para-focar-em-data-centers/
+• WhatsApp pode estar acabando com armazenamento do seu telefone; veja como impedir (Canaltech) https://canaltech.com.br/apps/whatsapp-pode-estar-acabando-com-armazenamento-do-seu-telefone-veja-como-impedir/
+• DOJ links Megaspeed to alleged Nvidia chip smuggling (The Verge) https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj
+• Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up (TechCrunch) https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/
+
+Impressão 3D e Blender
+• Stratasys and Nano Dimension Cancel $42.5M Markforged Deal (3DPrint.com | Additive Manufacturing Business) https://3dprint.com/336846/stratasys-and-nano-dimension-cancel-42-5m-markforged-deal/
+• LEGO Adds Another 3D Printed Part to Its New Clock Tower Set (3DPrint.com | Additive Manufacturing Business) https://3dprint.com/338294/lego-adds-another-3d-printed-part-to-its-new-clock-tower-set/
+• Mosquito Dreams Part 7: Eugene Stoner &amp; Springfield (3DPrint.com | Additive Manufacturing Business) https://3dprint.com/333121/mosquito-dreams-part-7-eugene-stoner-springfield/
+• AM in the World: the Social Contradictions of Building Better Humanoids (3DPrint.com | Additive Manufacturing Business) https://3dprint.com/338253/am-in-the-world-the-social-contradictions-of-building-better-humanoids/
+• A 3D Bioprinting Pen Could One Day Help Surgeons Rebuild Bone (3DPrint.com | Additive Manufacturing Business) https://3dprint.com/338235/a-3d-bioprinting-pen-could-one-day-help-surgeons-rebuild-bone/
+
+Economia e investimentos
+• Executivos da Megaspeed tinham contato com agência de espionagem chinesa, diz NYT (InfoMoney) https://www.infomoney.com.br/mundo/executivos-da-megaspeed-tinham-contato-com-agencia-de-espionagem-chinesa-diz-nyt/
+• INSS divulga calendário de pagamentos de benefícios de 2027; veja datas (g1 &gt; Economia) https://g1.globo.com/economia/noticia/2026/12/08/inss-divulga-calendario-de-pagamentos-de-beneficios-de-2027-veja-datas.ghtml
+• Endividamento e El Niño afetam saúde mental de agricultores gaúchos (Folha de S.Paulo - Mercado - Principal) https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/agro/2026/12/endividamento-e-el-nino-afetam-saude-mental-de-agricultores-gauchos.shtml
+• Ouro fecha em alta com decisão sobre juros dos EUA no radar (Money Times) https://www.moneytimes.com.br/ouro-fecha-em-alta-com-decisao-do-fed-sobre-juros-dos-eua-no-radar-davs/
+• Bad Bunny diz que não autorizou Lula a utilizar música em campanha eleitoral (InfoMoney) https://www.infomoney.com.br/politica/bad-bunny-diz-que-nao-autorizou-campanha-de-lula-a-utilizar-musica-em-campanha/
+• Crise do BRB: governo do DF pede aval da Câmara Legislativa para federalizar ou privatizar o banco (g1 &gt; Economia) https://g1.globo.com/df/distrito-federal/noticia/2026/12/08/brb-governo-df-celina-leao-camara-legislativa-federalizar-privatizar-banco.ghtml
+• Governo da Bahia conclui venda de ações de estatal de gás por R$ 1,3 bi (Folha de S.Paulo - Mercado - Principal) https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/governo-da-bahia-conclui-venda-acoes-de-estatal-de-gas-por-r-13-bi.shtml
+• Projeto de ajuste fiscal pode ser votado na Câmara na quarta-feira (9), diz Motta (Money Times) https://www.moneytimes.com.br/projeto-de-ajuste-fiscal-pode-ser-votado-na-camara-na-quarta-feira-diz-motta-mazv/
+• Meta informa ao TSE que não conseguiu preservar dados em ação de Flávio contra Lula (InfoMoney) https://www.infomoney.com.br/politica/meta-informa-ao-tse-que-nao-conseguiu-preservar-dados-em-acao-de-flavio-contra-lula/
+• CEO da Ferrari admite erro na cor do primeiro carro elétrico da marca, Luce: 'Erramos' (g1 &gt; Economia) https://g1.globo.com/carros/noticia/2026/12/08/ceo-da-ferrari-admite-erro-na-cor-do-primeiro-carro-eletrico-da-marca-luce-erramos.ghtml
+• Meta acaba com acordos de confidencialidade para projetos de data center (Folha de S.Paulo - Mercado - Principal) https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/meta-acaba-com-acordos-de-confidencialidade-para-projetos-de-data-center.shtml
+• Banco do Brasil (BBSA3): possível sucessor de Tarciana, Rossano Maranhão é visto como nome para ‘arrumar a casa’ (Money Times) https://www.moneytimes.com.br/bb-bbsa3-possivel-sucessor-de-tarciana-maranhao-e-visto-como-nome-para-arrumar-a-casa-ombro-a-ombro-com-pares-privados/
+• “Alguém errou feio”, diz Carlinhos Brown sobre suposta ação por marca de Mano Brown (InfoMoney) https://www.infomoney.com.br/brasil/alguem-errou-feio-diz-carlinhos-brown-sobre-suposta-acao-por-marca-de-mano-brown/
+• Brasil registra 320 casos de passageiros indisciplinados em voos desde setembro (g1 &gt; Economia) https://g1.globo.com/economia/noticia/2026/12/08/brasil-registra-320-casos-de-passageiros-indisciplinados-em-voos-desde-setembro.ghtml
+• Com direita dividida, oposição não tem reação a novo pacote fiscal (Folha de S.Paulo - Mercado - Principal) https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/com-direita-dividida-oposicao-nao-tem-reacao-a-novo-pacote-fiscal.shtml
+
+Rio de Janeiro e Brasil
+• Avião do governo dos EUA pousa na Rússia pela segunda vez em três dias (g1) https://g1.globo.com/mundo/noticia/2026/12/08/aviao-do-governo-dos-eua-pousa-na-russia-pela-segunda-vez-em-tres-dias.ghtml
+• Crianças de até 5 anos sofrem metade das intoxicações por corrosivos (Feed Últimas) https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/criancas-de-ate-5-anos-sofrem-metade-das-intoxicacoes-por-corrosivos
+• 'Pessoas felizes também traem, porque pessoas felizes querem mais', diz psicanalista autor de livro com 'apologia da traição' (BBC Brasil) https://www.bbc.com/portuguese/articles/c6kgd17xx0v2o?at_medium=RSS&amp;at_campaign=rss
+• Prédio é interditado após queda de parte da fachada no Centro de Juiz de Fora (g1) https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/08/predio-e-interditado-apos-queda-de-parte-da-fachada-no-centro-de-juiz-de-fora.ghtml
+• Projetos vão restaurar 500 hectares em terras indígenas no Cerrado (Feed Últimas) https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/projetos-vao-restaurar-500-hectares-em-terras-indigenas-no-cerrado
+• O avião de combate que pode ser o último modelo ainda pilotado por humanos (BBC Brasil) https://www.bbc.com/portuguese/articles/cm3wg2pllpzgo?at_medium=RSS&amp;at_campaign=rss
+• Família procura por motorista de aplicativo que desapareceu ao sair para trabalhar em Bauru (g1) https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/08/familia-procura-por-motorista-de-aplicativo-que-desapareceu-ao-sair-para-trabalhar-em-bauru.ghtml
+• Área coberta por água no Brasil encolhe 4,6% em outubro, aponta estudo (Feed Últimas) https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/pais-registra-superficie-da-agua-abaixo-da-media-em-dez-meses-de-2026
+• 'Cortar R$ 3 trilhões em dez anos': ajuste fiscal defendido pela Faria Lima prevê revisão de benefícios e mudanças em educação e saúde (BBC Brasil) https://www.bbc.com/portuguese/articles/cx30grqp6qm6o?at_medium=RSS&amp;at_campaign=rss
+• Iluminação de Natal da Praça da Liberdade tem funcionamento ampliado (g1) https://g1.globo.com/mg/minas-gerais/noticia/2026/12/08/iluminacao-de-natal-da-praca-da-liberdade-tem-funcionamento-ampliado.ghtml
+• Em Cuba, Padilha discute proposta de vacina contra o câncer (Feed Últimas) https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/em-cuba-padilha-discute-proposta-de-vacina-contra-o-cancer
+• O que significa a chegada da direita radical ao poder em um Estado alemão pela 1ª vez desde a 2ª Guerra (BBC Brasil) https://www.bbc.com/portuguese/articles/cqy4j2nmvppwo?at_medium=RSS&amp;at_campaign=rss
+• Mais longevo parlamentar do Brasil, Paulo Paim é homenageado em seu último mês de Congresso Nacional após 40 anos (g1) https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/08/parlamentar-paulo-paim-congresso-nacional-brasil.ghtml
+• Rio: homem que morreu tentando salvar menino em tiroteio é enterrado (Feed Últimas) https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/rio-homem-que-morreu-tentando-salvar-menino-em-tiroteio-e-enterrado
+• 'Emocionante': Nasa divulga primeiras imagens do Universo captadas por novo telescópio espacial (BBC Brasil) https://www.bbc.com/portuguese/articles/cmd71px5zyeeo?at_medium=RSS&amp;at_campaign=rss</description>
+      <pubDate>Tue, 08 Dec 2026 16:42:30 -0300</pubDate>
+      <guid isPermaLink="false">leo-20261208</guid>
+      <enclosure url="https://lvmasterrj.github.io/Mynews/leo/ep-2026-12-08.mp3" length="8666876" type="audio/mpeg" />
+      <itunes:duration>00:24:04</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Segunda-feira, 07/12/2026</title>
+      <description>Desenvolvimento web
+• Stream a Vercel Sandbox desktop to your browser or chat client (Vercel News) https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client
+• Let’s Create random() CSS Shapes (CSS-Tricks) https://css-tricks.com/random-css-shapes/
+• Workflow SDK adds durable rate limits (Vercel News) https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits
+
+Tecnologia e inteligência artificial
+• Cohere Transcribe 2: Open-Weight Speech Recognition (Hacker News: Front Page) https://cohere.com/blog/transcribe-2
+• Esta fonte para computador quer dificultar o trabalho da IA (Tecnoblog) https://tecnoblog.net/noticias/universidade-australiana-lanca-fonte-para-dificultar-raspagem-de-textos-por-ia/
+• YouTube enfim ganha app nativo no Android Auto para reproduzir vídeos (Canaltech) https://canaltech.com.br/apps/youtube-enfim-ganha-app-nativo-no-android-auto-para-reproduzir-videos/
+• Nvidia, Microsoft, and OpenAI team up to connect AI agents (The Verge) https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect
+• Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street (TechCrunch) https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/
+• Disruption with GitHub Actions (Hacker News: Front Page) https://www.githubstatus.com/incidents/53t083fsgv4t
+• Apple pode criar uma App Store para agentes de IA (Tecnoblog) https://tecnoblog.net/noticias/apple-pode-criar-uma-app-store-para-agentes-de-ia/
+• Chrome libera recurso de navegação autônoma com IA no plano mais barato Google AI Plus (Canaltech) https://canaltech.com.br/inteligencia-artificial/chrome-libera-recurso-de-navegacao-autonoma-com-ia-no-plano-mais-barato-google-ai-plus/
+• Xbox now lets you sign in with a Google or Apple account (The Verge) https://www.theverge.com/news/1051349/xbox-account-google-apple-support-sign-in
+• OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations (TechCrunch) https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/
+• Security Incident Follow-Up (Hacker News: Front Page) https://hex.pm/blog/security-incident-follow-up
+• Canva economiza uma nota ao alugar GPUs em vez de pagar por tokens (Tecnoblog) https://tecnoblog.net/noticias/canva-economiza-uma-nota-ao-alugar-gpus-em-vez-de-pagar-por-tokens/
+• Google Fotos libera retrospectiva de 2026 com selfies e viagens favoritas (Canaltech) https://canaltech.com.br/apps/google-fotos-libera-retrospectiva-de-2026-com-selfies-e-viagens-favoritas/
+• Amazon’s Echo Time is back down to its Black Friday price (The Verge) https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale
+• Suno wants to redefine what counts as AI-generated music with new label (TechCrunch) https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/
+
+Impressão 3D e Blender
+• SnowX to Launch SnowPod Desktop Metal 3D Printer on Kickstarter in 24 Hours, with $10,000 Live Launch Giveaway (3DPrint.com | Additive Manufacturing Business) https://3dprint.com/338201/snowx-to-launch-desktop-metal-3d-printer-on-kickstarter-december-8-with-10000-live-giveaway/
+• Customised Blender Workflow for Game Assets at Arrowhead (Blender) https://www.blender.org/user-stories/customised-blender-workflow-for-game-assets-at-arrowhead/
+• 3DPOD 324: Application Driven AM with Dan Woodford, CEO, Conflux Technology (3DPrint.com | Additive Manufacturing Business) https://3dprint.com/334725/3dpod-324-application-driven-am-with-dan-woodford-ceo-conflux-technology/
+• China is Doubling Down on Advanced Manufacturing Clusters Again (3DPrint.com | Additive Manufacturing Business) https://3dprint.com/338158/china-is-doubling-down-on-advanced-manufacturing-clusters-again/
+• One 3D Scanner to Rule them All: Bambu, Creality, Revopoint, 3DMAKERPRO, Elegoo and Shining (3DPrint.com | Additive Manufacturing Business) https://3dprint.com/338075/one-3d-scanner-to-rule-them-all-bambu-creality-revopoint-3dmakerpro-elegoo-and-shining/
+
+Economia e investimentos
+• Taxas do Tesouro apagam alívio do dia e sobem após anúncio de pacote fiscal (InfoMoney) https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-07122026/
+• Corte de emendas, freio nos gastos e aumento de impostos: entenda o novo pacote fiscal do governo (g1 &gt; Economia) https://g1.globo.com/economia/noticia/2026/12/07/entenda-o-novo-pacote-fiscal-do-governo.ghtml
+• Rodrigo Santoro se torna embaixador da RD Medicine (Folha de S.Paulo - Mercado - Principal) https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/rodrigo-santoro-se-torna-embaixador-da-rd-medicine.shtml
+• Ciclo do gado vira e frigoríficos devem sentir pressão sobre margens em 2027, diz BofA (Money Times) https://www.moneytimes.com.br/ciclo-do-gado-vira-e-frigorificos-devem-sentir-pressao-sobre-margens-em-2027-diz-bofa-pads/
+• Petróleo cai com sinais de negociações EUA-Irã após alívio de algumas sanções (InfoMoney) https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-07122026/
+• Governo apresenta novo pacote de ajuste fiscal para reduzir gastos públicos em R$ 100 bilhões (g1 &gt; Economia) https://g1.globo.com/politica/ao-vivo/ajuste-fiscal-anuncio-governo-nova-etapa.ghtml
+• Cobrança de IOF sobre títulos isentos pode encarecer crédito, mas reduzir competição com o Tesouro (Folha de S.Paulo - Mercado - Principal) https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/cobranca-de-iof-sobre-titulos-isentos-pode-encarecer-credito-para-empresas-dizem-analistas.shtml
+• Petróleo cai quase 2% com sinais de negociações entre EUA-Irã (Money Times) https://www.moneytimes.com.br/petroleo-7-12-26-lils/
+• Bitcoin sobe após cair à mínima desde 2024 com alívio sobre segurança cibernética (InfoMoney) https://www.infomoney.com.br/mercados/bitcoin-sobe-apos-cair-a-minima-desde-2024-com-alivio-sobre-seguranca-cibernetica/
+• Governo propõe programa permanente para combater fraudes previdenciárias e diz que vai manter bônus para servidores (g1 &gt; Economia) https://g1.globo.com/economia/noticia/2026/12/07/governo-propoe-programa-permanente-para-combater-fraudes-previdenciarias-e-diz-que-vai-manter-bonus-para-servidores.ghtml
+• Executiva do iFood integra conselho de novo fundo do BID (Folha de S.Paulo - Mercado - Principal) https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/executiva-do-ifood-integra-conselho-de-novo-fundo-do-bid.shtml
+• BBDC4, ITUB4, BBSA3, BPAC11: bancos aprofundam perdas com mais impostos pelo caminho; entenda (Money Times) https://www.moneytimes.com.br/bbdc4-itub4-bbsa3-bpac11-bancos-aprofundam-perdas-com-mais-impostos-pelo-caminho-entenda/
+• Dólar hoje cai a R$ 5,69, longe da mínima do dia, após anúncio de proposta fiscal (InfoMoney) https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-071222026/
+• Presidente de banco e fundadora da Kalshi: as duas brasileiras entre as mulheres mais poderosas do mundo em 2026 (g1 &gt; Economia) https://g1.globo.com/economia/noticia/2026/12/07/presidente-de-banco-e-fundadora-da-kalshi-as-duas-brasileiras-entre-as-mulheres-mais-poderosas-do-mundo-em-2026.ghtml
+• Construtoras de SP poderão alternar entre regime de horista e mensalista para 5x2 (Folha de S.Paulo - Mercado - Principal) https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/construtoras-de-sp-poderao-alternar-entre-regime-de-horista-e-mensalista-para-5x2.shtml
+
+Rio de Janeiro e Brasil
+• Banda 5ª Dimensão celebra 54 anos com show gratuito e gravação de audiovisual em Santarém (g1) https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/07/banda-5a-dimensao-celebra-54-anos-com-show-gratuito-e-gravacao-de-audiovisual-em-santarem.ghtml
+• Senado pode votar projeto do preço fixo do livro na quarta-feira (Feed Últimas) https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/senado-pode-votar-projeto-do-preco-fixo-do-livro-na-quarta-feira
+• Exagerou na bebida das festas de fim de ano? O que comer para ajudar a combater a ressaca (BBC Brasil) https://www.bbc.com/portuguese/articles/cvrlg128jd6jo?at_medium=RSS&amp;at_campaign=rss
+• Criança de 7 anos morre após ser atropelada por ônibus no interior do Maranhão (g1) https://g1.globo.com/ma/maranhao/noticia/2026/12/07/crianca-de-7-anos-morre-apos-ser-atropelada-por-onibus-no-interior-do-maranhao.ghtml
+• Pacote fiscal prevê aperto em limite de gastos e tributos a bancos (Feed Últimas) https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-preve-aperto-em-limite-de-gastos-e-tributos-bancos
+• Vale assistir ao novo 'Harry Potter'? Diretora explica as 3 maiores diferenças entre os filmes e a série de TV (BBC Brasil) https://www.bbc.com/portuguese/articles/cm879wr9n88wo?at_medium=RSS&amp;at_campaign=rss
+• Empresário encontrado nu com adolescente em motel no AM teria proposto 'retomar relacionamento' após absolvição no caso (g1) https://g1.globo.com/am/amazonas/noticia/2026/12/07/empresario-encontrado-nu-com-adolescente-em-motel-no-am-teria-proposto-retomar-relacionamento-apos-absolvicao-no-caso.ghtml
+• Cientistas mapeiam maior floresta marinha tropical do mundo no Brasil (Feed Últimas) https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/cientistas-mapeiam-maior-floresta-marinha-tropical-do-mundo-no-brasil
+• Por que a Tesla e a SpaceX, de Elon Musk, desistiram da maior fusão da história (BBC Brasil) https://www.bbc.com/portuguese/articles/ck8dvl5g3j7yo?at_medium=RSS&amp;at_campaign=rss
+• Mais de 338 mil consumidores pretendem comprar presentes de Natal em Cuiabá, aponta pesquisa (g1) https://g1.globo.com/mt/mato-grosso/noticia/2026/12/07/mais-de-338-mil-consumidores-pretendem-comprar-presentes-de-natal-em-cuiaba-aponta-pesquisa.ghtml
+• Porteiro respondeu a mais de 60 ações penais injustamente no Rio (Feed Últimas) https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/porteiro-respondeu-mais-de-60-acoes-penais-injustamente-no-rio
+• Indicados ao Globo de Ouro 2027: confira a lista completa dos concorrentes (BBC Brasil) https://www.bbc.com/portuguese/articles/cm62plg3p969o?at_medium=RSS&amp;at_campaign=rss
+• Paulo Dantas é indicado ao Tribunal de Contas de Alagoas um dia após deixar governo (g1) https://g1.globo.com/al/alagoas/noticia/2026/12/07/paulo-dantas-e-indicado-ao-tribunal-de-contas-de-alagoas-um-dia-apos-deixar-governo.ghtml
+• Cultura movimenta cadeias produtivas e gera riqueza, diz ministra (Feed Últimas) https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/cultura-movimenta-cadeias-produtivas-e-gera-riqueza-diz-ministra
+• 'Um limoncello envenenado matou minha filha. Dois anos depois, sigo lutando por justiça' (BBC Brasil) https://www.bbc.com/portuguese/articles/cqn708el1r0yo?at_medium=RSS&amp;at_campaign=rss</description>
+      <pubDate>Mon, 07 Dec 2026 17:58:22 -0300</pubDate>
+      <guid isPermaLink="false">leo-20261207</guid>
+      <enclosure url="https://lvmasterrj.github.io/Mynews/leo/ep-2026-12-07.mp3" length="10345052" type="audio/mpeg" />
+      <itunes:duration>00:28:44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Domingo, 06/12/2026</title>
+      <description>Desenvolvimento web
+• Elastic build machines can now select a 14 vCPU machine (Vercel News) https://vercel.com/changelog/elastic-build-machines-can-now-select-a-14-vcpu-machine
+
+Tecnologia e inteligência artificial
+• OpenAI's CFO reveals "$3B ad run rate" was annualized off ONE DAY (Hacker News: Front Page) https://twitter.com/ns123abc/status/2128911006709457268
+• Sua banda larga está lenta? Brasil terá velocímetro oficial (Tecnoblog) https://tecnoblog.net/noticias/sua-banda-larga-esta-lenta-brasil-tera-velocimetro-oficial/
+• O que é o Claude Design? Entenda o que a ferramenta pode fazer (Canaltech) https://canaltech.com.br/inteligencia-artificial/o-que-e-claude-design/
+• OpenAI and Anthropic found ‘weaknesses’ in internet cryptography (The Verge) https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography
+• OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’ (TechCrunch) https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/
+• LLM UI Smells and How to Avoid Them (Hacker News: Front Page) https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb
+• Apple pode voltar com o titânio nos iPhones (Tecnoblog) https://tecnoblog.net/noticias/apple-pode-voltar-com-o-titanio-nos-iphones/
+• Como transformar uma foto em vídeo usando IA? (Canaltech) https://canaltech.com.br/inteligencia-artificial/como-transformar-foto-em-video-usando-ia/
+• YouTube is demonetizing AI music (The Verge) https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music
+• Done obsessing over Spotify Wrapped? Meet the copycats (TechCrunch) https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/
+• I gave Claude a $100 drone and some instructions (Hacker News: Front Page) https://oleksgorpynich.com/blog/claude-drone
+• Galaxy S26 Plus cai para menos da metade do preço antes do Natal no Magalu (Tecnoblog) https://tecnoblog.net/achados/galaxy-s26-plus-cai-para-menos-da-metade-do-preco-antes-do-natal-no-magalu/
+• O que significam as siglas HX, HS, U e LP nas CPUs AMD para notebooks? (Canaltech) https://canaltech.com.br/hardware/o-que-significam-siglas-hx-hs-u-e-lp-cpus-amd-notebooks/
+• Framework’s Laptop 12 is still flawed but it’s more fun with Linux (The Verge) https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review
+• YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts (TechCrunch) https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/
+
+Impressão 3D e Blender
+• COBRA Golf Releases Driver with a 3D Printed Titanium Face (3DPrint.com | Additive Manufacturing Business) https://3dprint.com/338070/cobra-golf-releases-driver-with-a-3d-printed-titanium-face/
+• Stop Motion and Modern 3D Printing (3d printing – Hackaday) https://hackaday.com/2026/12/06/stop-motion-and-modern-3d-printing/
+
+Economia e investimentos
+• Grêmio x Palmeiras: Onde assistir à final da Copa do Brasil? (InfoMoney) https://www.infomoney.com.br/esportes/gremio-palmeiras-copa-brasil-onde-assistir-final/
+• Mega-Sena 3095: aposta simples do Ceará leva quase R$ 130 milhões; confira os números sorteados (g1 &gt; Economia) https://g1.globo.com/loterias/mega-sena/noticia/2026/12/06/mega-sena-3095-confira-os-numeros-sorteados.ghtml
+• Pejotização de renda alta pode custar até R$ 200 bi ao ano em impostos, FGTS e Previdência, diz estudo (Folha de S.Paulo - Mercado - Principal) https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/pejotizacao-de-renda-alta-pode-custar-ate-r-200-bi-ao-ano-em-impostos-fgts-e-previdencia-diz-estudo.shtml
+• Bitcoin (BTC) tenta recuperar as perdas recentes e sobe 7%; veja o que mexe com as criptomoedas hoje (6) (Money Times) https://www.moneytimes.com.br/bitcoin-btc-tenta-recuperar-as-perdas-recentes-e-sobe-7-veja-o-que-mexe-com-as-criptomoedas-hoje-5-lils/
+• Quina acumula e prêmio vai a R$ 5,2 milhões; 39 apostas levam mais de R$ 10 mil cada (InfoMoney) https://www.infomoney.com.br/consumo/quina-acumula-premio-52-milhoes-rateio-concurso-7179/
+• Bonsai: aposentado de São José do Rio Preto cultiva 150 árvores em miniatura (g1 &gt; Economia) https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/06/bonsai-aposentado-de-sao-jose-do-rio-preto-cultiva-150-arvores-em-miniatura.ghtml
+• Vorcaro gravou podcast, revisou edição e vetou publicação, diz UOL (Folha de S.Paulo - Mercado - Principal) https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/vorcaro-gravou-podcast-revisou-edicao-e-vetou-publicacao-diz-uol.shtml
+• A última Super Quarta do ano chegou: Copom, Fed e IPCA dominam a agenda da semana (Money Times) https://www.moneytimes.com.br/a-ultima-superquarta-do-ano-chegou-copom-fed-e-ipca-dominam-a-agenda-da-semana-jcav/
+• Lotofácil: aposta de Vila Velha acerta 15 dezenas e leva sozinha quase R$ 1,9 milhão (InfoMoney) https://www.infomoney.com.br/consumo/lotofacil-aposta-espirito-santo-premio-19-milhao/
+• Produtores de pêssego em Itatiba mantêm qualidade da safra mesmo com excesso de chuvas (g1 &gt; Economia) https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/06/produtores-de-pessego-em-itatiba-mantem-qualidade-da-safra-mesmo-com-excesso-de-chuvas.ghtml
+• Wall Street se prepara para virar a noite com negociações de ações (Folha de S.Paulo - Mercado - Principal) https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/wall-street-se-prepara-para-virar-a-noite-com-negociacoes-de-acoes.shtml
+• STF forma maioria para validar Lei da Dosimetria e abre caminho para reduzir pena de Jair Bolsonaro (Money Times) https://www.moneytimes.com.br/stf-forma-maioria-para-validar-lei-da-dosimetria-e-abre-caminho-para-reduzir-pena-de-jair-bolsonaro/
+• Mega-Sena: aposta leva sozinha R$ 128 milhões com seis dezenas e uma Teimosinha (InfoMoney) https://www.infomoney.com.br/consumo/mega-sena-aposta-teimosinha-premio-128-milhoes/
+• Ficar ou voltar? Como a crise no Paraguai afeta os planos dos brasileiros que vivem no país (g1 &gt; Economia) https://g1.globo.com/economia/noticia/2026/12/06/ficar-ou-voltar-como-a-crise-no-paraguai-afeta-os-planos-dos-brasileiros-que-vivem-no-pais.ghtml
+• Culpa da conta de luz alta é do sistema que privilegia energia cara, diz relator de PL do leilão das baterias (Folha de S.Paulo - Mercado - Principal) https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/culpa-da-conta-de-luz-alta-e-do-sistema-que-privilegia-energia-cara-diz-relator-de-pl-do-leilao-das-baterias.shtml
+
+Rio de Janeiro e Brasil
+• Promotor acusado de cobrar R$ 3 milhões para arquivar investigação é afastado do cargo por cinco anos e tem salário reduzido pela metade (g1) https://g1.globo.com/pi/piaui/noticia/2026/12/06/promotor-mauricio-verdejo-afastado-salario.ghtml
+• Aposta do Ceará leva prêmio da Mega-Sena; veja dezenas sorteadas (Feed Últimas) https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/aposta-do-ceara-leva-premio-da-mega-sena-veja-dezenas-sorteadas
+• IA ajudou a solucionar 'grande mistério da matemática', mas quem fica com prêmio de US$ 1 milhão? (BBC Brasil) https://www.bbc.com/portuguese/articles/cq20xk5gjmg7o?at_medium=RSS&amp;at_campaign=rss
+• Personal trainer e lutador de jiu-jitsu é morto a tiros em Niterói (g1) https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/06/personal-trainer-e-lutador-de-jiu-jitsu-e-morto-a-tiros-em-niteroi.ghtml
+• Sete municípios têm eleições suplementares neste domingo (Feed Últimas) https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/sete-municipios-tem-eleicoes-suplementares-neste-domingo
+• Por que filho de Jango apoia tese de que ex-presidente foi envenenado, 50 anos após sua morte (BBC Brasil) https://www.bbc.com/portuguese/articles/cm3wgl6zj2pvo?at_medium=RSS&amp;at_campaign=rss
+• VÍDEOS: Estação Agrícola deste domingo, 6 de dezembro (g1) https://g1.globo.com/se/sergipe/edicao/2026/12/06/videos-estacao-agricola-deste-domingo-6-de-dezembro.ghtml
+• Grêmio x Palmeiras: Rádio Nacional transmite final da Copa do Brasil (Feed Últimas) https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/gremio-x-palmeiras-radio-nacional-transmite-final-da-copa-do-brasil
+• Como a China mantém sua influência na América Latina em plena disputa geopolítica com os EUA (BBC Brasil) https://www.bbc.com/portuguese/articles/c6rrgqner9zpo?at_medium=RSS&amp;at_campaign=rss
+• Trepadeiras transformam muros e quintais; veja como escolher e cuidar das plantas (g1) https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/06/trepadeiras-transformam-muros-e-quintais-veja-como-escolher-e-cuidar-das-plantas.ghtml
+• Estudantes usam tecnologia para enfrentar problemas locais (Feed Últimas) https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/estudantes-usam-tecnologia-para-enfrentar-problemas-locais
+• O que está por trás da ascensão de churrascarias na Coreia do Norte? (BBC Brasil) https://www.bbc.com/portuguese/articles/cwx2e4kk2re6o?at_medium=RSS&amp;at_campaign=rss
+• Mulher trans esfaqueia maqueiro durante tentativa de roubo e é presa em Boa Vista (g1) https://g1.globo.com/rr/roraima/noticia/2026/12/06/mulher-trans-esfaqueia-maqueiro-durante-tentativa-de-roubo-e-e-presa-em-boa-vista.ghtml
+• Pesquisadores propõem instituto de pesquisa sobre a população negra (Feed Últimas) https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/pesquisadores-propoem-instituto-de-pesquisa-sobre-populacao-negra
+• Forças Armadas dos EUA executam ex-major por fuzilamento, o primeiro desde 1945 (BBC Brasil) https://www.bbc.com/portuguese/articles/c61748x47nkeo?at_medium=RSS&amp;at_campaign=rss</description>
+      <pubDate>Sun, 06 Dec 2026 13:32:13 -0300</pubDate>
+      <guid isPermaLink="false">leo-20261206</guid>
+      <enclosure url="https://lvmasterrj.github.io/Mynews/leo/ep-2026-12-06.mp3" length="9248492" type="audio/mpeg" />
+      <itunes:duration>00:25:41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Sábado, 05/12/2026</title>
+      <description>Desenvolvimento web
+• Vercel Drives now supports named snapshots (Vercel News) https://vercel.com/changelog/vercel-drives-now-supports-named-snapshots
+• Amazon Ergo 1.0 is now available in Token Pass (Vercel News) https://vercel.com/changelog/amazon-ergo-1-0-is-now-available-in-token-pass
+• Tinsel Alpha is now available in stealth for free on AI Gateway (Vercel News) https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway
+• Vercel Sandbox now supports Arm® (Vercel News) https://vercel.com/changelog/vercel-sandbox-now-supports-arm
+• Vercel Connect adds Jira webhook events (Vercel News) https://vercel.com/changelog/vercel-connect-adds-jira-webhook-events
+
+Tecnologia e inteligência artificial
+• Claude refuses to share information on Dario Amodei's wife (Hacker News: Front Page) https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/
+• Como usar o celular Android ou iPhone como webcam no PC (Tecnoblog) https://tecnoblog.net/responde/como-usar-o-celular-como-webcam-no-computador/
+• Motorola Qira AI vs Moto AI: o que muda com a nova IA dos celulares (Canaltech) https://canaltech.com.br/apps/motorola-qira-ai-vs-moto-ai-o-que-muda-ia-celular/
+• Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google (The Verge) https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview
+• OpenAI’s annualized revenue reportedly hovers at $50B (TechCrunch) https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/
+• OpenAI mcpfs: MCP Filesystem Tools (Hacker News: Front Page) https://github.com/openai/mcpfs
+• Chega pro Natal: TV LG QNED de 75″ baixa 40% com cupom no Magalu (Tecnoblog) https://tecnoblog.net/achados/chega-pro-natal-tv-lg-qned-de-75-baixa-41-com-cupom-no-magalu/
+• AMD FSR vs NVIDIA DLSS: entenda como a geração de quadros multiplica o FPS nos jogos (Canaltech) https://canaltech.com.br/hardware/amd-fsr-vs-nvidia-dlss-como-geracao-de-quadros-multiplica-fps-nos-jogos/
+• Hallmark’s PlayStation ornament is a great console replica for just $20 (The Verge) https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale
+• OpenAI is restricting its independent evaluators, Apollo Research exec says (TechCrunch) https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/
+• Google Play Integrity locks out alternative operating systems (Hacker News: Front Page) https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems
+• Galaxy Fit 3 custa menos de R$ 180 na Amazon e chega antes do Natal (Tecnoblog) https://tecnoblog.net/achados/galaxy-fit-3-custa-menos-de-r-180-na-amazon-e-chega-antes-do-natal/
+• Vai viajar no fim de ano? 7 achadinhos que vão facilitar muito sua vida (Canaltech) https://canaltech.com.br/produtos/vai-viajar-no-fim-de-ano-7-achadinhos-que-vao-facilitar-muito-sua-vida/
+• How to train your robot, with Odyssey CEO Oliver Cameron (The Verge) https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation
+• Pebble’s $75 ring puts AI agents at your fingertips (TechCrunch) https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/
+
+Impressão 3D e Blender
+• 3D Printing News Briefs December 5, 2026: Footwear, Lithophanes, Mobility, Robots, &amp; More (3DPrint.com | Additive Manufacturing Business) https://3dprint.com/338007/3d-printing-news-briefs-12-5-2026/
+
+Economia e investimentos
+• “Volto à tarde para levar meu galego para casa”, diz Michelle sobre alta de Bolsonaro (InfoMoney) https://www.infomoney.com.br/politica/bolsonaro-alta-hospitalar-michelle/
+• Binance anuncia programa de US$ 10 milhões para proteger criptomoedas de ameaças da IA (g1 &gt; Economia) https://g1.globo.com/economia/noticia/2026/12/05/binance-anuncia-programa-de-us-10-milhoes-para-proteger-criptomoedas-de-ameacas-da-ia.ghtml
+• Bitcoin despenca abaixo de US$ 42 mil em meio a temor de que IA possa comprometer sua segurança (Folha de S.Paulo - Mercado - Principal) https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/bitcoin-despenca-abaixo-de-us-42-mil-em-meio-a-temor-de-que-ia-possa-comprometer-sua-seguranca.shtml
+• Slopaganda e o fim da boa publicidade (Money Times) https://www.moneytimes.com.br/slopaganda-e-o-fim-da-boa-publicidade/
+• Babás, cuidadoras e domésticas: o que muda na rotina das famílias com a escala 5×2 (InfoMoney) https://www.infomoney.com.br/brasil/escala-5x2-domesticas-o-que-muda-para-patroes/
+• Um banqueiro na Fazenda: como Trabuco pode ajudar o governo a reduzir o endividamento? (g1 &gt; Economia) https://g1.globo.com/economia/noticia/2026/12/05/um-banqueiro-na-fazenda-como-trabuco-pode-ajudar-o-governo-a-reduzir-o-endividamento.ghtml
+• Pai de Elon Musk, Errol, é hospitalizado em Roma após suspeita de mini-AVC (Folha de S.Paulo - Mercado - Principal) https://redir.folha.com.br/redir/online/mercado/rss091/*https://aovivo.folha.uol.com.br/mercado/2026/12/01/6570-dolar-empresas-e-bolsas-acompanhe-ao-vivo-o-mercado.shtml#post468094
+• Justiça mantém bloqueio de bens de ex-presidente e ex-diretores do BRB (Money Times) https://www.moneytimes.com.br/justica-mantem-bloqueio-de-bens-de-ex-presidente-e-ex-diretores-do-brb-rens/
+• Irã afirma estar preparado para guerra e paz e cobra novo acordo regional (InfoMoney) https://www.infomoney.com.br/mundo/ira-acordo-encerrar-guerra-eua-pacto-regional/
+• 'Bombons' nos galhos? Conheça a técnica milenar usada para clonar pés de lichia; VÍDEO (g1 &gt; Economia) https://g1.globo.com/economia/agronegocios/globo-rural/noticia/2026/12/05/bombons-nos-galhos-conheca-a-tecnica-milenar-usada-para-clonar-pes-de-lichia-video.ghtml
+• 'Minecraft' lidera produtos mais buscados no Google no Brasil em 2026; veja lista (Folha de S.Paulo - Mercado - Principal) https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/minecraft-lidera-produtos-mais-buscados-no-google-no-brasil-em-2026-veja-lista.shtml
+• Choques de preços em série devem levar inflação a pico em quatro anos (Money Times) https://www.moneytimes.com.br/choques-de-precos-em-serie-devem-levar-inflacao-a-pico-em-quatro-anos-rens/
+• Palmeiras muda patrocínio máster e pode receber R$ 120 milhões por temporada (InfoMoney) https://www.infomoney.com.br/esportes/palmeiras-novo-patrocinador-pierre-finance-sportingbet/
+• Quer investir como Warren Buffett? 4 livros e 1 leitura de graça explicam o método dele (g1 &gt; Economia) https://g1.globo.com/guia/guia-de-compras/lazer/livros/quer-investir-como-warren-buffett-4-livros-e-1-leitura-de-graca-explicam-o-metodo-dele.ghtml
+• Empresas resistem a abandonar papelada no comércio internacional (Folha de S.Paulo - Mercado - Principal) https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/empresas-resistem-a-abandonar-papelada-no-comercio-internacional.shtml
+
+Rio de Janeiro e Brasil
+• Aprenda a fazer um pavê cremoso de panetone (g1) https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/05/aprenda-a-fazer-um-pave-cremoso-de-panetone.ghtml
+• Edital oferece bolsas de até R$ 14 mil para pesquisadores da Caatinga (Feed Últimas) https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/edital-oferece-bolsas-de-ate-r-14-mil-para-pesquisadores-da-caatinga
+• Cofundador do Skype e investidor da Anthropic alerta para risco de extinção pela IA (BBC Brasil) https://www.bbc.com/portuguese/articles/cqevr7z7wpdmo?at_medium=RSS&amp;at_campaign=rss
+• Árvore de grande porte cai sobre carro e bloqueia avenida em Campinas (g1) https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/05/arvore-grande-porte-cai-carro-bloqueia-avenida-campinas.ghtml
+• Seguindo relator, Nunes Marques vota a favor da Lei da Dosimetria (Feed Últimas) https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/seguindo-relator-nunes-marques-vota-favor-da-lei-da-dosimetria
+• Como a Nvidia virou uma máquina de fazer dinheiro avaliada em trilhões de dólares (BBC Brasil) https://www.bbc.com/portuguese/articles/cmlywdjn8j5wo?at_medium=RSS&amp;at_campaign=rss
+• Polícia Civil investiga dentista suspeito de importunar sexualmente estagiária em hospital de Arapiraca (g1) https://g1.globo.com/al/alagoas/noticia/2026/12/05/policia-civil-investiga-dentista-suspeito-de-importunar-sexualmente-estagiaria-em-hospital-de-arapiraca.ghtml
+• MPSP estabelece recomendações ambientais para data centers até janeiro (Feed Últimas) https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/mpsp-estabelece-recomendacoes-ambientais-para-data-centers-ate-janeiro
+• Quem é Nidal Hasan, ex-major que deve ser o 1º militar fuzilado pelas Forças Armadas dos EUA desde 1945 (BBC Brasil) https://www.bbc.com/portuguese/articles/ck8795e395jzo?at_medium=RSS&amp;at_campaign=rss
+• Mulher que sobreviveu a incêndio no DF diz que namorado provocou fogo de propósito (g1) https://g1.globo.com/df/distrito-federal/noticia/2026/12/05/mulher-sobreviveu-incendio-df-diz-que-namorado-provocou-fogo.ghtml
+• Políticas integradas são fundamentais para formar gestores escolares (Feed Últimas) https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/politicas-integradas-sao-fundamentais-para-formar-gestores-escolares
+• Brasil precisa de um Ministério do Idoso ou do Cuidado? Como governo Lula deve enfrentar o desafio do envelhecimento (BBC Brasil) https://www.bbc.com/portuguese/articles/c84gnv3ww3zzo?at_medium=RSS&amp;at_campaign=rss
+• Greve de ônibus: Justiça determina circulação de 70% da frota nos horários de pico durante paralisação dos rodoviários no ES (g1) https://g1.globo.com/es/espirito-santo/noticia/2026/12/05/greve-de-onibus-justica-determina-circulacao-de-70percent-da-frota-nos-horarios-de-pico-durante-paralisacao-dos-rodoviarios-no-es.ghtml
+• Responsáveis por contratos de decoração de Natal em SP são afastados (Feed Últimas) https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/responsaveis-por-contratos-de-decoracao-de-natal-em-sp-sao-afastados
+• China tenta proibir que pessoas se apaixonem por robôs (BBC Brasil) https://www.bbc.com/portuguese/articles/c6kgdn0jnqjpo?at_medium=RSS&amp;at_campaign=rss</description>
+      <pubDate>Sat, 05 Dec 2026 13:30:33 -0300</pubDate>
+      <guid isPermaLink="false">leo-20261205</guid>
+      <enclosure url="https://lvmasterrj.github.io/Mynews/leo/ep-2026-12-05.mp3" length="10100540" type="audio/mpeg" />
+      <itunes:duration>00:28:03</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
