@@ -2,8 +2,11 @@ name: Podcast diário
 
 on:
   schedule:
-    # 04:30 em Brasília (07:30 UTC). O GitHub pode atrasar alguns minutos.
-    - cron: "30 7 * * *"
+    # Alvo: episódio pronto de madrugada. O GitHub costuma atrasar muito os agendamentos (aqui chegaram a
+    # atrasar 9 a 17 horas), então há dois disparos em minutos "vagos", longe de hora cheia e meia hora.
+    # Se o primeiro já gerou o episódio do dia, o segundo só confere e não repete nada.
+    - cron: "11 6 * * *"      # 03:11 em Brasília
+    - cron: "41 8 * * *"      # 05:41 em Brasília
   workflow_dispatch:            # botão "Run workflow" para gerar na hora
     inputs:
       perfil:
