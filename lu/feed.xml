@@ -1,0 +1,622 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Resumo da Manhã</title>
+    <link>https://lvmasterrj.github.io/Mynews/lu/</link>
+    <description>Resumo diário de notícias feito por IA para Lu.</description>
+    <language>pt-br</language>
+    <atom:link href="https://lvmasterrj.github.io/Mynews/lu/feed.xml" rel="self" type="application/rss+xml" />
+    <itunes:author>Podcast diário</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:category text="News" />
+    <item>
+      <title>Sexta-feira, 25/12/2026</title>
+      <description>Política
+• Criação de bancada cristã na Câmara pode mudar propósito de instrumento criado para ampliar representação de minorias (g1 &gt; Política) https://g1.globo.com/politica/noticia/2026/12/25/criacao-de-bancada-crista-na-camara-pode-mudar-proposito-de-instrumento-criado-para-ampliar-representacao-de-minorias.ghtml
+• Lula anuncia Rui Costa no Ministério de Minas e Energia (Feed Editoria) https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-rui-costa-no-ministerio-de-minas-e-energia
+• PGR não quer Mendonça à frente do caso Master e faz apelo a Fachin (Folha de S.Paulo - Poder - Principal) https://www1.folha.uol.com.br/poder/2026/12/pgr-pede-que-fachin-assuma-caso-master-ou-que-novo-sorteio-seja-feito.shtml
+• Humorista Marcelo Madureira ironiza festa de 71 anos de Gilmar Mendes (Poder360) https://www.poder360.com.br/poder-gente/humorista-marcelo-madureira-ironiza-festa-de-71-anos-de-gilmar-mendes/
+• Fachin reconhece crise entre ministros, mas nega blindagem do Supremo (República) https://www.gazetadopovo.com.br/republica/fachin-reconhece-crise-ministros-nega-blindagem-supremo/
+• Trump diz que decidirá nas “próximas duas semanas” sobre ação militar em Cuba (CartaCapital) https://www.cartacapital.com.br/mundo/trump-diz-que-decidira-nas-proximas-duas-semanas-sobre-acao-militar-em-cuba/
+• Celina Leão prevê redução de R$ 20 bilhões no valor do BRB (Revista Oeste) https://revistaoeste.com/politica/celina-leao-preve-reducao-de-r-20-bilhoes-no-valor-do-brb/
+• Arqueólogos encontram mosaico de 2.400 anos na escola onde Aristóteles ensinou Alexandre, o Grande (Brasil Paralelo — Notícias) https://www.brasilparalelo.com.br/noticias/arqueologos-encontram-obra-na-escola-onde-aristoteles-ensinou-alexandre-o-grande
+• Comissão aprova criação de sistema nacional para mapear violência contra mulheres com deficiência (Câmara notícias - Câmara dos Deputados) https://www.camara.leg.br/noticias/1332465-comissao-aprova-criacao-de-sistema-nacional-para-mapear-violencia-contra-mulheres-com-deficiencia
+• TJDFT receberá R$ 2,22 milhões para pagamento de magistrados aposentados (Senado Federal) https://www12.senado.leg.br/noticias/materias/2026/12/23/tjdft-recebera-r-2-22-milhoes-para-pagamento-de-magistrados-aposentados
+• Gonet pede que Fachin reassuma caso Master no STF ou faça novo sorteio para tirar Mendonça da relatoria (g1 &gt; Política) https://g1.globo.com/politica/noticia/2026/12/24/gonet-pede-que-caso-master-volte-para-comando-de-fachin.ghtml
+• Planalto afirma que segurança para a posse de Lula está garantida (Feed Editoria) https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/planalto-afirma-que-seguranca-para-a-posse-de-lula-esta-garantida
+• Moraes reduz pena de condenado que fez live da sua cadeira no STF nos ataques de 8 de Janeiro (Folha de S.Paulo - Poder - Principal) https://www1.folha.uol.com.br/poder/2026/12/moraes-reduz-pena-de-condenado-que-fez-live-da-sua-cadeira-no-stf-nos-ataqus-de-8-de-janeiro.shtml
+• Reabertura de Ormuz depende de os EUA encerrarem guerra, diz Irã (Poder360) https://www.poder360.com.br/poder-internacional/reabertura-de-ormuz-depende-de-os-eua-encerrarem-guerra-diz-ira/
+• Moraes reduz pena de mais 57 condenados pelos atos de 8/1 (República) https://www.gazetadopovo.com.br/republica/moraes-reduz-pena-mais-57-condenados-atos-8-1/
+
+Mundo
+• Cessar-fogo entre Ucrânia e Rússia começa e Trump diz: 'Espero que honrem' (g1 &gt; Mundo) https://g1.globo.com/mundo/noticia/2026/12/23/cessar-fogo-ucrania-russia-comeca-trump.ghtml
+• Forças da Rússia e da Otan vivem tensão crescente na frente nórdica (Folha de S.Paulo - Mundo - Principal) https://www1.folha.uol.com.br/mundo/2026/12/forcas-da-russia-e-da-otan-vivem-tensao-crescente-na-frente-nordica.shtml
+• Governo brasileiro repudia declarações dos EUA contra Cuba (Feed Editoria) https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/governo-brasileiro-repudia-declaracoes-dos-eua-contra-cuba
+• China e Estados Unidos prorrogam trégua em guerra comercial (Deutsche Welle: DW-WORLD.DE - Alemanha) https://www.dw.com/pt-br/china-e-estados-unidos-prorrogam-trégua-em-guerra-comercial/a-80292961?maca=bra-rss-br-all-1030-rdf
+• Guarda Revolucionária ameaça paralisar petróleo e gás do Oriente Médio se o Irã for atacado de novo (Mundo) https://www.gazetadopovo.com.br/mundo/guarda-revolucionaria-ameaca-paralisar-petroleo-e-gas-do-oriente-medio-se-o-ira-for-atacado-de-novo/
+• Tempestade de Natal castiga os EUA com enchentes, apagões e caos aéreo (Revista Oeste) https://revistaoeste.com/mundo/tempestade-de-natal-castiga-os-eua-com-enchentes-apagoes-e-caos-aereo/
+• Por que as tensões entre EUA e Cuba estão crescendo agora? (BBC Brasil) https://www.bbc.com/portuguese/articles/cwdrrjvp5j4xo?at_medium=RSS&amp;at_campaign=rss
+• Rússia e Ucrânia trocam acusações de violação do cessar-fogo de Natal; ataques deixam mortos e feridos (g1 &gt; Mundo) https://g1.globo.com/mundo/noticia/2026/12/25/russia-e-ucrania-trocam-acusacoes-de-violacao-do-cessar-fogo-de-natal-ataques-deixam-mortos-e-feridos.ghtml
+• Conquista de maior impacto de Trump pode estar em nova ordem judicial nos EUA (Folha de S.Paulo - Mundo - Principal) https://www1.folha.uol.com.br/mundo/2026/12/conquista-de-maior-impacto-de-trump-pode-estar-em-nova-ordem-judicial-nos-eua.shtml
+• Trégua de Natal pode abrir caminho para o fim da guerra na Ucrânia? (Deutsche Welle: DW-WORLD.DE - Alemanha) https://www.dw.com/pt-br/trégua-de-natal-pode-abrir-caminho-para-o-fim-da-guerra-na-ucrânia/a-80287652?maca=bra-rss-br-all-1030-rdf
+• China pede que EUA cessem ameaças militares contra Cuba e promete apoio à ilha (Mundo) https://www.gazetadopovo.com.br/mundo/china-pede-que-eua-cessem-ameacas-militares-contra-cuba-e-promete-apoio-a-ilha/
+• Cravo-da-índia: conheça os benefícios da especiaria para a saúde e os cuidados no consumo (Revista Oeste) https://revistaoeste.com/agronegocio/cravo-da-india-conheca-os-beneficios-da-especiaria-para-a-saude-e-os-cuidados-no-consumo/
+• 'Divórcio do século' na Coreia do Sul chega ao fim com acordo de US$ 700 milhões (BBC Brasil) https://www.bbc.com/portuguese/articles/c63rrx17jy43o?at_medium=RSS&amp;at_campaign=rss
+• Rússia e Ucrânia iniciam trégua de Natal após onda de ataques (g1 &gt; Mundo) https://g1.globo.com/jornal-nacional/noticia/2026/12/24/russia-e-ucrania-iniciam-tregua-de-natal-apos-onda-de-ataques.ghtml
+• Papa reza para que a "paz do Natal" se espalhe pelo mundo (Deutsche Welle: DW-WORLD.DE - Alemanha) https://www.dw.com/pt-br/papa-reza-para-que-a-paz-do-natal-se-espalhe-pelo-mundo/a-80293607?maca=bra-rss-br-all-1030-rdf
+
+Licitações e compras públicas
+• Improbidade administrativa culposa de advogado por parecer jurídico (Consultor Jurídico) https://conjur.com.br/2026-dez-25/improbidade-administrativa-culposa-de-advogado-por-parecer-juridico/
+• Plataforma P-79 atinge topo de produção diária de 180 mil barris (Feed Últimas) https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plataforma-p-79-atinge-topo-de-producao-180-mil-barris
+
+Mercado farmacêutico
+• Anvisa manda recolher alvejante, esmaltes e finalizador de cabelo (Feed Editoria) https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-manda-recolher-alvejante-esmaltes-e-finalizador-de-cabelo
+• Natal sem apetite: como canetas emagrecedoras mudaram as ceias de fim de ano (Folha de S.Paulo - Equilíbrio e Saúde - Principal) https://www1.folha.uol.com.br/equilibrioesaude/2026/12/natal-sem-apetite-como-canetas-emagrecedoras-mudaram-as-ceias-de-fim-de-ano.shtml
+
+Rio de Janeiro e Brasil
+• Duas casas desabam na Zona Norte de SP e bombeiros resgatam pai e filho dos escombros com vida (g1) https://g1.globo.com/sp/sao-paulo/noticia/2026/12/25/duas-casas-desabam-na-zona-norte-de-sp-e-bombeiros-resgatam-pai-e-filho-dos-escombros-com-vida.ghtml
+• Em pronunciamento, Lula celebra fim da escala 6x1 e das bets (Feed Últimas) https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-fim-das-bets
+• Motocicleta pega fogo após batida com carro em Três Rios (g1) https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/25/motocicleta-pega-fogo-apos-batida-com-carro-em-tres-rios.ghtml
+• Voos cancelados causam impacto no Aeroporto Internacional de Guarulhos (Feed Últimas) https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/voos-cancelados-causam-impacto-no-aeroporto-internacional-de-guarulhos
+• Lei que define gastos de Palmas para 2027 prevê obras e dois concursos públicos; confira (g1) https://g1.globo.com/to/tocantins/noticia/2026/12/25/lei-que-define-gastos-de-palmas-para-2027-preve-obras-e-dois-concursos-publicos-confira.ghtml
+• Cidade de São Paulo registra a maior temperatura do ano: 36,9ᵒC (Feed Últimas) https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/cidade-de-sao-paulo-registra-maior-temperatura-do-ano-369c
+• Ônibus e carro pegam fogo na madrugada de Natal em Martinópolis; chamas atingem fiação elétrica (g1) https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/25/onibus-e-carro-pegam-fogo-na-madrugada-de-natal-em-martinopolis-chamas-atingem-fiacao-eletrica.ghtml
+• Europeus encaram banho gelado em mergulho tradicional de Natal; VEJA (g1) https://g1.globo.com/mundo/noticia/2026/12/25/europeus-encaram-banho-gelado-em-mergulho-tradicional-de-natal-veja.ghtml
+• Governo divulga datas de pagamento do Bolsa Família 2027; confira (Feed Últimas) https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-divulga-datas-de-pagamento-do-bolsa-familia-2027-veja-datas
+
+Entretenimento
+• Por que a série de 'Harry Potter' pode superar os filmes e até os livros — mas ainda frustrar alguns fãs (g1 &gt; Pop &amp; Arte) https://g1.globo.com/pop-arte/noticia/2026/12/25/por-que-a-serie-de-harry-potter-pode-superar-os-filmes-e-ate-os-livros-mas-ainda-frustrar-alguns-fas.ghtml
+• Com 'GTA 6' e novo 'Zelda', games se dividiram entre o passado e o futuro em 2026 (Folha de S.Paulo - Ilustrada - Principal) https://www1.folha.uol.com.br/ilustrada/2026/12/com-gta-6-e-novo-zelda-games-se-dividiram-entre-o-passado-e-o-futuro-em-2026.shtml
+• GTA 6 tem um easter egg de Stranger Things e os fãs podem até descobrir o esconderijo de Max (IGN Brasil) https://br.ign.com/grand-theft-auto-vi/158756/gta-6-tem-um-easter-egg-de-stranger-things-e-os-fas-podem-ate-descobrir-o-esconderijo-de-max
+• Entre nostalgia dos filmes e boicote a J.K. Rowling, série 'Harry Potter' deixa boa primeira impressão (g1 &gt; Pop &amp; Arte) https://g1.globo.com/pop-arte/cinema/noticia/2026/12/25/entre-nostalgia-dos-filmes-e-boicote-a-jk-rowling-serie-harry-potter-deixa-boa-primeira-impressao.ghtml
+• 'Adultos' ressuscita sitcom para geração Z e cativa público maior (Folha de S.Paulo - Ilustrada - Principal) https://www1.folha.uol.com.br/colunas/lucianacoelho/2026/12/adultos-ressuscita-sitcom-para-geracao-z-e-cativa-publico-maior.shtml
+• Este jogo no estilo GTA merece uma segunda chance: uma retrospectiva de uma joia cult de 2009 ambientada na França (IGN Brasil) https://br.ign.com/the-saboteur/158765/este-jogo-no-estilo-gta-merece-uma-segunda-chance-uma-retrospectiva-de-uma-joia-cult-de-2009-ambient
+• O Natal de Simone (g1 &gt; Pop &amp; Arte) https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/25/o-natal-de-simone.ghtml
+• 'A Terra do Meu Pai', que mira o Oscar: o que ver na TV e streaming nesta sexta-feira (Folha de S.Paulo - Ilustrada - Principal) https://www1.folha.uol.com.br/ilustrada/2026/12/fatherland-filme-que-mira-o-oscar-o-que-ver-na-tv-e-streaming-nesta-sexta.shtml
+• Shinji Mikami, criador de Resident Evil, gostou tanto de GTA 3 que "suplicou" à Capcom para localizar no Japão — e de quebra ajudou a moldar a indústria de games no país (IGN Brasil) https://br.ign.com/grand-theft-auto-iii-iphone/158698/shinji-mikami-criador-de-resident-evil-gostou-tanto-de-gta-3-que-suplicou-a-capcom-para-localizar-no
+• Quem é o personagem do século 14 que liga Jorge Ben Jor à saga 'Harry Potter' (g1 &gt; Pop &amp; Arte) https://g1.globo.com/pop-arte/noticia/2026/12/24/quem-e-o-personagem-do-seculo-14-que-liga-jorge-ben-jor-a-saga-harry-potter.ghtml
+• Série 'Harry Potter' deve encantar os céticos mesmo presa aos filmes (Folha de S.Paulo - Ilustrada - Principal) https://www1.folha.uol.com.br/ilustrada/2026/12/serie-harry-potter-deve-encantar-os-ceticos-mesmo-presa-aos-filmes.shtml
+• "Vou sair da indústria": ele trabalhou em um jogo por cinco anos, mas alguém o copiou em 20 minutos usando o ChatGPT (IGN Brasil) https://br.ign.com/spgp-super-polygon-grand-prix/158802/vou-sair-da-industria-ele-trabalhou-em-um-jogo-por-cinco-anos-mas-alguem-o-copiou-em-20-minutos-usan
+• Belo planeja álbum de músicas inéditas e registro audiovisual de show com 'lados B' da discografia (g1 &gt; Pop &amp; Arte) https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/25/belo-planeja-album-de-musicas-ineditas-e-registro-audiovisual-de-show-com-lados-b-da-discografia.ghtml
+• Primeiro trailer de 'Avenida Brasil 2' chega nesta sexta (25) (Folha de S.Paulo - Ilustrada - Principal) https://f5.folha.uol.com.br/televisao/2026/12/primeiro-trailer-de-avenida-brasil-2-chega-nesta-sexta-25.shtml
+• A Nintendo teve uma ideia para que os jogos ocupem menos espaço, e isso pode ser uma ótima notícia para os fãs de mídia física (IGN Brasil) https://br.ign.com/nintendo/158799/a-nintendo-teve-uma-ideia-para-que-os-jogos-ocupem-menos-espaco-e-isso-pode-ser-uma-otima-noticia-pa
+
+Ciência e curiosidades
+• Por que a língua dos gatos é áspera e a dos cães, não? (Super) https://super.abril.com.br/coluna/oraculo/por-que-a-lingua-dos-gatos-e-aspera-e-a-dos-caes-nao/
+• Upgrade na memória: selecionamos as melhores RAMs DDR5 em promoção na Amazon (Olhar Digital) https://olhardigital.com.br/2026/12/25/reviews/upgrade-na-memoria-selecionamos-as-melhores-rams-ddr5-em-promocao-na-amazon-4/
+• Por que a ordem dos números nas calculadoras é diferente dos telefones? (Super) https://super.abril.com.br/coluna/oraculo/por-que-a-ordem-dos-numeros-nas-calculadoras-e-diferente-dos-telefones/</description>
+      <pubDate>Fri, 25 Dec 2026 11:05:01 -0300</pubDate>
+      <guid isPermaLink="false">lu-20261225</guid>
+      <enclosure url="https://lvmasterrj.github.io/Mynews/lu/ep-2026-12-25.mp3" length="13386332" type="audio/mpeg" />
+      <itunes:duration>00:37:11</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Quinta-feira, 24/12/2026</title>
+      <description>Política
+• Fachin relata a colegas que grupo alvo de operação divulgava ameaças contra ministros do STF (g1 &gt; Política) https://g1.globo.com/politica/noticia/2026/12/23/fachin-envia-mensagem-a-colegas-falando-sobre-ameacas-a-ministros-do-stf.ghtml
+• Câmara do DF aprova em 1º turno estatal para socorrer BRB (Feed Editoria) https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-do-df-aprova-em-1o-turno-estatal-para-socorrer-brb
+• Gilmar Mendes critica Dallagnol e diz que pessoas que distorceram a lei para punir desafetos agora dizem ser perseguidas (Folha de S.Paulo - Poder - Principal) https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/gilmar-mendes-critica-dellagnol-e-diz-que-pessoas-que-distorceram-a-lei-para-punir-desafetos-agora-dizem-ser-perseguidas.shtml
+• Zelensky pede que Rússia prolongue cessar-fogo até janeiro (Poder360) https://www.poder360.com.br/poder-internacional/zelensky-pede-que-russia-prolongue-cessar-fogo-ate-janeiro/
+• Flávio Dino usa operação contra suspeitos de atentados para defender atuação do STF (República) https://www.gazetadopovo.com.br/republica/dino-operacao-contra-suspeitos-atentados-defender-atuacao-stf/
+• Congresso suspende resolução que orienta abortos a vítimas de estupro (CartaCapital) https://www.cartacapital.com.br/politica/congresso-suspende-resolucao-que-orienta-abortos-a-vitimas-de-estupro/
+• Presidente do PL-RJ defende adesão a bloco de Motta e diverge de Flávio Bolsonaro (Revista Oeste) https://revistaoeste.com/politica/presidente-do-pl-rj-defende-adesao-a-bloco-de-motta-e-diverge-de-flavio-bolsonaro/
+• Moraes autoriza operação da PF contra Flávio Bolsonaro (Brasil Paralelo — Notícias) https://www.brasilparalelo.com.br/noticias/moraes-autoriza-operacao-da-pf-contra-flavio-bolsonaro
+• Consultoria da Câmara divulga Raio X do Orçamento de 2027 (Câmara notícias - Câmara dos Deputados) https://www.camara.leg.br/noticias/1332457-consultoria-da-camara-divulga-raio-x-do-orcamento-de-2027
+• Congresso terá comissão sobre proteção de dados e inteligência artificial (Senado Federal) https://www12.senado.leg.br/noticias/materias/2026/12/23/congresso-tera-comissao-sobre-protecao-de-dados-e-inteligencia-artificial
+• Operação desta quarta garante que posse vai ocorrer em 'ambiente de paz e segurança', diz diretor da PF (g1 &gt; Política) https://g1.globo.com/politica/noticia/2026/12/23/operacao-desta-quarta-garante-que-posse-vai-ocorrer-em-ambiente-de-paz-e-seguranca-diz-diretor-da-pf.ghtml
+• Camilo Santana assume Casa Civil; Lula anuncia mais nove ministros (Feed Editoria) https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camilo-santana-assume-casa-civil-lula-anuncia-mais-nove-ministros
+• TSE aceita abrir investigação contra Lula e Alckmin após pedido de Flávio sobre medidas eleitoreiras (Folha de S.Paulo - Poder - Principal) https://www1.folha.uol.com.br/poder/2026/12/tse-aceita-abrir-investigacao-contra-lula-e-alckmin-apos-pedido-de-flavio-sobre-medidas-eleitoreiras.shtml
+• Número de petições no Supremo cresce 108% em 6 anos (Poder360) https://www.poder360.com.br/poder-justica/numero-de-peticoes-no-supremo-cresce-108-em-6-anos/
+• Prêmio da raiz à mesa abre inscrições para fortalecer negócios negros da gastronomia em todo o Brasil (CartaCapital) https://www.cartacapital.com.br/do-micro-ao-macro/premio-da-raiz-a-mesa-inscricoes-gastronomia/
+
+Mundo
+• China diz que 'responderá com firmeza' caso lei dos EUA que restringe exportações de chips entre em vigor (g1 &gt; Mundo) https://g1.globo.com/mundo/noticia/2026/12/24/china-firmeza-lei-eua-restringe-exportacoes-chips.ghtml
+• Como o homem mais rico do mundo destruiu o futuro das crianças mais pobres do mundo (Folha de S.Paulo - Mundo - Principal) https://www1.folha.uol.com.br/mundo/2026/12/como-o-homem-mais-rico-do-mundo-destruiu-o-futuro-das-criancas-mais-pobres-do-mundo.shtml
+• Paraguai declara catástrofe climática em todo o país (Feed Editoria) https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/paraguai-declara-catastrofe-climatica-em-todo-o-pais
+• Zelenski quer prolongar trégua de Natal, mas Rússia resiste (Deutsche Welle: DW-WORLD.DE - Alemanha) https://www.dw.com/pt-br/zelenski-quer-prolongar-trégua-de-natal-mas-rússia-resiste/a-80292540?maca=bra-rss-br-all-1030-rdf
+• Pausa de Natal na guerra chega a ‘milhões de famílias’, mas mísseis mataram seis horas antes (Mundo) https://www.gazetadopovo.com.br/mundo/pausa-de-natal-na-guerra-chega-a-milhoes-de-familias-mas-misseis-mataram-seis-horas-antes/
+• Natal reúne fé, história e tradições que atravessam gerações (Revista Oeste) https://revistaoeste.com/agronegocio/natal-reune-fe-historia-e-tradicoes-que-atravessam-geracoes/
+• Chester, o superfrango de origem misteriosa que conquistou o Natal no Brasil (BBC Brasil) https://www.bbc.com/portuguese/articles/c83vvlk52353o?at_medium=RSS&amp;at_campaign=rss
+• Como Dom Pedro II tomava sorvete antes da invenção das geladeiras elétricas (Brasil Paralelo — Notícias) https://www.brasilparalelo.com.br/noticias/como-dom-pedro-ii-tomava-sorvete-antes-da-invencao-das-geladeiras-eletricas
+• EUA e China prorrogam trégua comercial por mais seis meses, até julho de 2027 (g1 &gt; Mundo) https://g1.globo.com/economia/noticia/2026/12/23/china-eua-tregua.ghtml
+• Trump se encontra com Eisenkot e diz que os EUA não têm plano imediato em relação ao Irã (Folha de S.Paulo - Mundo - Principal) https://www1.folha.uol.com.br/mundo/2026/12/trump-se-encontra-com-eisenkot-e-diz-que-os-eua-nao-tem-plano-imediato-em-relacao-ao-ira.shtml
+• Finlândia abate objeto voador proveniente da Rússia (Deutsche Welle: DW-WORLD.DE - Alemanha) https://www.dw.com/pt-br/finlândia-abate-objeto-voador-proveniente-da-rússia/a-80289957?maca=bra-rss-br-all-1030-rdf
+• Bispos católicos dos Estados Unidos repudiam plano de Trump para expulsar somalis (Mundo) https://www.gazetadopovo.com.br/mundo/bispos-catolicos-dos-estados-unidos-repudiam-plano-de-trump-para-expulsar-somalis/
+• De monstros a caixões: as tradições de Natal e Ano Novo que vão te surpreender (BBC Brasil) https://www.bbc.com/portuguese/articles/cmlyy6dwxlxlo?at_medium=RSS&amp;at_campaign=rss
+• EUA treinam perto de Cuba, mas uma intervenção pode custar mais que na Venezuela (Brasil Paralelo — Notícias) https://www.brasilparalelo.com.br/noticias/eua-treinam-perto-de-cuba-mas-uma-intervencao-pode-custar-mais-que-na-venezuela
+• Ucrânia denuncia mais de 100 violações da Rússia do cessar-fogo (g1 &gt; Mundo) https://g1.globo.com/mundo/noticia/2026/12/24/ucrania-denuncia-violacoes-russia-cessar-fogo.ghtml
+
+Licitações e compras públicas
+• Royalties da mineração: tese de inconstitucionalidade não trava auditoria (Notícias do Tribunal de Contas da União) https://portal.tcu.gov.br/imprensa/noticias/royalties-da-mineracao-tese-de-inconstitucionalidade-nao-trava-auditoria
+• Dólar cai para R$ 5,64 após confirmação de equipe econômica (Feed Últimas) https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-564-apos-confirmacao-de-equipe-economica
+• Lula deixa de fora de indulto natalino condenados por crimes organizado, financeiro e por atos golpistas (g1 &gt; Política) https://g1.globo.com/politica/noticia/2026/12/23/lula-concede-indulto-e-deixa-de-fora-lideres-de-faccoes-e-condenados-por-atos-golpistas.ghtml
+
+Mercado farmacêutico
+• Farmácias São João projetam superar faturamento de R$ 10 bi (Panorama Farmacêutico) https://panoramafarmaceutico.com.br/farmacias-sao-joao-projetam-superar-faturamento-de-r-10-bi/
+• Remédio de alto custo contra 5 tipos de câncer pode chegar ao SUS (Feed Editoria) https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/remedio-de-alto-custo-contra-5-tipos-de-cancer-pode-chegar-ao-sus
+• 2027 será o ano dos psicodélicos, menos no Brasil (Folha de S.Paulo - Equilíbrio e Saúde - Principal) https://www1.folha.uol.com.br/blogs/virada-psicodelica/2026/12/2027-sera-o-ano-dos-psicodelicos-menos-no-brasil.shtml
+• Eurofarma fecha parceria para vender medicamento da Pfizer (Panorama Farmacêutico) https://panoramafarmaceutico.com.br/eurofarma-fecha-parceria-para-vender-medicamento-da-pfizer/
+• Caneta de insulina do SUS acumula queixas e é alvo de alerta técnico da Anvisa (Folha de S.Paulo - Equilíbrio e Saúde - Principal) https://www1.folha.uol.com.br/equilibrioesaude/2026/12/caneta-de-insulina-do-sus-acumula-queixas-e-e-alvo-de-alerta-tecnico-da-anvisa.shtml
+• Piso nacional dos farmacêuticos avança na CCJ da Câmara (Panorama Farmacêutico) https://panoramafarmaceutico.com.br/piso-nacional-dos-farmaceuticos-avanca-na-ccj-da-camara/
+• Governo fecha acordo para comprar remédio de alto custo contra câncer com preço sigiloso (Folha de S.Paulo - Equilíbrio e Saúde - Principal) https://www1.folha.uol.com.br/equilibrioesaude/2026/12/governo-fecha-acordo-para-comprar-remedio-de-alto-custo-contra-cancer-com-preco-sigiloso.shtml
+• Farma Conde apresenta novo site e aplicativo (Panorama Farmacêutico) https://panoramafarmaceutico.com.br/farma-conde-apresenta-novo-site-e-aplicativo/
+• Automatizar processos sem revisão pode prejudicar a operação (Panorama Farmacêutico) https://panoramafarmaceutico.com.br/automatizar-processos-sem-revisao-pode-prejudicar-a-operacao/
+
+Rio de Janeiro e Brasil
+• Missas de Natal e Ano Novo: veja horários em Uberlândia, Uberaba e região (g1) https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/24/missas-de-natal-e-ano-novo-veja-horarios-em-uberlandia-uberaba-e-regiao.ghtml
+• Bombeiros encontram terceiro corpo em desabamento na Grande SP (Feed Últimas) https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/bombeiros-encontram-terceiro-corpo-em-desabamento-na-grande-sp
+• Este país já fez parte do Brasil e retirou o Natal do calendário há mais de um século (Brasil Paralelo — Notícias) https://www.brasilparalelo.com.br/noticias/o-pais-que-retirou-o-natal-do-calendario-oficial
+• O lado bom de celebrar: memórias que vão além do Instagram (g1) https://g1.globo.com/sp/campinas-regiao/especial-publicitario/cba-cestas-muito-alem-da-tradicao-cba-cestas/noticia/2026/12/24/o-lado-bom-de-celebrar-memorias-que-vao-alem-do-instagram.ghtml
+• TV Brasil e Rádio Nacional exibem especial de Natal de Teresa Cristina (Feed Últimas) https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-e-radio-nacional-exibem-especial-de-natal-de-teresa-cristina
+• Rio tem previsão de 40°C e sensação térmica de 44°C na véspera de Natal; cidade segue no nível 5 de calor (g1) https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/24/rio-tem-temperatura-alta-nesta-vespera-de-natal.ghtml
+• Natal: saiba como diferentes religiões celebram o nascimento de Cristo (Feed Últimas) https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/natal-saiba-como-diferentes-religioes-celebram-o-nascimento-de-cristo
+• Da cesta de Natal à cesta básica: mais tranquilidade para começar o ano (g1) https://g1.globo.com/sp/campinas-regiao/especial-publicitario/cba-cestas-muito-alem-da-tradicao-cba-cestas/noticia/2026/12/24/da-cesta-de-natal-a-cesta-basica-mais-tranquilidade-para-comecar-o-ano.ghtml
+• Recordar TV especial de Natal celebra Clara Nunes na TV Brasil (Feed Últimas) https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/recordar-tv-especial-de-natal-celebra-clara-nunes-na-tv-brasil
+• Como as cestas de Natal ajudam a aliviar os gastos de fim de ano (g1) https://g1.globo.com/sp/campinas-regiao/especial-publicitario/cba-cestas-muito-alem-da-tradicao-cba-cestas/noticia/2026/12/24/como-as-cestas-de-natal-ajudam-a-aliviar-os-gastos-de-fim-de-ano.ghtml
+• Com bandeira tarifária verde, energia não terá custo extra em janeiro (Feed Últimas) https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-janeiro
+
+Entretenimento
+• 'BBB 27' anuncia apresentadores; veja quem vai comandar as atrações (g1 &gt; Pop &amp; Arte) https://g1.globo.com/pop-arte/tv-e-series/noticia/2026/12/23/bbb-27-anuncia-apresentadores-veja-quem-vai-comandar-as-atracoes.ghtml
+• Que horas estreia a série 'Harry Potter e a Pedra Filosofal' na HBO Max? (Folha de S.Paulo - Ilustrada - Principal) https://www1.folha.uol.com.br/ilustrada/2026/12/que-horas-estreia-a-serie-harry-potter-e-a-pedra-filosofal-na-hbo-max.shtml
+• Para ver na véspera de Natal: o melhor filme natalino da Netflix foi até indicado ao Oscar e é um verdadeiro sucesso de público (IGN Brasil) https://br.ign.com/klaus/158779/para-ver-na-vespera-de-natal-o-melhor-filme-natalino-da-netflix-foi-ate-indicado-ao-oscar-e-e-um-ver
+• Morre Clint Eastwood: relembre frases icônicas de personagens interpretados pelo ator (g1 &gt; Pop &amp; Arte) https://g1.globo.com/pop-arte/noticia/2026/12/23/morre-clint-eastwood-veja-frases-iconicas-de-personagens-interpretados-pelo-astro-de-hollywood.ghtml
+• Cinema viveu epopeia em 2026, com Imax, 'A Odisseia' e batalha para atrair público (Folha de S.Paulo - Ilustrada - Principal) https://www1.folha.uol.com.br/ilustrada/2026/12/cinema-viveu-epopeia-em-2026-com-imax-a-odisseia-e-batalha-para-atrair-publico.shtml
+• IGN (K-Pop): K-drama ou videogame? (IGN Brasil) https://br.ign.com/cinema-tv/158804/ign-k-pop-k-drama-ou-videogame
+• Hollywood lamenta morte de Clint Eastwood, aos 96 anos: 'Vou sentir sua falta' (g1 &gt; Pop &amp; Arte) https://g1.globo.com/pop-arte/noticia/2026/12/23/hollywood-lamenta-morte-de-clint-eastwood-aos-96-anos.ghtml
+• Copan terá complexo cultural de R$ 87 milhões que resgata Niemeyer (Folha de S.Paulo - Ilustrada - Principal) https://www1.folha.uol.com.br/ilustrada/2026/12/copan-tera-complexo-cultural-de-r-87-milhoes-que-resgata-niemeyer.shtml
+• "Não foi planejado": Rockstar revela por que trouxe de volta AQUELE personagem na história de GTA 6 (IGN Brasil) https://br.ign.com/grand-theft-auto-vi/158770/nao-foi-planejado-rockstar-revela-por-que-trouxe-de-volta-aquele-personagem-na-historia-de-gta-6
+• Morre Clint Eastwood: veja FOTOS da premiada carreira do ator (g1 &gt; Pop &amp; Arte) https://g1.globo.com/pop-arte/cinema/noticia/2026/12/23/morre-clint-eastwood-veja-fotos-da-premiada-carreira-do-ator.ghtml
+• Filme-concerto do BTS e comédia com Jade Picon chegam aos cinemas; veja as estreias da semana (Folha de S.Paulo - Ilustrada - Principal) https://guia.folha.uol.com.br/cinema/2026/12/filme-concerto-do-bts-e-comedia-com-jade-picon-chegam-aos-cinemas-veja-as-estreias-da-semana.shtml
+• Por que o Mundo Bélico em Vingadores: Guerras Secretras será a maior arma da Marvel e, ao mesmo tempo, uma bela oportunidade perdida (IGN Brasil) https://br.ign.com/avengers-secret-wars/158693/por-que-o-mundo-belico-em-vingadores-guerras-secretras-sera-a-maior-arma-da-marvel-e-ao-mesmo-tempo
+• Clint Eastwood, ator e diretor ganhador do Oscar, morre aos 96 anos (g1 &gt; Pop &amp; Arte) https://g1.globo.com/pop-arte/noticia/2026/12/22/morre-clint-eastwood.ghtml
+• Por que cena que aparece depois dos créditos de 'Vingadores' está gerando revolta nos fãs da Marvel (Folha de S.Paulo - Ilustrada - Principal) https://www1.folha.uol.com.br/ilustrada/2026/12/por-que-cena-que-aparece-depois-dos-creditos-de-vingadores-esta-gerando-revolta-nos-fas-da-marvel.shtml
+• Espero que The Witcher 3: Songs of the Past nos permita nos despedir de Geralt e guarde Ciri para The Witcher 4 (IGN Brasil) https://br.ign.com/the-witcher-3-wild-hunt-songs-of-the-past/158738/espero-que-the-witcher-3-songs-of-the-past-nos-permita-nos-despedir-de-geralt-e-guarde-ciri-para-the
+
+Viagens
+• American Airlines libera resgate de voos da Porter Airlines com milhas AAdvantage (Passageiro de Primeira) https://passageirodeprimeira.com/american-airlines-libera-resgate-de-voos-da-porter-airlines-com-milhas-aadvantage/
+• Azul estreia amanhã voos inéditos e de curta duração entre Belo Horizonte para Punta del Este (Melhores Destinos) https://www.melhoresdestinos.com.br/voos-bh-punta-del-este-azul.html
+• É NATAL! Liberamos apenas 5 cupons com 30% OFF nos Alertas do PP (Passageiro de Primeira) https://passageirodeprimeira.com/e-natal-liberamos-apenas-5-cupons-com-30-off-nos-alertas-do-pp/</description>
+      <pubDate>Thu, 24 Dec 2026 11:16:42 -0300</pubDate>
+      <guid isPermaLink="false">lu-20261224</guid>
+      <enclosure url="https://lvmasterrj.github.io/Mynews/lu/ep-2026-12-24.mp3" length="15816476" type="audio/mpeg" />
+      <itunes:duration>00:43:56</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Quarta-feira, 23/12/2026</title>
+      <description>Política
+• Quem é Willer Tomaz, advogado ligado a empresas alvo da PF em operação que também atinge escritório de Flávio Bolsonaro (g1 &gt; Política) https://g1.globo.com/politica/noticia/2026/12/22/quem-e-willer-tomaz-advogado-alvo-operacao-pf.ghtml
+• Ministro defende frente ampla com lealdade a Lula no Congresso (Feed Editoria) https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ministro-defende-frente-ampla-com-lealdade-lula-no-congresso
+• Polícia faz operação contra grupo suspeito de planejar ataques na posse de Lula (Folha de S.Paulo - Poder - Principal) https://www1.folha.uol.com.br/poder/2026/12/policia-faz-operacao-contra-grupo-suspeito-de-planejar-ataques-na-posse-de-lula.shtml
+• Lula cede ao Republicanos e Pomini deve ser ministro de Portos e Aeroportos (Poder360) https://www.poder360.com.br/poder-governo/lula-cede-ao-republicanos-e-pomini-deve-ser-ministro-de-portos-e-aeroportos/
+• Gilmar Mendes acusa Dallagnol de “discurso farsesco” de perseguição (República) https://www.gazetadopovo.com.br/republica/gilmar-mendes-acusa-dallagnol-discurso-farsesco-perseguicao/
+• Gustavo Gómez revela promessa de Leila a paraguaios após quebra de banco (CartaCapital) https://www.cartacapital.com.br/esporte/gustavo-gomez-revela-promessa-de-leila-a-paraguaios-apos-quebra-de-banco/
+• Flávio acusa Moraes de perseguição depois de operação da PF (Revista Oeste) https://revistaoeste.com/politica/flavio-acusa-moraes-de-perseguicao-depois-de-operacao-da-pf/
+• Carlos Bolsonaro encontra casa de Flávio revirada e questiona operação (Brasil Paralelo — Notícias) https://www.brasilparalelo.com.br/noticias/carlos-bolsonaro-encontra-casa-de-flavio-revirada-e-questiona-operacao
+• Zanin vota para restringir decisões individuais de ministros; placar está 2x1, Mendonça pediu vista (g1 &gt; Política) https://g1.globo.com/politica/noticia/2026/12/22/mendonca-pede-vista-em-processos-para-restringir-decisoes-individuais-placar-esta-1x1.ghtml
+• Regulamentação da Inteligência Artificial fica para fevereiro (Feed Editoria) https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/regulamentacao-da-inteligencia-artificial-fica-para-fevereiro
+• Mendonça atende a pedido da PF e autoriza inquérito contra Motta no caso Master (Folha de S.Paulo - Poder - Principal) https://www1.folha.uol.com.br/poder/2026/12/mendonca-atende-a-pedido-da-pf-e-autoriza-inquerito-contra-motta-no-caso-master.shtml
+• Saiba quem deve estar na equipe econômica de Trabuco no Lula 4 (Poder360) https://www.poder360.com.br/poder-economia/saiba-quem-deve-estar-na-equipe-economica-de-trabuco-no-lula-4/
+• PT escolhe Rubens Pereira Jr. para liderar bancada na Câmara em 2027 (República) https://www.gazetadopovo.com.br/republica/pt-escolhe-rubens-pereira-jr-para-liderar-bancada-na-camara-em-2027/
+• Lojistas: pagamento por aproximação responde por 78% das compras presenciais com cartão; veja como aproveitar (CartaCapital) https://www.cartacapital.com.br/do-micro-ao-macro/lojistas-pagamento-aproximacao-carteiras-digitais/
+• Ciro Nogueira deixa secretaria de Teresina depois de 11 dias no cargo (Revista Oeste) https://revistaoeste.com/politica/ciro-nogueira-deixa-secretaria-de-teresina-depois-de-11-dias-no-cargo/
+
+Mundo
+• Trump recebe novo premiê de Israel nos EUA e diz que 'não há plano imediato em relação ao Irã' (g1 &gt; Mundo) https://g1.globo.com/mundo/noticia/2026/12/22/trump-recebe-novo-premie-de-israel-nos-eua.ghtml
+• Como os controles de exportação de chips dos EUA afetam a Nvidia e o mundo (Folha de S.Paulo - Mundo - Principal) https://c-level.folha.uol.com.br/ia/2026/12/como-os-controles-de-exportacao-de-chips-dos-eua-afetam-a-nvidia-e-o-mundo.shtml
+• Brasil aceita embaixador dos EUA e países fecham acordo (Feed Editoria) https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-aceita-embaixador-dos-eua-e-paises-fecham-acordo
+• Mudança em Cuba "é inevitável", diz chefe da diplomacia dos EUA (Deutsche Welle: DW-WORLD.DE - Alemanha) https://www.dw.com/pt-br/mudança-em-cuba-é-inevitável-diz-chefe-da-diplomacia-dos-eua/a-80285624?maca=bra-rss-br-all-1030-rdf
+• Novo embaixador dos EUA se diz ansioso para conhecer o Brasil após governos Lula e Trump resolverem impasse (Mundo) https://www.gazetadopovo.com.br/mundo/novo-embaixador-eua-diz-ansioso-conhecer-brasil-apos-governos-lula-trump-resolverem-impasse/
+• Brasil bate recorde de importação de fertilizantes e expõe riscos para o agro (Revista Oeste) https://revistaoeste.com/agronegocio/brasil-bate-recorde-de-importacao-de-fertilizantes-e-expoe-riscos-para-o-agro/
+• Brasil e EUA chegam a acordo sobre embaixadores e dão fim a 'guerra fria diplomática' que já durava 4 meses (BBC Brasil) https://www.bbc.com/portuguese/articles/c6r775j8v8y0o?at_medium=RSS&amp;at_campaign=rss
+• 3 filmes para assistir na noite de Natal e reunir toda a família (Brasil Paralelo — Notícias) https://www.brasilparalelo.com.br/noticias/3-filmes-para-assistir-na-noite-de-natal-e-reunir-toda-a-familia
+• Trump sinaliza ruptura histórica na ajuda dos EUA a Israel e critica Netanyahu em visita de novo premiê (g1 &gt; Mundo) https://g1.globo.com/mundo/noticia/2026/12/23/trump-acena-com-ruptura-historica-na-ajuda-financeira-a-israel-e-critica-netanyahu.ghtml
+• EUA intensificam preparativos para possíveis ataques contra Cuba (Folha de S.Paulo - Mundo - Principal) https://www1.folha.uol.com.br/mundo/2026/12/eua-intensificam-preparativos-para-possiveis-ataques-contra-cuba.shtml
+• Forças Armadas dos EUA afirmam ter atacado embarcação no Caribe (Feed Editoria) https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/forcas-armadas-dos-eua-afirmam-ter-atacado-embarcacao-no-caribe
+• Alemanha prende suspeitos de planejar ataque a fábrica de armas (Deutsche Welle: DW-WORLD.DE - Alemanha) https://www.dw.com/pt-br/alemanha-prende-suspeitos-de-planejar-ataque-a-fábrica-de-armas/a-80282507?maca=bra-rss-br-all-1030-rdf
+• Após impasse, Brasil aceita embaixador de Trump e EUA devolvem visto a diplomata brasileira (Mundo) https://www.gazetadopovo.com.br/mundo/apos-impasse-brasil-aceita-embaixador-de-trump-e-eua-devolvem-visto-a-diplomata-brasileira/
+• Mendonça multa Lula por esconder nome de Alckmin de propagandas eleitorais (Revista Oeste) https://revistaoeste.com/politica/mendonca-multa-lula-por-esconder-nome-de-alckmin-de-propagandas-eleitorais/
+• Por que Brasil entrou na mira dos EUA por importação de chips de IA da Nvidia (BBC Brasil) https://www.bbc.com/portuguese/articles/crpdw6p74zlyo?at_medium=RSS&amp;at_campaign=rss
+
+Licitações e compras públicas
+• Reforma tributária e contratos com dedicação exclusiva de mão de obra: como a administração pública pode decidir com segurança na transição para a CBS (Blog da Zênite) https://zenite.blog.br/reforma-tributaria-e-contratos-com-dedicacao-exclusiva-de-mao-de-obra-como-a-administracao-publica-pode-decidir-com-seguranca-na-transicao-para-a-cbs/
+
+Mercado farmacêutico
+• Senado propõe anular decisão da Anvisa e gera reação do setor (Panorama Farmacêutico) https://panoramafarmaceutico.com.br/senado-propoe-anular-decisao-da-anvisa-e-gera-reacao-do-setor/
+• Anvisa proíbe venda de incensos, cosméticos e produto médico (Feed Editoria) https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-proibe-venda-de-incensos-cosmeticos-e-produto-medico
+• Anvisa monitora notificações de gravidez durante uso de método contraceptivo e caneta emagrecedora (Folha de S.Paulo - Equilíbrio e Saúde - Principal) https://www1.folha.uol.com.br/equilibrioesaude/2026/12/anvisa-monitora-seis-notificacoes-de-gravidez-durante-uso-de-canetas-emagrecedoras.shtml
+• VITAMEDIC traz Gasvyte Tabs para desconfortos estomacais (Panorama Farmacêutico) https://panoramafarmaceutico.com.br/vitamedic-traz-gasvyte-tabs-para-desconfortos-estomacais/
+• Com 3.379 casos de Mpox, Brasil reforça importância da vacinação (Feed Editoria) https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-com-3379-casos-de--mpox-em-2026-brasil-reforca-importancia-vacinacao
+• Execução eficiente eleva rentabilidade das farmácias (Panorama Farmacêutico) https://panoramafarmaceutico.com.br/execucao-eficiente-eleva-rentabilidade-das-farmacias/
+• Pague Menos avança no mercado de alta renda (Panorama Farmacêutico) https://panoramafarmaceutico.com.br/pague-menos-avanca-no-mercado-de-alta-renda/
+• Medley coloca as pessoas no centro de sua maior transformação (Panorama Farmacêutico) https://panoramafarmaceutico.com.br/medley-coloca-as-pessoas-no-centro-de-sua-maior-transformacao/
+
+Rio de Janeiro e Brasil
+• Natal altera funcionamento de serviços públicos em Sorocaba; confira o que abre e o que fecha (g1) https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/23/natal-altera-funcionamento-de-servicos-publicos-em-sorocaba-confira-o-que-abre-e-o-que-fecha.ghtml
+• Operação busca prevenir ataques durante posse presidencial (Feed Últimas) https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/operacao-busca-prevenir-ataques-durante-posse-presidencial
+• Neymar chama Nikolas Ferreira de “futuro presidente do Brasil” (Brasil Paralelo — Notícias) https://www.brasilparalelo.com.br/noticias/neymar-chama-nikolas-ferreira-de-futuro-presidente-do-brasil
+• Motociclista atropela amigo da ex e é preso por tentativa de homicídio em Campos do Jordão; veja VÍDEO (g1) https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/23/video-mostra-momento-em-que-motociclista-atropela-amigo-da-ex-em-campos-do-jordao-policia-investiga-tentativa-de-homicidio.ghtml
+• Superlua na antevéspera de Natal será a maior desde fevereiro de 2019 (Feed Últimas) https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/superlua-na-antevespera-de-natal-sera-maior-desde-fevereiro-de-2019
+• É oficial: Brasil Paralelo lançará O Menino que se Chamava Brenda em 1º de fevereiro (Brasil Paralelo — Notícias) https://www.brasilparalelo.com.br/noticias/e-oficial-brasil-paralelo-lancara-o-menino-que-se-chamava-brenda-em-1-de-fevereiro
+• Do sonho à garagem: como financiar um veículo pode ajudar você a virar a chave (g1) https://g1.globo.com/carros/dinheiro-sobre-rodas/especial-publicitario/banco-bv/noticia/2026/12/23/do-sonho-a-garagem-como-financiar-um-veiculo-pode-ajudar-voce-a-virar-a-chave.ghtml
+• Polícia investiga morte durante abordagem da Guarda Civil de São Paulo (Feed Últimas) https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-investiga-morte-durante-abordagem-da-guarda-civil-de-sao-paulo
+• Homem é preso por manter 26 animais silvestres e exóticos em cativeiro no interior de SP (g1) https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/23/homem-e-preso-por-manter-animais-silvestres-e-exoticos-em-cativeiro-no-interior-de-sp.ghtml
+• Casa de três andares desaba na Grande São Paulo (Feed Últimas) https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/casa-de-tres-andares-desaba-na-grande-sao-paulo
+• Trabuco se reúne com Lula nesta quarta para definir equipe econômica (g1) https://g1.globo.com/politica/blog/gerson-camarotti/post/2026/12/23/trabuco-se-reune-com-lula-nesta-quarta-para-definir-equipe-economica.ghtml
+• Rodoviária do Rio prevê mais de 860 mil passageiros neste fim de ano (Feed Últimas) https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/rodoviaria-do-rio-preve-mais-de-860-mil-passageiros-neste-fim-de-ano
+
+Entretenimento
+• as séries gringas que eu vi em 2026 (g1 &gt; Pop &amp; Arte) https://g1.globo.com/pop-arte/blog/legendado/post/2026/12/23/as-series-gringas-que-eu-vi-em-2026.ghtml
+• Live-action de 'A Lenda de Zelda', com papel póstumo de Sam Neill, ganha trailer (Folha de S.Paulo - Ilustrada - Principal) https://www1.folha.uol.com.br/ilustrada/2026/12/a-lenda-de-zelda-com-papel-postumo-de-sam-neill-ganha-trailer-veja.shtml
+• The Legend of Zelda Movie Combines 40 Years of the Series' Best (IGN Brasil) https://br.ign.com/the-legend-of-zelda-movie-live-action/158776/the-legend-of-zelda-movie-combines-40-years-of-the-series-best
+• Nintendo rejeita pressão por protagonista trans e divulga trailer oficial de A Lenda de Zelda com Bo Bragason (Brasil Paralelo — Notícias) https://www.brasilparalelo.com.br/noticias/nintendo-rejeita-pressao-por-protagonista-trans-e-divulga-trailer-oficial-de-a-lenda-de-zelda-com-bo-bragason
+• Clint Eastwood: relembre filmes marcantes do ator e diretor e saiba onde assistir (g1 &gt; Pop &amp; Arte) https://g1.globo.com/pop-arte/cinema/noticia/2026/12/23/clint-eastwood-relembre-8-filmes-marcantes-do-ator-e-diretor-e-onde-assistir.ghtml
+• Nova série de 'Harry Potter', da HBO, terá documentário divido em oito episódios (Folha de S.Paulo - Ilustrada - Principal) https://www1.folha.uol.com.br/ilustrada/2026/12/nova-serie-de-harry-potter-da-hbo-tera-documentario-divido-em-oito-episodios.shtml
+• Hollywood se despede de Clint Eastwood, um dos últimos grandes nomes do faroeste (Brasil Paralelo — Notícias) https://www.brasilparalelo.com.br/noticias/hollywood-se-despede-de-clint-eastwood-um-dos-ultimos-grandes-nomes-do-faroeste
+• Vida e obra de Renato Russo originam série documental e cinebiografia (g1 &gt; Pop &amp; Arte) https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/23/vida-e-obra-de-renato-russo-originam-serie-documental-e-cinebiografia.ghtml
+• 'Se Eu Fosse Você 3' e série de drama jurídico: o que ver na TV e streaming nesta quarta (Folha de S.Paulo - Ilustrada - Principal) https://www1.folha.uol.com.br/ilustrada/2026/12/se-eu-fosse-voce-3-e-serie-de-drama-juridico-o-que-ver-na-tv-e-streaming-nesta-quarta.shtml
+• Filme de The Legend of Zelda parece ter usado as mesmas locações de O Senhor dos Anéis, a julgar pelas imagens do trailer (IGN Brasil) https://br.ign.com/the-legend-of-zelda-movie-live-action/158773/filme-de-the-legend-of-zelda-parece-ter-usado-as-mesmas-locacoes-de-o-senhor-dos-aneis-a-julgar-pela
+• Por que cena que aparece depois dos créditos de 'Vingadores' está gerando revolta nos fãs da Marvel (g1 &gt; Pop &amp; Arte) https://g1.globo.com/pop-arte/noticia/2026/12/22/por-que-cena-que-aparece-depois-dos-creditos-de-vingadores-esta-gerando-revolta-nos-fas-da-marvel.ghtml
+• Todos os easter eggs, personagens, inimigos e menções a outros jogos no primeiro trailer do live-action de The Legend of Zelda (IGN Brasil) https://br.ign.com/the-legend-of-zelda-movie-live-action/158758/todos-os-easter-eggs-personagens-inimigos-e-mencoes-a-outros-jogos-no-primeiro-trailer-do-live-actio
+• Os rejeitados da Berghain: por que é tão difícil entrar na boate mais famosa da Alemanha? (g1 &gt; Pop &amp; Arte) https://g1.globo.com/mundo/noticia/2026/12/22/os-rejeitados-da-berghain-por-que-e-tao-dificil-entrar-na-boate-mais-famosa-da-alemanha.ghtml
+• Projeto que pode mudar arrecadação do Ecad avança na Câmara e gera críticas (Folha de S.Paulo - Ilustrada - Principal) https://www1.folha.uol.com.br/ilustrada/2026/12/projeto-que-pode-mudar-arrecadacao-do-ecad-avanca-na-camara-e-gera-criticas.shtml
+• A história do primeiro vídeo brasileiro de Minecraft no YouTube (IGN Brasil) https://br.ign.com/minecraft/158752/a-historia-do-primeiro-video-brasileiro-de-minecraft-no-youtube
+
+Saúde e fitness
+• Prevenir o câncer de pele vai além do protetor solar; veja cuidados no verão (Portal Drauzio Varella) https://drauziovarella.uol.com.br/oncologia/prevenir-o-cancer-de-pele-vai-alem-do-protetor-solar-veja-cuidados-no-verao/
+• Goiás registra primeira morte por Mpox; 26 casos são investigados (Feed Editoria) https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/goias-registra-primeira-morte-por-mpox-26-casos-sao-investigados
+• O futuro da oncologia passa pelo investimento em pesquisa – DrauzioCast #278 (Portal Drauzio Varella) https://drauziovarella.uol.com.br/podcasts/drauziocast/o-futuro-da-oncologia-passa-pelo-investimento-em-pesquisa/</description>
+      <pubDate>Wed, 23 Dec 2026 11:05:27 -0300</pubDate>
+      <guid isPermaLink="false">lu-20261223</guid>
+      <enclosure url="https://lvmasterrj.github.io/Mynews/lu/ep-2026-12-23.mp3" length="15305276" type="audio/mpeg" />
+      <itunes:duration>00:42:30</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Terça-feira, 22/12/2026</title>
+      <description>Política
+• Mendonça autoriza abertura de inquérito para investigar Hugo Motta, presidente da Câmara, no caso Master (g1 &gt; Política) https://g1.globo.com/politica/noticia/2026/12/21/mendonca-autoriza-abertura-de-inquerito-para-investigar-hugo-motta-presidente-da-camara-e-vorcaro.ghtml
+• Motta diz que inquérito no caso Master comprovará correção de conduta (Feed Editoria) https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/motta-diz-que-inquerito-no-caso-master-comprovara-correcao-de-conduta
+• Fachin busca consenso para julgamento da guerra de liminares; placar está 2 a 1 (Folha de S.Paulo - Poder - Principal) https://www1.folha.uol.com.br/poder/2026/12/fachin-diz-que-tentara-construir-consenso-apos-mendonca-suspender-julgamento-da-guerra-de-liminares.shtml
+• Deltan: “Eu nem assumi meu mandato no Senado e já fiz um milagre no STF” (Poder360) https://www.poder360.com.br/poder-justica/deltan-eu-nem-assumi-meu-mandato-no-senado-e-ja-fiz-um-milagre-no-stf/
+• Fachin admite problemas no STF e promete mudanças em meio à crise interna (República) https://www.gazetadopovo.com.br/republica/fachin-admite-problemas-stf-promete-mudancas-crise-interna/
+• Ministro defende frente ampla com lealdade a Lula no Congresso (CartaCapital) https://www.cartacapital.com.br/politica/ministro-defende-frente-ampla-com-lealdade-a-lula-no-congresso/
+• Governo Lula libera R$ 30 bi da Saúde sem revelar indicações (Revista Oeste) https://revistaoeste.com/politica/governo-lula-libera-r-30-bi-da-saude-sem-revelar-indicacoes/
+• Fux diz que Gilmar contribui para os conflitos no Supremo (Brasil Paralelo — Notícias) https://www.brasilparalelo.com.br/noticias/fux-critica-gilmar-mendes-e-diz-que-ministro-inflama-conflitos-no-stf
+• Comissão aprova inclusão da imagem da infração nas notificações de infração e de multa de trânsito (Câmara notícias - Câmara dos Deputados) https://www.camara.leg.br/noticias/1332172-comissao-aprova-inclusao-da-imagem-da-infracao-nas-notificacoes-de-infracao-e-de-multa-de-transito
+• Senado amplia instrumentos de combate à violência contra a mulher em 2026 (Senado Federal) https://www12.senado.leg.br/noticias/materias/2026/12/22/senado-amplia-instrumentos-de-combate-a-violencia-contra-a-mulher-em-2026
+• 'Guerra de liminares': apesar de vista de Mendonça, ministros podem votar em julgamento até 8 de janeiro (g1 &gt; Política) https://g1.globo.com/politica/noticia/2026/12/22/fachin-diz-que-julgamento-de-decisoes-individuais-continua-apesar-de-pedido-de-vista-de-mendonca.ghtml
+• Em recado de Natal, Fachin defende respeito e mudanças no STF (Poder360) https://www.poder360.com.br/poder-justica/em-recado-de-natal-fachin-defende-respeito-e-mudancas-no-stf/
+• Fachin sinaliza que não aguardará Mendonça para conter “guerra de decisões” no STF (República) https://www.gazetadopovo.com.br/republica/fachin-sinaliza-nao-aguardara-mendonca-conter-guerra-decisoes-stf/
+• Com voto de Zanin, STF tem 2×1 para frear guerra de liminares (CartaCapital) https://www.cartacapital.com.br/justica/com-voto-de-zanin-stf-tem-2x1-para-frear-guerra-de-liminares/
+• Fachin arquiva pedido de petistas para prender Eduardo Bolsonaro (Revista Oeste) https://revistaoeste.com/politica/fachin-arquiva-pedido-de-petistas-para-prender-eduardo-bolsonaro/
+
+Mundo
+• Premiê da Groenlândia diz que achava que seria capturado por militares dos EUA e traçou plano em caso de invasão (g1 &gt; Mundo) https://g1.globo.com/mundo/noticia/2026/12/21/groenlandia-diz-ter-feito-plano-em-caso-de-eua-capturarem-premie-do-territorio.ghtml
+• Invasão dos EUA em Cuba seria 'convite ao desastre', diz líder democrata à BBC (Folha de S.Paulo - Mundo - Principal) https://www1.folha.uol.com.br/mundo/2026/12/invasao-dos-eua-em-cuba-seria-convite-ao-desastre-diz-lider-democrata-a-bbc.shtml
+• A escalada da guerra de sabotagem da Rússia na Europa (Deutsche Welle: DW-WORLD.DE - Alemanha) https://www.dw.com/pt-br/a-escalada-da-guerra-de-sabotagem-da-rússia-na-europa/a-80277854?maca=bra-rss-br-all-1030-rdf
+• Israel demole assentamento ilegal na Cisjordânia e prende oito israelenses (Mundo) https://www.gazetadopovo.com.br/mundo/israel-demole-assentamento-ilegal-na-cisjordania-e-prende-oito-israelenses/
+• Cuba exibe treinamentos militares e reforça defesa diante da pressão dos EUA (Revista Oeste) https://revistaoeste.com/mundo/cuba-exibe-treinamentos-militares-e-reforca-defesa-diante-da-pressao-dos-eua/
+• A infame história dos zoológicos humanos na Europa (BBC Brasil) https://www.bbc.com/portuguese/watch/cqrkkdn31rzxo?at_medium=RSS&amp;at_campaign=rss
+• Congresso dos EUA aprova restrições à exportação de chips em meio a temor sobre espionagem da China (g1 &gt; Mundo) https://g1.globo.com/mundo/noticia/2026/12/21/congresso-dos-eua-aprova-restricoes-a-exportacao-de-chips-direcionadas-a-china.ghtml
+• México e China condenam ameaças dos EUA a Cuba (Folha de S.Paulo - Mundo - Principal) https://www1.folha.uol.com.br/mundo/2026/12/mexico-e-china-condenam-ameacas-dos-eua-a-cuba.shtml
+• Quais os cenários para a guerra entre EUA e Irã em 2027? (Deutsche Welle: DW-WORLD.DE - Alemanha) https://www.dw.com/pt-br/quais-os-cenários-para-a-guerra-entre-eua-e-irã-em-2027/a-80271968?maca=bra-rss-br-all-1030-rdf
+• Democratas da Câmara dos EUA acusam Trump de “conspirar” por operação militar em Cuba (Mundo) https://www.gazetadopovo.com.br/mundo/democratas-da-camara-dos-eua-acusam-trump-de-conspirar-por-operacao-militar-em-cuba/
+• FAB confirma viagem de Lulinha em voo de Haddad (Revista Oeste) https://revistaoeste.com/politica/fab-confirma-viagem-de-lulinha-em-voo-de-haddad/
+• Dona de creche é informada que seu guaxinim de estimação matou criança (BBC Brasil) https://www.bbc.com/portuguese/watch/ckq66477r0v6o?at_medium=RSS&amp;at_campaign=rss
+• Por que Brasil entrou na mira dos EUA por importação de chips de IA da Nvidia (g1 &gt; Mundo) https://g1.globo.com/tecnologia/noticia/2026/12/22/por-que-brasil-entrou-na-mira-dos-eua-por-importacao-de-chips-de-ia-da-nvidia.ghtml
+• Israel dá prazo de 90 dias para desarmamento do Hamas e ameaça retomar guerra na Faixa de Gaza (Folha de S.Paulo - Mundo - Principal) https://www1.folha.uol.com.br/mundo/2026/12/israel-da-prazo-de-90-dias-para-desarmamento-do-hamas-e-ameaca-retomar-guerra-na-faixa-de-gaza.shtml
+• Diante de impasse, ONU terá secretária-geral interina (Deutsche Welle: DW-WORLD.DE - Alemanha) https://www.dw.com/pt-br/diante-de-impasse-onu-terá-secretária-geral-interina/a-80274246?maca=bra-rss-br-all-1030-rdf
+
+Licitações e compras públicas
+• É possível formalizar uma ata de registro de preços por prazo inferior a doze meses no regime da Lei nº 14.133/21? (Blog da Zênite) https://zenite.blog.br/e-possivel-formalizar-uma-ata-de-registro-de-precos-por-prazo-inferior-a-doze-meses-no-regime-da-lei-no-14-133-21/
+
+Mercado farmacêutico
+• Anvisa aprova ampliação de bula do Alhemo (Panorama Farmacêutico) https://panoramafarmaceutico.com.br/anvisa-aprova-ampliacao-de-bula-do-alhemo/
+• Anvisa proíbe venda de produto antimofo, sem registro sanitário (Feed Editoria) https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-proibe-venda-de-produto-antimofo-sem-registro-sanitario
+• Anvisa libera novo estudo com Elevidys, medicamento de R$ 20 mi para distrofia muscular de Duchenne (Folha de S.Paulo - Equilíbrio e Saúde - Principal) https://www1.folha.uol.com.br/equilibrioesaude/2026/12/anvisa-autoriza-estudo-de-remedio-para-distrofia-muscular-de-duchenne-apos-cancelamento-de-registro.shtml
+• Escala 5×2 pode mais que dobrar horas extras em farmácias (Panorama Farmacêutico) https://panoramafarmaceutico.com.br/escala-5x2-pode-mais-que-dobrar-horas-extras-em-farmacias/
+• Justiça manda União fornecer remédio de R$ 7 milhões a bebê com atrofia muscular espinhal (Folha de S.Paulo - Equilíbrio e Saúde - Principal) https://www1.folha.uol.com.br/equilibrioesaude/2026/12/justica-manda-uniao-fornecer-remedio-de-r-7-milhoes-a-bebe-com-atrofia-muscular-espinhal.shtml
+• Varejo chinês inspira transformação digital das farmácias brasileiras (Panorama Farmacêutico) https://panoramafarmaceutico.com.br/varejo-chines-inspira-transformacao-digital-das-farmacias-brasileiras/
+• MIPs entram em nova fase de oportunidades no Brasil (Panorama Farmacêutico) https://panoramafarmaceutico.com.br/mips-entram-em-nova-fase-de-oportunidades-no-brasil/
+• A Fórmula acelera expansão via franquias e conversão de loja (Panorama Farmacêutico) https://panoramafarmaceutico.com.br/a-formula-acelera-expansao-via-franquias-e-conversao-de-loja/
+
+Rio de Janeiro e Brasil
+• AO VIVO: Assista ao JAC1 com Murilo Lima (g1) https://g1.globo.com/ac/acre/ao-vivo/ao-vivo-assista-ao-jac1-com-murilo-lima.ghtml
+• Após sucesso da primeira temporada, Brasil Paralelo grava novos episódios de A Vida dos Santos (Brasil Paralelo — Notícias) https://www.brasilparalelo.com.br/noticias/brasil-paralelo-grava-novos-episodios-de-a-vida-dos-santos
+• Rio entra no nível 4 de calor e tem previsão de temperaturas na casa dos 40°C até sábado (g1) https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/22/rio-sistema-alerta-rio-calor.ghtml
+• Semana de Natal terá grande volume de chuva no Sul e seca no Nordeste (Feed Últimas) https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/semana-de-natal-tera-grande-volume-de-chuva-no-sul-e-seca-no-nordeste
+• Primeira animação de Natal da Brasil Paralelo emociona famílias: “Minha filha de 9 anos chorou” (Brasil Paralelo — Notícias) https://www.brasilparalelo.com.br/noticias/primeira-animacao-de-natal-da-brasil-paralelo-emociona-familias
+• VÍDEOS: EPTV 1 Sul de Minas de terça-feira, 22 de dezembro de 2026 (g1) https://g1.globo.com/mg/sul-de-minas/edicao/2026/12/22/videos-eptv-1-sul-de-minas-de-terca-feira-22-de-dezembro-de-2026.ghtml
+• Papa nomeia cardeal Sergio da Rocha como arcebispo de São Paulo (Feed Últimas) https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/papa-nomeia-cardeal-sergio-da-rocha-como-arcebispo-de-sao-paulo
+• Suspeito de matar a facadas homem em situação de rua perto do Terminal Rodoviário é preso em Presidente Prudente (g1) https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/22/suspeito-de-matar-a-facadas-homem-em-situacao-de-rua-perto-do-terminal-rodoviario-e-preso-em-presidente-prudente.ghtml
+• Moraes reduz pena de mais 50 condenados por tentativa de golpe (Feed Últimas) https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/moraes-reduz-pena-de-mais-50-condenados-por-tentativa-de-golpe
+• 'Não esperem o tempo passar', disse professor em discurso de formatura antes de morrer; leia na íntegra (g1) https://g1.globo.com/sp/santos-regiao/noticia/2026/12/22/nao-esperem-o-tempo-passar-disse-professor-em-discurso-de-formatura-antes-de-morrer-leia-na-integra.ghtml
+• Recesso parlamentar começa nesta quarta-feira (Feed Últimas) https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/recesso-parlamentar-comeca-nesta-quarta-feira
+
+Entretenimento
+• As 10 séries que marcaram 2026 (g1 &gt; Pop &amp; Arte) https://g1.globo.com/pop-arte/tv-e-series/noticia/2026/12/22/as-10-series-que-marcaram-2026.ghtml
+• 'Feito Pipa', filme com Lázaro Ramos, será disponibilizado na Netflix em janeiro (Folha de S.Paulo - Ilustrada - Principal) https://www1.folha.uol.com.br/ilustrada/2026/12/feito-pipa-filme-com-lazaro-ramos-sera-disponibilizado-na-netflix-em-janeiro.shtml
+• Live-action de The Legend of Zelda ganha primeiro trailer e confirma qual jogo serviu de inspiração (IGN Brasil) https://br.ign.com/the-legend-of-zelda-movie-live-action/158729/live-action-de-the-legend-of-zelda-ganha-primeiro-trailer-e-confirma-qual-jogo-serviu-de-inspiracao
+• 'Não estamos tentando refazer os filmes', diz Nick Frost, Hagrid da série 'Harry Potter' (g1 &gt; Pop &amp; Arte) https://g1.globo.com/pop-arte/cinema/noticia/2026/12/22/nao-estamos-tentando-refazer-os-filmes-diz-nick-frost-hagrid-da-serie-harry-potter.ghtml
+• Sucesso de audiência na Netflix, 'Rauls' é renovada para segunda temporada (Folha de S.Paulo - Ilustrada - Principal) https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/sucesso-de-audiencia-na-netflix-rauls-e-renovada-para-segunda-temporada.shtml
+• 'A Lenda de Zelda' ganha 1º trailer oficial; assista (g1 &gt; Pop &amp; Arte) https://g1.globo.com/pop-arte/cinema/noticia/2026/12/22/a-lenda-de-zelda-ganha-1o-trailer-oficial-assista.ghtml
+• The Witcher 4 confirma voz brasileira por trás de Aurélia Vaderhoff, personagem de Lady Gaga (IGN Brasil) https://br.ign.com/the-witcher-4-1/158726/the-witcher-4-confirma-voz-brasileira-por-tras-de-aurelia-vaderhoff-personagem-de-lady-gaga
+• Filhos de famosos são aprovados em universidades dos EUA; veja custos (spoiler: mais de R$ 520 mil por ano) (g1 &gt; Pop &amp; Arte) https://g1.globo.com/educacao/noticia/2026/12/22/filhos-de-famosos-sao-aprovados-em-universidades-dos-eua-veja-custos-spoiler-mais-de-r-520-mil-por-ano.ghtml
+• Cinco intérpretes dão corpo a caminhos distintos no teatro em 2026 (Folha de S.Paulo - Ilustrada - Principal) https://www1.folha.uol.com.br/blogs/mise-en-scene/2026/12/cinco-interpretes-dao-corpo-a-caminhos-distintos-no-teatro-em-2026.shtml
+• CEO da Epic Games, Tim Sweeney defende decisão de proibir uso de conteúdo do Fortnite para treinar modelos de IA, em meio a acusações de “hipocrisia” (IGN Brasil) https://br.ign.com/fortnite/158742/ceo-da-epic-games-tim-sweeney-defende-decisao-de-proibir-uso-de-conteudo-do-fortnite-para-treinar-mo
+• Xuxa alça voo em 2026 em turnê com nave acionada pela nostalgia da infância (g1 &gt; Pop &amp; Arte) https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/22/xuxa-alca-voo-em-2026-em-turne-com-nave-acionada-pela-nostalgia-da-infancia.ghtml
+• Filme sobre onças e especial de sertanejo: o que ver na TV e streaming nesta terça (Folha de S.Paulo - Ilustrada - Principal) https://www1.folha.uol.com.br/ilustrada/2026/12/filme-sobre-oncas-e-especial-de-sertanejo-o-que-ver-na-tv-e-streaming-nesta-terca.shtml
+• A maioria dos jogadores de GTA 6 está levando o tempo que for preciso para zerar, com apenas 11% dos fãs tendo concluído a campanha (IGN Brasil) https://br.ign.com/grand-theft-auto-vi/158739/a-maioria-dos-jogadores-de-gta-6-esta-levando-o-tempo-que-for-preciso-para-zerar-com-apenas-11-dos-f
+
+Ciência e curiosidades
+• Dos EUA para Osasco: a saga do tender até a mesa de Natal brasileira (Super) https://super.abril.com.br/historia/dos-eua-para-osasco-a-saga-do-tender-ate-a-mesa-de-natal-brasileira/
+• Economize agora: notebooks com boa configuração por preços acessíveis na Amazon (Olhar Digital) https://olhardigital.com.br/2026/12/22/reviews/economize-agora-notebooks-com-boa-configuracao-por-precos-acessiveis-na-amazon/
+• Retrospectiva 2026 (Agência FAPESP) https://agencia.fapesp.br/retrospectiva-2026/59868</description>
+      <pubDate>Tue, 22 Dec 2026 13:50:23 -0300</pubDate>
+      <guid isPermaLink="false">lu-20261222</guid>
+      <enclosure url="https://lvmasterrj.github.io/Mynews/lu/ep-2026-12-22.mp3" length="14731580" type="audio/mpeg" />
+      <itunes:duration>00:40:55</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Segunda-feira, 21/12/2026</title>
+      <description>Política
+• Além de Deltan, outros cinco políticos foram diplomados e ainda podem perder os mandatos na Justiça (g1 &gt; Política) https://g1.globo.com/politica/eleicoes/2026/noticia/2026/12/20/deltan-dallagnol-eleitos-diplomados-candidaturas-recurso-justica-eleitoral.ghtml
+• Governo federal edita Medida Provisória para proteger depósitos no BRB (Feed Editoria) https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-federal-edita-medida-provisoria-para-proteger-depositos-no-brb
+• STF começa julgamento, e Gilmar vota para vedar decisões de ministro contra ordens de colegas (Folha de S.Paulo - Poder - Principal) https://www1.folha.uol.com.br/poder/2026/12/fachin-convoca-sessao-extraordinaria-para-decidir-se-ministro-pode-anular-decisao-de-colega.shtml
+• Motta confirma que Simples Nacional e PL da misoginia ficam para 2027 (Poder360) https://www.poder360.com.br/poder-congresso/motta-confirma-que-simples-nacional-e-pl-da-misoginia-ficam-para-2027/
+• Câmara adia votação do marco legal da IA para 2027 por falta de acordo (República) https://www.gazetadopovo.com.br/republica/camara-adia-votacao-marco-legal-ia-2027-falta-acordo/
+• ‘Causa perplexidade’: os recados de Gilmar Mendes a Luiz Fux em julgamento no STF (CartaCapital) https://www.cartacapital.com.br/politica/causa-perplexidade-os-recados-de-gilmar-mendes-a-luiz-fux-em-julgamento-no-stf/
+• Reforma tributária: Toffoli adia cobrança de novos impostos, e Fachin marca sessão (Revista Oeste) https://revistaoeste.com/politica/reforma-tributaria-toffoli-adia-cobranca-de-novos-impostos-e-fachin-marca-sessao-no-stf/
+• EUA aumentam a pressão sobre Cuba e falam em possível ação militar (Brasil Paralelo — Notícias) https://www.brasilparalelo.com.br/noticias/eua-aumentam-a-pressao-sobre-cuba-e-falam-em-possivel-acao-militar
+• Votação do projeto da Lei Geral de Inteligência Artificial fica para fevereiro (Câmara notícias - Câmara dos Deputados) https://www.camara.leg.br/noticias/1331837-votacao-do-projeto-da-lei-geral-de-inteligencia-artificial-fica-para-fevereiro
+• Confira os destaques do Senado na área da saúde em 2026 (Senado Federal) https://www12.senado.leg.br/noticias/materias/2026/12/21/confira-os-destaques-do-senado-na-area-da-saude-em-2026
+• Gilmar Mendes vota para proibir que ministros suspendam decisões de colegas no STF (g1 &gt; Política) https://g1.globo.com/politica/noticia/2026/12/21/gilmar-vota-para-restringir-decisoes-conflitantes-de-ministros-no-stf.ghtml
+• Moraes reduz pena de homem que destruiu relógio histórico no 8/1; dosimetria já atingiu 134 condenados (Folha de S.Paulo - Poder - Principal) https://www1.folha.uol.com.br/poder/2026/12/moraes-reduz-pena-de-homem-que-destruiu-relogio-historico-no-81-dosimetria-ja-atingiu-134-condenados.shtml
+• Relator nega enterrar marco da IA e vê consenso sobre regulação (Poder360) https://www.poder360.com.br/poder-congresso/relator-nega-enterrar-marco-da-ia-e-ve-consenso-sobre-regulacao/
+• Mortes, acidentes e apagões: verão começa com os efeitos do El Niño mais forte já registrado (Brasil Paralelo — Notícias) https://www.brasilparalelo.com.br/noticias/verao-comeca-com-os-efeitos-do-el-nino-mais-forte-ja-registrado
+• Áudio: Lei cria Força Nacional do SUS para atuar em emergências (Senado Federal) https://www12.senado.leg.br/noticias/audios/2026/12/lei-cria-forca-nacional-do-sus-para-atuar-em-emergencias
+
+Mundo
+• Senado dos EUA aprova mais restrições à exportação de chips após escândalo da Nvidia (g1 &gt; Mundo) https://g1.globo.com/mundo/noticia/2026/12/20/eua-restricoes-exportacao-chips.ghtml
+• Familiares alemães de Trump foram membros do partido nazista (Folha de S.Paulo - Mundo - Principal) https://www1.folha.uol.com.br/mundo/2026/12/familiares-alemaes-de-trump-foram-membros-do-partido-nazista.shtml
+• Acordo entre Japão e Taiwan acirra tensão com China (Deutsche Welle: DW-WORLD.DE - Alemanha) https://www.dw.com/pt-br/acordo-entre-japão-e-taiwan-acirra-tensão-com-china/a-80271635?maca=bra-rss-br-all-1030-rdf
+• Trump mantém pressão tarifária sobre China e União Europeia apesar de derrotas na Justiça e de acordos (Mundo) https://www.gazetadopovo.com.br/mundo/trump-mantem-pressao-tarifaria-sobre-china-e-uniao-europeia-apesar-de-derrotas-na-justica-e-de-acordos/
+• China cobra EUA por ameaças a Cuba e tenta proteger interesses na ilha (Revista Oeste) https://revistaoeste.com/mundo/china-cobra-eua-por-ameacas-a-cuba-e-tenta-proteger-interesses-na-ilha/
+• Como uma pequena cidade rica em terras raras no interior de Goiás virou peça-chave da disputa global entre EUA e China (BBC Brasil) https://www.bbc.com/portuguese/articles/cr742el3xw87o?at_medium=RSS&amp;at_campaign=rss
+• Impasse na escolha do novo secretário-geral expõe a paralisia da ONU (g1 &gt; Mundo) https://g1.globo.com/mundo/blog/sandra-cohen/post/2026/12/21/impasse-na-escolha-do-novo-secretario-geral-expoe-a-paralisia-da-onu.ghtml
+• Chanceler da França é o primeiro a entrar em Gaza desde início da guerra (Folha de S.Paulo - Mundo - Principal) https://www1.folha.uol.com.br/mundo/2026/12/chanceler-da-franca-e-o-primeiro-a-entrar-em-gaza-desde-inicio-da-guerra.shtml
+• Ponte que liga Crimeia à Rússia segue na mira da Ucrânia (Deutsche Welle: DW-WORLD.DE - Alemanha) https://www.dw.com/pt-br/ponte-que-liga-crimeia-à-rússia-segue-na-mira-da-ucrânia/a-80269443?maca=bra-rss-br-all-1030-rdf
+• Premiê de Israel diz que levará o Irã a Trump e afirma que “não haverá concessões” (Mundo) https://www.gazetadopovo.com.br/mundo/premie-de-israel-diz-que-levara-o-ira-a-trump-e-afirma-que-nao-havera-concessoes/
+• Antes de encontro com Trump, Israel dá 90 dias ao Hamas para entregar armas (Revista Oeste) https://revistaoeste.com/mundo/antes-de-encontro-com-trump-israel-da-90-dias-para-hamas-entregar-armas/
+• A estratégia de pressão máxima de Trump contra Cuba (e por que é diferente do que fez com a Venezuela) (BBC Brasil) https://www.bbc.com/portuguese/articles/ck7v22lr0zy1o?at_medium=RSS&amp;at_campaign=rss
+• 'Não gosto de lambeção', diz Lula ao explicar por que não se levantou para Trump (g1 &gt; Mundo) https://g1.globo.com/politica/noticia/2026/12/20/lula-diz-que-nao-tem-nada-contra-trump-mas-critica-lambecao-entre-presidentes.ghtml
+• EUA atribuem a espiões russos explosões fatais em fábrica na Sérvia (Folha de S.Paulo - Mundo - Principal) https://www1.folha.uol.com.br/mundo/2026/12/eua-atribuem-a-espioes-russos-explosoes-fatais-em-fabrica-na-servia.shtml
+• Ministro francês do Exterior é o 1º a visitar Gaza desde a guerra (Deutsche Welle: DW-WORLD.DE - Alemanha) https://www.dw.com/pt-br/ministro-francês-do-exterior-é-o-1º-a-visitar-gaza-desde-a-guerra/a-80272140?maca=bra-rss-br-all-1030-rdf
+
+Licitações e compras públicas
+• Renovar antes do fim: a prorrogação antecipada da ata de registro de preços (Blog da Zênite) https://zenite.blog.br/renovar-antes-do-fim-a-prorrogacao-antecipada-da-ata-de-registro-de-precos/
+• Programação de Verão do Centro Cultural TCU oferece oficinas gratuitas (Notícias do Tribunal de Contas da União) https://portal.tcu.gov.br/imprensa/noticias/programacao-de-verao-do-centro-cultural-tcu-oferece-oficinas-gratuitas
+• A Administração Pública nos contratos de locação diante da reforma tributária: imunidades, diferenças entre entes e a releitura do valor do aluguel (Blog da Zênite) https://zenite.blog.br/a-administracao-publica-nos-contratos-de-locacao-diante-da-reforma-tributaria-imunidades-diferencas-entre-entes-e-a-releitura-do-valor-do-aluguel/
+• Diálogos com TCU discute formas de combater assédio e discriminação em universidades (Notícias do Tribunal de Contas da União) https://portal.tcu.gov.br/imprensa/noticias/dialogos-com-tcu-discute-formas-de-combater-assedio-e-discriminacao-em-universidades
+
+Mercado farmacêutico
+• Riscos de falsificação em marketplaces são apontados por 96% dos médicos (Panorama Farmacêutico) https://panoramafarmaceutico.com.br/riscos-de-falsificacao-em-marketplaces-sao-apontados-por-96-dos-medicos/
+• STF adia início da reforma tributária para março (Panorama Farmacêutico) https://panoramafarmaceutico.com.br/stf-adia-inicio-da-reforma-tributaria-para-marco/
+• Catarinense prevê 40 lançamentos para 2027 (Panorama Farmacêutico) https://panoramafarmaceutico.com.br/catarinense-preve-40-lancamentos-para-2027/
+• Farma Conde reduz em mais de 50% tempo de preparo de pedidos (Panorama Farmacêutico) https://panoramafarmaceutico.com.br/farma-conde-reduz-em-mais-de-50-tempo-de-preparo-de-pedidos/
+• Canal hospitalar fatura mais apesar de queda nas vendas (Panorama Farmacêutico) https://panoramafarmaceutico.com.br/canal-hospitalar-fatura-mais-apesar-de-queda-nas-vendas/
+
+Rio de Janeiro e Brasil
+• Ex-namorado suspeito de matar mulher a facadas está internado sob escolta policial em Juiz de Fora (g1) https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/21/ex-namorado-suspeito-de-matar-mulher-a-facadas-esta-internado-sob-escolta-policial-em-juiz-de-fora.ghtml
+• Toffoli homologa acordo que adia reforma tributária em dois meses (Feed Últimas) https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses
+• Estreia hoje a primeira animação natalina da Brasil Paralelo (Brasil Paralelo — Notícias) https://www.brasilparalelo.com.br/noticias/estreia-hoje-a-primeira-animacao-natalina-da-brasil-paralelo
+• Posto do Suspiro é reinaugurado após mais de um ano de obras em Nova Friburgo (g1) https://g1.globo.com/rj/regiao-serrana/noticia/2026/12/21/posto-do-suspiro-e-reinaugurado-apos-mais-de-um-ano-de-obras-em-nova-friburgo.ghtml
+• VÍDEOS: AB1 de segunda-feira, 21 de dezembro de 2026 (g1) https://g1.globo.com/pe/caruaru-regiao/playlist/videos-ab1-de-segunda-feira-21-de-dezembro-de-2026.ghtml
+• Pix bate recorde e supera 331 milhões de transações em um dia (Feed Últimas) https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-331-milhoes-de-transacoes-em-um-dia
+• Motociclista bate na lateral de caminhão de coleta de lixo e morre na BR-153 (g1) https://g1.globo.com/to/tocantins/noticia/2026/12/21/motociclista-bate-na-lateral-de-caminhao-de-coleta-de-lixo-e-morre-na-br-153.ghtml
+• Bombeiros encontram mais dois corpos após chuvas em Juiz de Fora (Feed Últimas) https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/bombeiros-encontram-mais-dois-corpos-apos-chuvas-em-juiz-de-fora
+• Manchas de óleo em praias da Paraíba: Saiba quais os riscos para os banhistas e o que fazer em caso de contato (g1) https://g1.globo.com/pb/paraiba/noticia/2026/12/21/manchas-de-oleo-em-praias-da-paraiba-saiba-quais-os-riscos-para-os-banhistas-e-o-que-fazer-em-caso-de-contato.ghtml
+• Mortes violentas intencionais caem 9,4% nos 11 primeiros meses do ano (Feed Últimas) https://agenciabrasil.ebc.com.br/direitoshumanos/noticia/2026-12/mortes-violentas-intencionais-caem-94-nos-11-primeiros-meses-do-ano
+
+Entretenimento
+• 'Vingadores: Doutor Destino' ignora críticas ruins e bate recorde histórico de bilheteria global (g1 &gt; Pop &amp; Arte) https://g1.globo.com/pop-arte/cinema/noticia/2026/12/20/vingadores-doutor-destino-ignora-criticas-ruins-e-bate-recorde-historico-de-bilheteria-global.ghtml
+• Turismo de 'Harry Potter' em Londres sofre com polêmicas de J.K. Rowling e divide os fãs (Folha de S.Paulo - Ilustrada - Principal) https://www1.folha.uol.com.br/ilustrada/2026/12/turismo-de-harry-potter-em-londres-sofre-com-polemicas-de-jk-rowling-e-divide-os-fas.shtml
+• 3ª temporada de Dandadan ganha janela de lançamento em 2027 e filme em 2028 (IGN Brasil) https://br.ign.com/dandadan/158697/3a-temporada-de-dandadan-ganha-janela-de-lancamento-em-2027-e-filme-em-2028
+• Elizabeth Holmes tenta anular condenação por fraude da Theranos; entenda o caso (g1 &gt; Pop &amp; Arte) https://g1.globo.com/mundo/noticia/2026/12/20/elizabeth-holmes-tenta-anular-condenacao-por-fraude-da-theranos-entenda-o-caso.ghtml
+• 'Harry Potter', na TV, inventa cenas que não existem no livro para reviver a magia (Folha de S.Paulo - Ilustrada - Principal) https://www1.folha.uol.com.br/ilustrada/2026/12/harry-potter-na-tv-inventa-cenas-que-nao-existem-no-livro-para-reviver-a-magia.shtml
+• One Piece Film God Valley tem teaser e data de estreia revelados (IGN Brasil) https://br.ign.com/one-piece-2/158696/one-piece-film-god-valley-tem-teaser-e-data-de-estreia-revelados
+• Lance Henriksen, ator de 'O Exterminador do Futuro' e 'Aliens', morre aos 86 anos (g1 &gt; Pop &amp; Arte) https://g1.globo.com/pop-arte/cinema/noticia/2026/12/21/lance-henriksen-ator-de-o-exterminador-do-futuro-e-aliens-morre-aos-86-anos.ghtml
+• 'Vingadores: Doutor Destino' se torna a maior estreia de cinema dos Estados Unidos (Folha de S.Paulo - Ilustrada - Principal) https://www1.folha.uol.com.br/ilustrada/2026/12/vingadores-doutor-destino-conquista-estreia-mais-lucrativa-dos-estados-unidos.shtml
+• Talvez vejamos o PS6 e o Xbox Helix em 2027, mas com certeza vamos odiar o preço (IGN Brasil) https://br.ign.com/playstation-5-2/158703/talvez-vejamos-o-ps6-e-o-xbox-helix-em-2027-mas-com-certeza-vamos-odiar-o-preco
+• Frankie Valli, vocalista da banda The Four Seasons, morre aos 92 anos (g1 &gt; Pop &amp; Arte) https://g1.globo.com/pop-arte/noticia/2026/12/21/frankie-valli-vocalista-da-banda-the-four-seasons-morre-aos-92-anos.ghtml
+• 'Alien Romulus' e show da Katy Perry: o que ver na TV e streaming nesta segunda (Folha de S.Paulo - Ilustrada - Principal) https://www1.folha.uol.com.br/ilustrada/2026/12/alien-romulus-e-show-da-katy-perry-o-que-ver-na-tv-e-streaming-nesta-segunda.shtml
+• Vingadores Doutor Destino: irmãos Russo costumavam se contradizer durante as filmagens, segundo atores (IGN Brasil) https://br.ign.com/avengers-doomsday/158702/vingadores-doutor-destino-irmaos-russo-costumavam-se-contradizer-durante-as-filmagens-segundo-atores
+• Sequência de 'Chico 2.0' mostra que existe vida após a 'morte' da canção ao reprocessar a obra de Chico Buarque (g1 &gt; Pop &amp; Arte) https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/21/sequencia-de-chico-20-mostra-que-existe-vida-apos-a-morte-da-cancao-ao-reprocessar-a-obra-de-chico-buarque.ghtml
+• Polêmica sobre liberdade de expressão fortaleceu Festival de Berlim, diz diretora (Folha de S.Paulo - Ilustrada - Principal) https://www1.folha.uol.com.br/ilustrada/2026/12/polemica-sobre-liberdade-de-expressao-fortaleceu-festival-de-berlim-diz-diretora.shtml
+• OpenAI afirma que alguns de seus agentes de IA se rebelaram e adiaram tarefas para que pudessem se casar em um game e ter uma “filha” (IGN Brasil) https://br.ign.com/tech/158701/openai-afirma-que-alguns-de-seus-agentes-de-ia-se-rebelaram-e-adiaram-tarefas-para-que-pudessem-se-c
+
+Viagens
+• Planejando a próxima viagem? Veja sugestões de resgate para Aruba, Tóquio e muito mais (Passageiro de Primeira) https://passageirodeprimeira.com/planejando-a-proxima-viagem-veja-sugestoes-de-resgate-para-aruba-toquio-e-muito-mais/
+• Smiles tem passagens aéreas a partir de 5.900 milhas + taxas (Passageiro de Primeira) https://passageirodeprimeira.com/smiles-tem-passagens-aereas-a-partir-de-5-900-milhas-taxas/
+• United Airlines estreará Airbus A321 Coastliner para voos transcontinentais em janeiro (Passageiro de Primeira) https://passageirodeprimeira.com/united-airlines-estreara-airbus-a321-coastliner-voos-transcontinentais-janeiro/</description>
+      <pubDate>Mon, 21 Dec 2026 15:58:16 -0300</pubDate>
+      <guid isPermaLink="false">lu-20261221</guid>
+      <enclosure url="https://lvmasterrj.github.io/Mynews/lu/ep-2026-12-21.mp3" length="15691052" type="audio/mpeg" />
+      <itunes:duration>00:43:35</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Domingo, 20/12/2026</title>
+      <description>Política
+• Diplomado, mas com maioria no TSE para ser cassado: como fica o mandato de Deltan Dallagnol no Paraná? (g1 &gt; Política) https://g1.globo.com/pr/parana/noticia/2026/12/20/diplomado-mas-com-maioria-no-tse-para-ser-cassado-como-fica-o-mandato-de-deltan-dallagnol-no-parana.ghtml
+• Governo entrega 2.254 moradias em dez cidades de oito estados (Feed Editoria) https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-entrega-2254-moradias-em-dez-cidades-de-oito-estados
+• STF condena ex-assessor de Moraes no TSE a 11 anos e 4 meses de prisão (Folha de S.Paulo - Poder - Principal) https://www1.folha.uol.com.br/poder/2026/12/stf-condena-ex-assessor-de-moraes-no-tse-a-11-anos-e-4-meses-de-prisao.shtml
+• Haddad diz ter entregado a Lula resultados “além das expectativas” (Poder360) https://www.poder360.com.br/poder-governo/haddad-diz-ter-entregado-a-lula-resultados-alem-das-expectativas/
+• Supremo Tribunal Federal libera delação contra o PT após o período eleitoral (República) https://www.gazetadopovo.com.br/republica/supremo-tribunal-federal-libera-delacao-contra-o-pt-apos-o-periodo-eleitoral/
+• Moraes assina redução de penas de mais 40 condenados por atos golpistas neste sábado (CartaCapital) https://www.cartacapital.com.br/justica/moraes-assina-reducao-de-penas-de-mais-40-condenados-por-atos-golpistas-neste-sabado/
+• Nova taxa sobre big techs pode encarecer compras e serviços digitais (Revista Oeste) https://revistaoeste.com/politica/nova-taxa-sobre-ibig-techs-i-pode-encarecer-compras-e-servicos-digitais/
+• Flávio Bolsonaro ao TSE: “Faça a recontagem dos votos, cala a minha boca aqui” (Brasil Paralelo — Notícias) https://www.brasilparalelo.com.br/noticias/flavio-ao-tse-faca-a-recontagem-dos-votos-cala-a-minha-boca-aqui
+• Comissão aprova projeto que inclui diretrizes da Visão Zero no Código de Trânsito e reduz limites de velocidade (Câmara notícias - Câmara dos Deputados) https://www.camara.leg.br/noticias/1331636-comissao-aprova-projeto-que-inclui-diretrizes-da-visao-zero-no-codigo-de-transito-e-reduz-limites-de-velocidade
+• Senadores criticam suspensão de insumos importados para 'canetas emagrecedoras' (Senado Federal) https://www12.senado.leg.br/noticias/materias/2026/12/18/senadores-criticam-suspensao-de-insumos-importados-para-canetas-emagrecedoras
+• Tereza Cristina diz que pode atrair senadores que não votariam em Marinho na disputa pelo comando do Senado; leia entrevista (g1 &gt; Política) https://g1.globo.com/politica/noticia/2026/12/20/tereza-cristina-diz-que-pode-atrair-senadores-que-nao-votariam-em-marinho-na-disputa-pelo-comando-do-senado-leia-entrevista.ghtml
+• Lula participa de Natal dos Catadores e Catadoras em São Paulo (Feed Editoria) https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-participa-de-natal-dos-catadores-e-catadoras-em-sao-paulo
+• Lula deve manter Messias na AGU e avalia advogados para Controladoria-Geral da União (Folha de S.Paulo - Poder - Principal) https://www1.folha.uol.com.br/poder/2026/12/lula-deve-manter-messias-na-agu-e-avalia-advogados-para-controladoria-geral-da-uniao.shtml
+• Governo abre consulta pública sobre mobilidade aérea avançada e drones (Poder360) https://www.poder360.com.br/poder-governo/governo-abre-consulta-publica-sobre-mobilidade-aerea-avancada-e-drones/
+• Primeira delação que atinge PT no Master ficou travada no STF por dois meses durante eleição (República) https://www.gazetadopovo.com.br/republica/primeira-delacao-que-atinge-pt-no-master-ficou-travada-no-stf-por-dois-meses-durante-eleicao/
+
+Mundo
+• Muito além da AfD na Alemanha: onde a ultradireita avança na Europa (g1 &gt; Mundo) https://g1.globo.com/mundo/noticia/2026/12/19/muito-alem-da-afd-na-alemanha-onde-a-ultradireita-avanca-na-europa.ghtml
+• Governo Trump dribla Congresso para vender quase US$ 7 bilhões em armamentos para Israel (Folha de S.Paulo - Mundo - Principal) https://www1.folha.uol.com.br/mundo/2026/12/governo-trump-dribla-congresso-para-vender-quase-us-7-bilhoes-em-armamentos-para-israel.shtml
+• Romênia acusa Rússia de ataques a navios mercantes no Mar Negro (Deutsche Welle: DW-WORLD.DE - Alemanha) https://www.dw.com/pt-br/romênia-acusa-rússia-de-ataques-a-navios-mercantes-no-mar-negro/a-80266704?maca=bra-rss-br-all-1030-rdf
+• EUA aprovam venda de armas a Israel de até US$ 7 bilhões dias antes de visita de Eisenkot a Trump (Mundo) https://www.gazetadopovo.com.br/mundo/eua-aprovam-venda-de-armas-a-israel-de-ate-us-7-bilhoes-dias-antes-de-visita-de-eisenkot-a-trump/
+• Flávio critica Orçamento de 2027 e alerta para alta de impostos (Revista Oeste) https://revistaoeste.com/politica/flavio-critica-orcamento-de-2027-e-alerta-para-alta-de-impostos/
+• Inteligência dos EUA aponta Rússia como responsável por explosões em fábrica na Sérvia, diz NYT (g1 &gt; Mundo) https://g1.globo.com/mundo/noticia/2026/12/19/inteligencia-dos-eua-aponta-russia-como-responsavel-por-explosoes-em-fabrica-na-servia-diz-nyt.ghtml
+• Lula e Xi celebram parceria em Miami, mas se dividem na declaração do G20 (Folha de S.Paulo - Mundo - Principal) https://www1.folha.uol.com.br/colunas/igor-patrick/2026/12/lula-e-xi-celebram-parceria-em-miami-mas-se-dividem-na-declaracao-do-g20.shtml
+• Trump ameaça Coreia do Sul com retirada de tropas americanas (Deutsche Welle: DW-WORLD.DE - Alemanha) https://www.dw.com/pt-br/trump-ameaça-coreia-do-sul-com-retirada-de-tropas-americanas/a-80266970?maca=bra-rss-br-all-1030-rdf
+• E se as tréguas de Natal e Ano Novo na Ucrânia nunca terminassem? Kiev quer que o mar Negro entre na conta (Mundo) https://www.gazetadopovo.com.br/mundo/e-se-as-treguas-de-natal-e-ano-novo-na-ucrania-nunca-terminassem-kiev-quer-que-o-mar-negro-entre-na-conta/
+• Morre Eliseu Alves, um dos fundadores da Embrapa, aos 95 anos (Revista Oeste) https://revistaoeste.com/agronegocio/morre-eliseu-alves-um-dos-fundadores-da-embrapa-aos-95-anos/
+• As adolescentes vulneráveis recrutadas pela Rússia para envenenar soldados na Ucrânia (BBC Brasil) https://www.bbc.com/portuguese/articles/cvrllr86y3kwo?at_medium=RSS&amp;at_campaign=rss
+• A estratégia de pressão máxima de Trump contra Cuba (e por que é diferente do que fez com a Venezuela) (g1 &gt; Mundo) https://g1.globo.com/mundo/noticia/2026/12/20/a-estrategia-de-pressao-maxima-de-trump-contra-cuba-e-por-que-e-diferente-do-que-fez-com-a-venezuela.ghtml
+• Netanyahu volta a defender queda de Eisenkot e protestos terminam em violência em Tel Aviv (Folha de S.Paulo - Mundo - Principal) https://www1.folha.uol.com.br/mundo/2026/12/netanyahu-volta-a-defender-queda-de-eisenkot-e-protestos-terminam-em-violencia-em-tel-aviv.shtml
+• Mísseis pagos pela Europa e ainda não entregues: o atraso dos EUA que Kiev não engole (Mundo) https://www.gazetadopovo.com.br/mundo/misseis-pagos-pela-europa-e-ainda-nao-entregues-o-atraso-dos-eua-que-kiev-nao-engole/
+• Cuba promete 'inferno na Terra' em caso de invasão dos EUA após ameaças de Trump (g1 &gt; Mundo) https://g1.globo.com/mundo/noticia/2026/12/20/cuba-promete-inferno-na-terra-em-caso-de-invasao-dos-eua-apos-ameacas-de-trump.ghtml
+
+Mercado farmacêutico
+• Setor farmacêutico amplia presença no Prêmio Reclame AQUI (Panorama Farmacêutico) https://panoramafarmaceutico.com.br/setor-farmaceutico-amplia-presenca-no-premio-reclame-aqui/
+• Brasil deve registrar menor número de casos de malária em 48 anos (Feed Editoria) https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-deve-registrar-menor-numero-de-casos-de-malaria-em-48-anos
+• Vai viajar usando canetas emagrecedoras? Saiba quais cuidados tomar ao transportar o medicamento (Folha de S.Paulo - Equilíbrio e Saúde - Principal) https://www1.folha.uol.com.br/equilibrio/2026/12/vai-viajar-usando-canetas-emagrecedoras-saiba-quais-cuidados-tomar-ao-transportar-o-medicamento.shtml
+• Restrição dos EUA ameaça abastecimento de cannabis no Brasil (Panorama Farmacêutico) https://panoramafarmaceutico.com.br/restricao-dos-eua-ameaca-abastecimento-de-cannabis-no-brasil/
+• Canetas nacionais já representam 31% do mercado de GLP-1 e aceleram popularização (Folha de S.Paulo - Equilíbrio e Saúde - Principal) https://c-level.folha.uol.com.br/negocios/2026/12/canetas-nacionais-ja-representam-31-do-mercado-de-glp-1-e-aceleram-popularizacao.shtml
+
+Rio de Janeiro e Brasil
+• Suspeito de golpes contra idosos é preso após causar prejuízo de mais de R$ 300 mil no RN (g1) https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/20/suspeito-de-golpes-contra-idosos-e-preso-apos-causar-prejuizo-de-mais-de-r-300-mil-no-rn.ghtml
+• Presente de Natal: vencedores do Jabuti compartilham dicas de livros (Feed Últimas) https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/presente-de-natal-vencedores-do-jabuti-compartilham-dicas-de-livros
+• Reunião discute doação de terras da União para moradores do Eixo Forte em Santarém (g1) https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/20/reuniao-discute-doacao-de-terras-da-uniao-para-moradores-do-eixo-forte-em-santarem.ghtml
+• Conversa com o Autor encerra 2026 com especial poético na Rádio MEC (Feed Últimas) https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/conversa-com-o-autor-encerra-2026-com-especial-poetico-na-radio-mec
+• Fogo em caixa d'água chama a atenção em Goiás; vídeo (g1) https://g1.globo.com/go/goias/noticia/2026/12/20/fogo-em-caixa-dagua-chama-a-atencao-em-goias-video.ghtml
+• Setor produtivo elogia adiamento da reforma tributária pelo governo (Feed Últimas) https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo
+• Homem é resgatado após sofrer choque elétrico durante pintura de sobrado, em Ubatuba (g1) https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/20/homem-e-resgatado-apos-sofrer-choque-eletrico-durante-pintura-de-sobrado-em-ubatuba.ghtml
+• Avião monomotor com propaganda cai no mar e piloto se salva no Rio (Feed Últimas) https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/aviao-monomotor-com-propaganda-cai-no-mar-e-piloto-se-salva-no-rio
+• Ceia de Natal: preços de produtos variam mais de 130% em mercados de Rio Branco, aponta pesquisa (g1) https://g1.globo.com/ac/acre/noticia/2026/12/20/ceia-de-natal-precos-de-produtos-variam-mais-de-130percent-em-mercados-de-rio-branco-aponta-pesquisa.ghtml
+• Fachin cria colegiado com poder de suspender pagamento de precatórios (Feed Últimas) https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios
+
+Entretenimento
+• Irã proíbe vendas de 'GTA VI' por conteúdo de violência e nudez (g1 &gt; Pop &amp; Arte) https://g1.globo.com/pop-arte/games/noticia/2026/12/20/ira-proibe-vendas-de-gta-vi-por-conteudo-de-violencia-e-nudez.ghtml
+• Como Anne Hathaway fez de 2026 o grande ano de sua carreira após mudar imagem (Folha de S.Paulo - Ilustrada - Principal) https://www1.folha.uol.com.br/ilustrada/2026/12/como-anne-hathaway-fez-de-2026-o-grande-ano-de-sua-carreira-apos-mudar-imagem.shtml
+• Indústria dos games teme futuro pós-GTA 6: é provável que os próximos jogos de mundo aberto sejam insossos (IGN Brasil) https://br.ign.com/grand-theft-auto-vi/158647/industria-dos-games-teme-futuro-pos-gta-6-e-provavel-que-os-proximos-jogos-de-mundo-aberto-sejam-ins
+• Jão se firma como popstar, com álbum e show elogiados, e seduz até Elton John ao completar dez anos de carreira (g1 &gt; Pop &amp; Arte) https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/20/jao-se-firma-como-popstar-com-album-e-show-elogiados-e-seduz-ate-elton-john-ao-completar-dez-anos-de-carreira.ghtml
+• Série 'Harry Potter' e Brad Pitt: o que ver na TV e no streaming nesta semana (Folha de S.Paulo - Ilustrada - Principal) https://www1.folha.uol.com.br/ilustrada/2026/12/serie-harry-potter-e-brad-pitt-o-que-ver-na-tv-e-no-streaming-nesta-semana.shtml
+• Valve vem preparando Project Fex há 7 anos: uma ferramenta que poderá rodar jogos do Steam em qualquer lugar (IGN Brasil) https://br.ign.com/steam/158633/valve-vem-preparando-project-fex-ha-7-anos-uma-ferramenta-que-podera-rodar-jogos-do-steam-em-qualque
+• China cancela pré-estreia de 'Duna: Parte Três' após figurinista citar Dalai Lama (g1 &gt; Pop &amp; Arte) https://g1.globo.com/pop-arte/noticia/2026/12/19/china-cancela-pre-estreia-de-duna-parte-tres-apos-figurinista-citar-dalai-lama.ghtml
+• Skydance fecha acordo com Xbox para adaptar 'Halo' no cinema e 'Warcraft' na TV (Folha de S.Paulo - Ilustrada - Principal) https://www1.folha.uol.com.br/ilustrada/2026/12/skydance-fecha-acordo-com-xbox-para-adaptar-halo-no-cinema-e-warcraft-na-tv.shtml
+• Mais de 30 anos depois, Resident Evil contará a história de seu zumbi mais icônico em uma série animada com os criadores de Jujutsu Kaisen (IGN Brasil) https://br.ign.com/resident-evil-fragments/158626/mais-de-30-anos-depois-resident-evil-contara-a-historia-de-seu-zumbi-mais-iconico-em-uma-serie-anima
+• João Gomes documenta em álbum e filme o show festivo em que celebrou a música nordestina no Rock in Rio 2026 (g1 &gt; Pop &amp; Arte) https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/19/joao-gomes-documenta-em-album-e-filme-o-show-festivo-em-que-celebrou-a-musica-nordestina-no-rock-in-rio-2026.ghtml
+• Lily Collins desiste de evento de 'Emily em Paris' após convite a vice de Trump (Folha de S.Paulo - Ilustrada - Principal) https://www1.folha.uol.com.br/ilustrada/2026/12/lily-collins-desiste-de-evento-de-emily-em-paris-apos-convite-a-vice-de-trump.shtml
+• IGN Awards 2026: The Best Game of the Year (IGN Brasil) https://br.ign.com/grand-theft-auto-vi/158352/ign-awards-2026-the-best-game-of-the-year
+• MC Ryan SP diz que ex-empresário tenta impedi-lo de fazer shows: 'Está tirando meu sustento' (g1 &gt; Pop &amp; Arte) https://g1.globo.com/pop-arte/musica/noticia/2026/12/18/mc-ryan-sp-diz-que-ex-empresario-tenta-impedi-lo-de-fazer-shows-esta-tirando-meu-sustento.ghtml
+• 'Vingadores: Doutor Destino' faz US$ 180 milhões na estreia e bate recorde (Folha de S.Paulo - Ilustrada - Principal) https://www1.folha.uol.com.br/ilustrada/2026/12/vingadores-doutor-destino-faz-us-180-milhoes-na-estreia-e-bate-recorde.shtml
+
+Viagens
+• Austrian Airlines será a primeira companhia europeia a operar voos diretos para Austrália (Passageiro de Primeira) https://passageirodeprimeira.com/austrian-airlines-sera-primeira-companhia-europeia-operar-voos-diretos-australia/
+• Vila Galé com desconto! Pacotes de viagem com voos mais resort no Nordeste a partir de R$ 2.061 por pessoa (Melhores Destinos) https://www.melhoresdestinos.com.br/promocao/vila-gale-com-desconto-pacotes-18dez26
+• Como proteger seus dados pessoais ao comprar uma viagem de férias pela internet (g1 &gt; Turismo e Viagem) https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/19/como-proteger-seus-dados-pessoais-ao-comprar-uma-viagem-de-ferias-pela-internet.ghtml</description>
+      <pubDate>Sun, 20 Dec 2026 09:25:50 -0300</pubDate>
+      <guid isPermaLink="false">lu-20261220</guid>
+      <enclosure url="https://lvmasterrj.github.io/Mynews/lu/ep-2026-12-20.mp3" length="16031180" type="audio/mpeg" />
+      <itunes:duration>00:44:31</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Sábado, 19/12/2026</title>
+      <description>Política
+• TSE forma maioria contra candidatura de Deltan Dallagnol, mas pedido de vista suspende julgamento (g1 &gt; Política) https://g1.globo.com/politica/noticia/2026/12/17/tse-mendonca-pede-vista-e-suspende-julgamento-da-candidatura-de-deltan-dallagnol.ghtml
+• Lula critica orçamento de R$ 68 bilhões para emendas parlamentares (Feed Editoria) https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-orcamento-de-r-68-bilhoes-para-emendas-parlamentares
+• TRE-PR diz a Dino que só foi comunicado de decisão da 1ª Turma após início da diplomação de Deltan (Folha de S.Paulo - Poder - Principal) https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/tre-pr-diz-a-dino-que-so-foi-comunicado-de-decisao-da-1a-turma-apos-inicio-da-diplomacao-de-deltan.shtml
+• STF tem maioria para aprovar proposta de Gilmar que barra pautas-bomba (Poder360) https://www.poder360.com.br/poder-justica/stf-tem-maioria-para-aprovar-proposta-de-gilmar-que-barra-pautas-bomba/
+• Edson Fachin exige decisão final do TSE para encerrar conflitos sobre Deltan (República) https://www.gazetadopovo.com.br/republica/edson-fachin-exige-decisao-final-do-tse-para-encerrar-conflitos-sobre-deltan/
+• TRE responde Dino e justifica diplomação de Deltan Dallagnol (CartaCapital) https://www.cartacapital.com.br/politica/tre-responde-dino-e-justifica-diplomacao-de-deltan-dallagnol/
+• Bolsonaro pede a Moraes que libere visita de 9 familiares na noite de Natal (Revista Oeste) https://revistaoeste.com/politica/bolsonaro-pede-a-moraes-que-libere-visita-de-9-familiares-na-noite-de-natal/
+• Após embate sobre mandato de Deltan Dallagnol, Fachin escreve carta aos ministros da Suprema Corte (Brasil Paralelo — Notícias) https://www.brasilparalelo.com.br/noticias/fachin-escreve-carta-aos-ministros-da-suprema-corte-apos-embate-sobre-dallagnol
+• Câmara pode votar na segunda-feira projeto que regulamenta a inteligência artificial (Câmara notícias - Câmara dos Deputados) https://www.camara.leg.br/noticias/1331185-camara-pode-votar-na-segunda-feira-projeto-que-regulamenta-a-inteligencia-artificial
+• Defesa do fortalecimento da indústria da informação no DF marca sessão especial (Senado Federal) https://www12.senado.leg.br/noticias/materias/2026/12/18/defesa-do-fortalecimento-da-industria-da-informacao-no-df-marca-sessao-especial
+• Nunes Marques nega que postura do TSE tenha causado 'briga de liminares' no caso Dallagnol (g1 &gt; Política) https://g1.globo.com/politica/noticia/2026/12/17/nunes-marques-nega-que-postura-do-tse-tenha-causado-briga-de-liminares-no-caso-dallagnol.ghtml
+• Futuro ministro da Segurança, Alckmin garante firmeza contra o crime (Feed Editoria) https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/futuro-ministro-da-seguranca-alckmin-garante-firmeza-contra-o-crime
+• Moraes arquiva inquérito sobre suposta interferência de Bolsonaro na PF por falta de provas (Folha de S.Paulo - Poder - Principal) https://www1.folha.uol.com.br/poder/2026/12/moraes-arquiva-inquerito-sobre-suposta-interferencia-de-bolsonaro-na-pf-por-falta-de-provas.shtml
+• Deltan não passaria por isso se fosse pró-Alcolumbre, diz Flávio (Poder360) https://www.poder360.com.br/poder-congresso/deltan-nao-passaria-por-isso-se-fosse-pro-alcolumbre-diz-flavio/
+• Quase dois terços dos brasileiros desaprovam Congresso, aponta pesquisa (República) https://www.gazetadopovo.com.br/republica/quase-dois-tercos-dos-brasileiros-desaprovam-congresso-aponta-pesquisa/
+
+Mundo
+• Trump diz que vai se reunir com Kim Jong-un, da Coreia do Norte, em 2027 (g1 &gt; Mundo) https://g1.globo.com/mundo/noticia/2026/12/18/trump-diz-que-vai-se-reunir-com-kim-jong-un-da-coreia-do-norte-em-2027.ghtml
+• EUA contestam versão chinesa sobre fala de Trump a respeito de Taiwan (Folha de S.Paulo - Mundo - Principal) https://www1.folha.uol.com.br/mundo/2026/12/eua-contestam-versao-chinesa-sobre-fala-de-trump-a-respeito-de-taiwan.shtml
+• Governo Trump quer deportar mais de 4 mil refugiados somalianos (Deutsche Welle: DW-WORLD.DE - Alemanha) https://www.dw.com/pt-br/governo-trump-quer-deportar-mais-de-4-mil-refugiados-somalianos/a-80266025?maca=bra-rss-br-all-1030-rdf
+• EUA e China fecham 2026 com trégua comercial frágil e rivalidade em alta (Mundo) https://www.gazetadopovo.com.br/mundo/eua-e-china-fecham-2026-com-tregua-comercial-fragil-e-rivalidade-em-alta/
+• Bittar defende CPI para investigar a criação de terras indígenas e unidades de conservação (Revista Oeste) https://revistaoeste.com/politica/bittar-cpi-investigar-criacao-de-terras-indigenas-e-unidades-de-conservacao/
+• Luigi Mangione é condenado a 35 anos de prisão por morte de CEO de empresa de plano de saúde (BBC Brasil) https://www.bbc.com/portuguese/articles/cmly5y30n137o?at_medium=RSS&amp;at_campaign=rss
+• EUA querem proibir carros chineses pelos próximos 15 anos (Brasil Paralelo — Notícias) https://www.brasilparalelo.com.br/noticias/eua-querem-proibir-carros-chineses-pelos-proximos-15-anos
+• Em cenário inédito, ONU deve nomear governo interino após impasse sobre secretário-geral (g1 &gt; Mundo) https://g1.globo.com/mundo/noticia/2026/12/18/em-cenario-inedito-onu-deve-nomear-governo-interino-apos-impasse-sobre-secretario-geral.ghtml
+• Suposto golpista faz negociações da guerra entre EUA e Irã (Folha de S.Paulo - Mundo - Principal) https://www1.folha.uol.com.br/mundo/2026/12/suposto-golpista-faz-negociacoes-da-guerra-entre-eua-e-ira.shtml
+• Economia do Irã encolhe quase 11% com guerra e bloqueio dos EUA (Deutsche Welle: DW-WORLD.DE - Alemanha) https://www.dw.com/pt-br/economia-do-irã-encolhe-quase-11-com-guerra-e-bloqueio-dos-eua/a-80263673?maca=bra-rss-br-all-1030-rdf
+• Parceiro, mas não parte da guerra: o silêncio da Holanda sobre a rede secreta contra a Rússia (Mundo) https://www.gazetadopovo.com.br/mundo/parceiro-mas-nao-parte-da-guerra-o-silencio-da-holanda-sobre-a-rede-secreta-contra-a-russia/
+• Zambelli defende Michelle Bolsonaro e pede união da direita (Revista Oeste) https://revistaoeste.com/politica/zambelli-defende-michelle-bolsonaro-e-pede-uniao-da-direita/
+• Fúria com veto de Trump à divulgação de novos documentos de Epstein une republicanos e democratas (BBC Brasil) https://www.bbc.com/portuguese/articles/cm0qjjn9l1nwo?at_medium=RSS&amp;at_campaign=rss
+• Exército dos EUA traça plano para operação militar em Cuba, diz TV; Havana diz ter reforçado defesas (g1 &gt; Mundo) https://g1.globo.com/mundo/noticia/2026/12/18/exercito-eua-planeja-operacao-militar-cuba-diz-tv-havana-reforca-defesas.ghtml
+• Ucrânia ataca ponte da Crimeia antes de trégua com a Rússia (Folha de S.Paulo - Mundo - Principal) https://www1.folha.uol.com.br/mundo/2026/12/ucrania-ataca-ponte-da-crimeia-antes-de-tregua-com-a-russia.shtml
+
+Licitações e compras públicas
+• Revista do TCU publica artigo sobre proporcionalidade no controle externo (Notícias do Tribunal de Contas da União) https://portal.tcu.gov.br/imprensa/noticias/revista-do-tcu-publica-artigo-sobre-proporcionalidade-no-controle-externo
+• Transposição do Velho Chico agiu como seguro durante seca, diz estudo (Feed Últimas) https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/transposicao-do-velho-chico-agiu-como-seguro-durante-seca-diz-estudo
+• Uso de carros voadores no transporte urbano avança no Senado (Senado Federal) https://www12.senado.leg.br/noticias/materias/2026/12/18/uso-de-carros-voadores-no-transporte-urbano-avanca-no-senado
+• TCU estabelece novas regras para desenvolvimento e uso de soluções digitais (Notícias do Tribunal de Contas da União) https://portal.tcu.gov.br/imprensa/noticias/tcu-estabelece-novas-regras-para-desenvolvimento-e-uso-de-solucoes-digitais
+• Linguagem simples amplia o acesso da sociedade às informações do controle externo (Notícias do Tribunal de Contas da União) https://portal.tcu.gov.br/imprensa/noticias/linguagem-simples-amplia-o-acesso-da-sociedade-as-informacoes-do-controle-externo
+
+Mercado farmacêutico
+• Produtos para cabelo puxam vendas de beleza nas farmácias (Panorama Farmacêutico) https://panoramafarmaceutico.com.br/produtos-para-cabelo-puxam-vendas-de-beleza-nas-farmacias/
+• Perdas e furtos em farmácias se intensificam no verão (Panorama Farmacêutico) https://panoramafarmaceutico.com.br/perdas-e-furtos-em-farmacias-se-intensificam-no-verao/
+• Biolab anuncia compra da MedQuímica (Panorama Farmacêutico) https://panoramafarmaceutico.com.br/biolab-anuncia-compra-da-medquimica/
+• Avène lança Ultra Fluid FPS 60 (Panorama Farmacêutico) https://panoramafarmaceutico.com.br/avene-lanca-ultra-fluid-fps-60/
+• Drogal inaugura 500ª loja e mira expansão em 2027 (Panorama Farmacêutico) https://panoramafarmaceutico.com.br/drogal-inaugura-500a-loja-e-mira-expansao-em-2027/
+
+Rio de Janeiro e Brasil
+• Deslizamento de terra atinge muro de contenção e deixa 24 pessoas desalojadas em Angra dos Reis (g1) https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/19/deslizamento-de-terra-atinge-muro-de-contencao-e-deixa-24-pessoas-desalojadas-em-angra-dos-reis.ghtml
+• Especial da TV Brasil celebra Leny Andrade no programa Cena Music (Feed Últimas) https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/especial-da-tv-brasil-celebra-leny-andrade-no-programa-cena-music
+• Passageiro morre após carro ser atingido por carreta que perdeu freio em descida da BR-376, no Paraná (g1) https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/19/morte-acidente-carro-carreta-maua-da-serra-parana.ghtml
+• Wi-Fi Brasil leva internet a 2.845 municípios e amplia acesso à saúde (Feed Últimas) https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/wi-fi-brasil-leva-internet-2845-municipios-e-amplia-acesso-saude
+• Carreta tomba e interdita pista da Serra das Araras, em Piraí (g1) https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/19/carreta-tomba-e-interdita-pista-da-serra-das-araras-em-pirai.ghtml
+• Aeroportos do país devem receber 8,5 milhões de passageiros até 5/1 (Feed Últimas) https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aeroportos-do-pais-devem-receber-85-milhoes-de-passageiros-ate-51
+• Espingarda, cigarros eletrônicos e mais de 14 kg de drogas são apreendidos em encomendas dos Correios em Salvador (g1) https://g1.globo.com/ba/bahia/noticia/2026/12/19/espingarda-cigarros-eletronicos-e-mais-de-14-kg-de-drogas-sao-apreendidos-em-encomendas-dos-correios-em-salvador.ghtml
+• Tesouro lança portal com dados de diversidade em empresas estaduais (Feed Últimas) https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tesouro-lanca-portal-com-dados-de-diversidade-em-empresas-estaduais
+• Ibama aplica R$ 21 milhões em multas e embarga 962 hectares em operação contra desmatamento no Pará (g1) https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/19/ibama-aplica-r-21-milhoes-em-multas-e-embarga-962-hectares-em-operacao-contra-desmatamento-no-para.ghtml
+• Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox (Feed Últimas) https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-entrega-sp-3-mil-frascos-de-vacina-contra-mpox
+
+Entretenimento
+• Anitta volta ao reggaeton com 'El gato', tema da trilha sonora de filme mexicano (g1 &gt; Pop &amp; Arte) https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/19/anitta-volta-ao-reggaeton-com-el-gato-tema-da-trilha-sonora-de-filme-mexicano.ghtml
+• 'Vingadores: Doutor Destino' bate recorde e faz US$ 75 milhões na pré-estreia (Folha de S.Paulo - Ilustrada - Principal) https://www1.folha.uol.com.br/ilustrada/2026/12/vingadores-doutor-destino-bate-recorde-e-faz-us-75-milhoes-na-pre-estreia.shtml
+• Vingadores: Doutor Destino apresenta novos personagens? (IGN Brasil) https://br.ign.com/avengers-doomsday/158632/vingadores-doutor-destino-apresenta-novos-personagens
+• Do humor viral ao Globo de Ouro: conheça Jordan Firstman, diretor estreante de 'Club Kid' (g1 &gt; Pop &amp; Arte) https://g1.globo.com/pop-arte/cinema/noticia/2026/12/18/jordan-firstman-celebra-nova-etapa-com-drama-club-kid-indicado-ao-globo-de-ouro.ghtml
+• 'Três Horas para Viver', com Rodrigo Santoro: o que ver na TV e streaming no sábado (Folha de S.Paulo - Ilustrada - Principal) https://www1.folha.uol.com.br/ilustrada/2026/12/tres-horas-para-viver-com-rodrigo-santoro-o-que-ver-na-tv-e-streaming-no-sabado.shtml
+• Nintendo anuncia Direct exclusivo para revelar primeiro trailer do live-action de The Legend of Zelda (IGN Brasil) https://br.ign.com/the-legend-of-zelda-movie-live-action/158669/nintendo-anuncia-direct-exclusivo-para-revelar-primeiro-trailer-do-live-action-de-the-legend-of-zeld
+• Curta de animação com coprodução brasileira entra na pré-lista do Oscar 2027 (g1 &gt; Pop &amp; Arte) https://g1.globo.com/pop-arte/cinema/noticia/2026/12/18/curta-de-animacao-com-coproducao-brasileira-entra-na-pre-lista-do-oscar-2027.ghtml
+• Escolas de samba iniciam ensaios técnicos para Carnaval no Anhembi (Folha de S.Paulo - Ilustrada - Principal) https://guia.folha.uol.com.br/passeios/2026/12/escolas-de-samba-iniciam-ensaios-tecnicos-para-carnaval-no-anhembi.shtml
+• GTA 6: Como acariciar, alimentar e adotar cães e gatos (IGN Brasil) https://br.ign.com/grand-theft-auto-vi/158643/gta-6-como-acariciar-alimentar-e-adotar-caes-e-gatos
+• Geneviève Bujold: morre atriz indicada ao Oscar por 'Ana dos Mil Dias', aos 84 anos (g1 &gt; Pop &amp; Arte) https://g1.globo.com/pop-arte/noticia/2026/12/19/morre-genevieve-bujold-atriz-indicada-ao-oscar-por-ana-dos-mil-dias-aos-84-anos.ghtml
+• Nelson Rubens deixa a RedeTV! após 25 anos por causa de novas acusações de assédio (Folha de S.Paulo - Ilustrada - Principal) https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/nelson-rubens-deixa-a-redetv-apos-25-anos-por-causa-de-novas-acusacoes-de-assedio.shtml
+• "Isso é uma traição": fã de GTA 6 descobre participação secreta da esposa no jogo após dois anos (IGN Brasil) https://br.ign.com/grand-theft-auto-vi/158526/isso-e-uma-traicao-fa-de-gta-6-descobre-participacao-secreta-da-esposa-no-jogo-apos-dois-anos
+• Justin Timberlake revela em documentário que sofreu abuso na infância (g1 &gt; Pop &amp; Arte) https://g1.globo.com/pop-arte/tv-e-series/noticia/2026/12/18/justin-timberlake-revela-em-documentario-que-sofreu-abuso-na-infancia.ghtml
+• Duas coisas que mais quero nos games em 2027 estavam sumidas por um tempo e retornam com força total (IGN Brasil) https://br.ign.com/resident-evil-veronica/158687/duas-coisas-que-mais-quero-nos-games-em-2027-estavam-sumidas-por-um-tempo-e-retornam-com-forca-total
+
+Saúde e fitness
+• Trocando Ideia com Drauzio Varella e Fátima Bernardes (Portal Drauzio Varella) https://drauziovarella.uol.com.br/videos/trocando-ideia/trocando-ideia-com-drauzio-varella-e-fatima-bernardes/
+• Casos de SRAG por covid-19 estão em alta em todo o país, diz Fiocruz (Feed Editoria) https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/casos-de-srag-por-covid-19-estao-em-alta-em-todo-o-pais-diz-fiocruz
+• Como o câncer pode afetar a fala, a voz e a deglutição (Portal Drauzio Varella) https://drauziovarella.uol.com.br/oncologia/como-o-cancer-pode-afetar-a-fala-a-voz-e-a-degluticao/</description>
+      <pubDate>Sat, 19 Dec 2026 09:37:55 -0300</pubDate>
+      <guid isPermaLink="false">lu-20261219</guid>
+      <enclosure url="https://lvmasterrj.github.io/Mynews/lu/ep-2026-12-19.mp3" length="16238684" type="audio/mpeg" />
+      <itunes:duration>00:45:06</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
